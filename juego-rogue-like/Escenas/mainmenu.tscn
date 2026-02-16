@@ -1,0 +1,101 @@
+[gd_scene load_steps=6 format=3 uid="uid://dmarbty1tjta8"]
+
+[ext_resource type="Script" uid="uid://cqouc3ahp0ex3" path="res://Scripts/mainmenu.gd" id="1_apwf3"]
+[ext_resource type="Texture2D" uid="uid://cu7e88if52a82" path="res://Sprites/Tilemaps/Gemini_Generated_Image_dawvomdawvomdawv.png" id="2_8m0l2"]
+[ext_resource type="FontFile" uid="uid://ctmcx3gwi2nru" path="res://Sprites/Fonts/PixelOperator8[1].ttf" id="3_1rxpb"]
+[ext_resource type="FontFile" uid="uid://dhhsmmeawun0c" path="res://Sprites/Fonts/PixelOperator8-Bold[1].ttf" id="4_2u27l"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p4gmx"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="mainmenu" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_apwf3")
+
+[node name="Leaderboard" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1231.0
+texture = ExtResource("2_8m0l2")
+expand_mode = 1
+
+[node name="Botones" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 116.0
+offset_top = 348.0
+offset_right = 664.0
+offset_bottom = 800.0
+grow_vertical = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="Partida" type="Button" parent="Botones"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_1rxpb")
+theme_override_font_sizes/font_size = 80
+text = "Partidas"
+
+[node name="Opciones" type="Button" parent="Botones"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_1rxpb")
+theme_override_font_sizes/font_size = 80
+text = "Opciones"
+
+[node name="Salir" type="Button" parent="Botones"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_1rxpb")
+theme_override_font_sizes/font_size = 80
+text = "Salir"
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 1345.0
+offset_top = 387.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0.03137255, 0.03137255, 0.03137255, 0.5803922)
+
+[node name="Ranking" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1346.0
+offset_top = 451.0
+offset_right = 1920.0
+offset_bottom = 532.0
+theme_override_fonts/font = ExtResource("4_2u27l")
+theme_override_font_sizes/font_size = 50
+text = "Ranking"
+horizontal_alignment = 1
+
+[node name="Volver" type="Button" parent="."]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 137.0
+offset_bottom = 216.0
+scale = Vector2(1.7393278, 0.7281683)
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 1)
+theme_override_fonts/font = ExtResource("3_1rxpb")
+theme_override_font_sizes/font_size = 150
+theme_override_styles/normal = SubResource("StyleBoxFlat_p4gmx")
+text = "←"
+
+[node name="HTTP_LoadSettings" type="HTTPRequest" parent="."]
+
+[node name="HTTP_LeaderBoard" type="HTTPRequest" parent="."]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 1385.0
+offset_top = 545.0
+offset_right = 1884.0
+offset_bottom = 1040.0
+
+[connection signal="pressed" from="Botones/Partida" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Botones/Opciones" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Botones/Salir" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Volver" to="." method="_on_volver_pressed"]
+[connection signal="request_completed" from="HTTP_LoadSettings" to="." method="_on_http_load_settings_request_completed"]
+[connection signal="request_completed" from="HTTP_LeaderBoard" to="." method="_on_http_leader_board_request_completed"]

@@ -1,0 +1,161 @@
+[gd_scene load_steps=13 format=3 uid="uid://jkhcb2lijbwb"]
+
+[ext_resource type="PackedScene" uid="uid://dbvl28ihxx6sy" path="res://Escenas/Personaje.tscn" id="1_3pyab"]
+[ext_resource type="Script" uid="uid://n5dfm0ng26ke" path="res://Scripts/mapa_mvp.gd" id="1_tom58"]
+[ext_resource type="PackedScene" uid="uid://brs31cgeip37" path="res://Escenas/sala_1_mvp.tscn" id="2_106sa"]
+[ext_resource type="PackedScene" uid="uid://c5pk5lnib5j63" path="res://Escenas/sala_2_mvp.tscn" id="3_106sa"]
+[ext_resource type="PackedScene" uid="uid://c7w18kasu7ojb" path="res://Escenas/sala_3_mvp_tienda.tscn" id="4_46gnt"]
+[ext_resource type="PackedScene" uid="uid://cr7c341trvk1r" path="res://Escenas/Boss.tscn" id="4_bum83"]
+[ext_resource type="PackedScene" uid="uid://6jbovoqchjge" path="res://Escenas/sala_4_mvp_tesoro.tscn" id="5_vpms2"]
+[ext_resource type="PackedScene" uid="uid://dvwva0tl5kluy" path="res://Escenas/sala_5_mvp.tscn" id="7_vpms2"]
+[ext_resource type="PackedScene" uid="uid://cxsqxworvqf3n" path="res://Escenas/Enemigo.tscn" id="9_4tyll"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4tyll"]
+size = Vector2(702, 1525)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jvy4y"]
+size = Vector2(415, 1410)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tkba6"]
+size = Vector2(377, 866)
+
+[node name="Mapa_MVP" type="Node2D"]
+script = ExtResource("1_tom58")
+
+[node name="Sala_1_MVP" parent="." instance=ExtResource("2_106sa")]
+
+[node name="Door" parent="Sala_1_MVP" index="4" node_paths=PackedStringArray("puerta_destino")]
+puerta_destino = NodePath("../../Sala_2_MVP/Door2")
+
+[node name="AudioStreamPlayer2D" parent="Sala_1_MVP/Door" index="1"]
+volume_db = 10.892
+
+[node name="Sala_2_MVP" parent="." instance=ExtResource("3_106sa")]
+
+[node name="ShopDoor1" parent="Sala_2_MVP" index="4" node_paths=PackedStringArray("puerta_destino")]
+puerta_destino = NodePath("../../Sala_3_MVP_Tienda/ShopDoor2")
+
+[node name="TreasureRoomDoor1" parent="Sala_2_MVP" index="5" node_paths=PackedStringArray("puerta_destino")]
+puerta_destino = NodePath("../../Sala_4_MVP_Tesoro/TreasureRoomDoor2")
+
+[node name="Boss Door1" parent="Sala_2_MVP" index="6" node_paths=PackedStringArray("puerta_destino")]
+puerta_destino = NodePath("../../Sala_5_mvp_boss/BossDoor2")
+
+[node name="Door2" parent="Sala_2_MVP" index="7" node_paths=PackedStringArray("puerta_destino")]
+z_index = 11
+puerta_destino = NodePath("../../Sala_1_MVP/Door")
+
+[node name="CollisionShape2D" parent="Sala_2_MVP/Door2/Area2D" index="0"]
+position = Vector2(0, -110)
+
+[node name="Boss" parent="Sala_2_MVP/Door2/Area2D" index="1" instance=ExtResource("4_bum83")]
+position = Vector2(-5777, -19)
+
+[node name="Sala_3_MVP_Tienda" parent="." instance=ExtResource("4_46gnt")]
+
+[node name="ShopDoor2" parent="Sala_3_MVP_Tienda" index="5" node_paths=PackedStringArray("puerta_destino")]
+puerta_destino = NodePath("../../Sala_2_MVP/ShopDoor1")
+
+[node name="Sala_4_MVP_Tesoro" parent="." instance=ExtResource("5_vpms2")]
+
+[node name="TreasureRoomDoor2" parent="Sala_4_MVP_Tesoro" index="5" node_paths=PackedStringArray("puerta_destino")]
+puerta_destino = NodePath("../../Sala_2_MVP/TreasureRoomDoor1")
+offset_aparicion = Vector2(-35, 0)
+
+[node name="AudioStreamPlayer2D" parent="Sala_4_MVP_Tesoro/Palanca 2" index="2"]
+stream = null
+
+[node name="Personaje" parent="." instance=ExtResource("1_3pyab")]
+
+[node name="Sala_5_mvp_boss" parent="." instance=ExtResource("7_vpms2")]
+
+[node name="BossDoor2" parent="Sala_5_mvp_boss" index="14" node_paths=PackedStringArray("puerta_destino")]
+puerta_destino = NodePath("../../Sala_2_MVP/Boss Door1")
+
+[node name="Enemigo" parent="." instance=ExtResource("9_4tyll")]
+position = Vector2(1087, -32)
+
+[node name="Enemigo2" parent="." instance=ExtResource("9_4tyll")]
+position = Vector2(1089, -92)
+
+[node name="Enemigo3" parent="." instance=ExtResource("9_4tyll")]
+position = Vector2(1040, -91)
+
+[node name="Enemigo4" parent="." instance=ExtResource("9_4tyll")]
+position = Vector2(996, -89)
+
+[node name="Enemigo5" parent="." instance=ExtResource("9_4tyll")]
+position = Vector2(949, -91)
+
+[node name="Enemigo6" parent="." instance=ExtResource("9_4tyll")]
+position = Vector2(902, -90)
+
+[node name="Enemigo7" parent="." instance=ExtResource("9_4tyll")]
+position = Vector2(901, -35)
+
+[node name="Enemigo8" parent="." instance=ExtResource("9_4tyll")]
+position = Vector2(969, -31)
+
+[node name="Enemigo9" parent="." instance=ExtResource("9_4tyll")]
+position = Vector2(1036, -31)
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_mask = 5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(493, 499.5)
+shape = SubResource("RectangleShape2D_4tyll")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(1033, 910)
+shape = SubResource("RectangleShape2D_4tyll")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-23, 2008)
+shape = SubResource("RectangleShape2D_4tyll")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(1523, 528)
+shape = SubResource("RectangleShape2D_4tyll")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-342.5, 553)
+shape = SubResource("RectangleShape2D_jvy4y")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(493, 499.5)
+shape = SubResource("RectangleShape2D_4tyll")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(1.5, 553)
+shape = SubResource("RectangleShape2D_tkba6")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(1001, -610)
+shape = SubResource("RectangleShape2D_tkba6")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-1581, -584)
+shape = SubResource("RectangleShape2D_tkba6")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-1207, -1095)
+shape = SubResource("RectangleShape2D_tkba6")
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-1944, -1033)
+shape = SubResource("RectangleShape2D_tkba6")
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-1579, -1764)
+shape = SubResource("RectangleShape2D_tkba6")
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-19, -580)
+shape = SubResource("RectangleShape2D_tkba6")
+
+[editable path="Sala_1_MVP"]
+[editable path="Sala_2_MVP"]
+[editable path="Sala_3_MVP_Tienda"]
+[editable path="Sala_4_MVP_Tesoro"]
+[editable path="Sala_5_mvp_boss"]

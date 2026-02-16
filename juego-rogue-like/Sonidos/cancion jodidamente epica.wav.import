@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ds1v4qc6834wb"
+path="res://.godot/imported/cancion jodidamente epica.wav-d3ef932ed6c7f98a510453375dc4a705.sample"
+
+[deps]
+
+source_file="res://Sonidos/cancion jodidamente epica.wav"
+dest_files=["res://.godot/imported/cancion jodidamente epica.wav-d3ef932ed6c7f98a510453375dc4a705.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=2
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

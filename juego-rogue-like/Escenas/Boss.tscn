@@ -1,0 +1,2036 @@
+[gd_scene load_steps=445 format=3 uid="uid://cr7c341trvk1r"]
+
+[ext_resource type="Script" uid="uid://ltencgaoarvm" path="res://Scripts/Boss.gd" id="2_x1bmr"]
+[ext_resource type="Texture2D" uid="uid://bc7txmbq1n8st" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Charge/OgreArmor-Charge-E_01.png" id="3_rbrdv"]
+[ext_resource type="Texture2D" uid="uid://piihmdsjhlox" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Charge/OgreArmor-Charge-E_02.png" id="4_nhyy8"]
+[ext_resource type="Texture2D" uid="uid://b2et3y3mir4xc" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Charge/OgreArmor-Charge-E_03.png" id="5_ekph7"]
+[ext_resource type="Texture2D" uid="uid://cp25u70qgfyxq" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Charge/OgreArmor-Charge-E_04.png" id="6_a8kjb"]
+[ext_resource type="Texture2D" uid="uid://big5qdevknv2m" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Charge/OgreArmor-Charge-E_05.png" id="7_oi1dp"]
+[ext_resource type="Texture2D" uid="uid://bgpq3ee1uswt3" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Charge/OgreArmor-Charge-E_06.png" id="8_ljb7k"]
+[ext_resource type="Texture2D" uid="uid://bm5jrrp4c7gu4" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Charge/OgreArmor-Charge-E_07.png" id="9_l31sr"]
+[ext_resource type="Texture2D" uid="uid://tpxqx5bvq5bl" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Charge/OgreArmor-Charge-E_08.png" id="10_4apxs"]
+[ext_resource type="Texture2D" uid="uid://del318xp76tfi" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Charge/OgreArmor-Charge-N_01.png" id="11_ds2r0"]
+[ext_resource type="Texture2D" uid="uid://cvxrfvkaos3u6" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Charge/OgreArmor-Charge-N_02.png" id="12_r0yg2"]
+[ext_resource type="Texture2D" uid="uid://do3igy3ect4il" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Charge/OgreArmor-Charge-N_03.png" id="13_qcytn"]
+[ext_resource type="Texture2D" uid="uid://dmx6s5iv37qtj" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Charge/OgreArmor-Charge-N_04.png" id="14_nuds0"]
+[ext_resource type="Texture2D" uid="uid://chkienusjhrcs" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Charge/OgreArmor-Charge-N_05.png" id="15_nvcin"]
+[ext_resource type="Texture2D" uid="uid://b4grnidyuyu1r" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Charge/OgreArmor-Charge-N_06.png" id="16_o550p"]
+[ext_resource type="Texture2D" uid="uid://c5xxwl774uywq" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Charge/OgreArmor-Charge-N_07.png" id="17_o7on0"]
+[ext_resource type="Texture2D" uid="uid://cktch1funxjmu" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Charge/OgreArmor-Charge-N_08.png" id="18_gnakn"]
+[ext_resource type="Texture2D" uid="uid://bf7d4y4et2dw" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Charge/OgreArmor-Charge-NE_01.png" id="19_rmcw1"]
+[ext_resource type="Texture2D" uid="uid://dwqgkokcotnq0" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Charge/OgreArmor-Charge-NE_02.png" id="20_nqwfb"]
+[ext_resource type="Texture2D" uid="uid://8o6mncq35mv3" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Charge/OgreArmor-Charge-NE_03.png" id="21_0syn7"]
+[ext_resource type="Texture2D" uid="uid://ddorb6lp1q0os" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Charge/OgreArmor-Charge-NE_04.png" id="22_atdva"]
+[ext_resource type="Texture2D" uid="uid://boje5bovpet4y" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Charge/OgreArmor-Charge-NE_05.png" id="23_kdlgi"]
+[ext_resource type="Texture2D" uid="uid://hn33e1wmsxh6" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Charge/OgreArmor-Charge-NE_06.png" id="24_mx5ks"]
+[ext_resource type="Texture2D" uid="uid://c26u27eftqs7e" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Charge/OgreArmor-Charge-NE_07.png" id="25_5ivir"]
+[ext_resource type="Texture2D" uid="uid://ck3b76b8dvra" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Charge/OgreArmor-Charge-NE_08.png" id="26_w4iua"]
+[ext_resource type="Texture2D" uid="uid://cdedfflotptnv" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Death/OgreArmor-Death-E_01.png" id="27_bldmh"]
+[ext_resource type="Texture2D" uid="uid://b1qxh0ghjrjr6" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Charge/OgreArmor-Charge-S_01.png" id="27_eu41o"]
+[ext_resource type="Texture2D" uid="uid://6a83g2iakasb" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Charge/OgreArmor-Charge-S_02.png" id="28_lgywp"]
+[ext_resource type="Texture2D" uid="uid://t0akokvvu6ow" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Death/OgreArmor-Death-E_02.png" id="28_uwj4m"]
+[ext_resource type="Texture2D" uid="uid://drll5nppwe42l" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Death/OgreArmor-Death-E_03.png" id="29_s3x7f"]
+[ext_resource type="Texture2D" uid="uid://c8n5iiqx8m6fn" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Charge/OgreArmor-Charge-S_03.png" id="29_x31y3"]
+[ext_resource type="Texture2D" uid="uid://da2pb7dcpv5qu" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Charge/OgreArmor-Charge-S_04.png" id="30_o4nti"]
+[ext_resource type="Texture2D" uid="uid://bquuhiuocd273" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Death/OgreArmor-Death-E_04.png" id="30_rd434"]
+[ext_resource type="Texture2D" uid="uid://bpuqdh5y4ho42" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Charge/OgreArmor-Charge-S_05.png" id="31_qc5r3"]
+[ext_resource type="Texture2D" uid="uid://715pn7emq86h" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Death/OgreArmor-Death-E_05.png" id="31_xhhwm"]
+[ext_resource type="Texture2D" uid="uid://beqk3kwbipiqf" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Charge/OgreArmor-Charge-S_06.png" id="32_mk3qb"]
+[ext_resource type="Texture2D" uid="uid://cpc7t4f12alq2" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Death/OgreArmor-Death-E_06.png" id="32_ox2mt"]
+[ext_resource type="Texture2D" uid="uid://be0b8avjvgfch" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Charge/OgreArmor-Charge-S_07.png" id="33_6u0gb"]
+[ext_resource type="Texture2D" uid="uid://cxvl32fq5aoo8" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Death/OgreArmor-Death-E_07.png" id="33_cb85t"]
+[ext_resource type="Texture2D" uid="uid://d3u35kmkp4klu" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Death/OgreArmor-Death-E_08.png" id="34_eex82"]
+[ext_resource type="Texture2D" uid="uid://d0ou2on8nwn7c" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Charge/OgreArmor-Charge-S_08.png" id="34_xv4cn"]
+[ext_resource type="Texture2D" uid="uid://slvy6m30fsl8" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Charge/OgreArmor-Charge-SE_01.png" id="35_h4wke"]
+[ext_resource type="Texture2D" uid="uid://6lopcfchkt77" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Death/OgreArmor-Death-E_09.png" id="35_ypdke"]
+[ext_resource type="Texture2D" uid="uid://cfcxycnaopwck" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Charge/OgreArmor-Charge-SE_02.png" id="36_83qf4"]
+[ext_resource type="Texture2D" uid="uid://djdmxdi2qi72e" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Death/OgreArmor-Death-E_10.png" id="36_x74ql"]
+[ext_resource type="Texture2D" uid="uid://dstgkqshihybm" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Charge/OgreArmor-Charge-SE_03.png" id="37_8ai6y"]
+[ext_resource type="Texture2D" uid="uid://d2ip87pfr5y7v" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Death/OgreArmor-Death-E_11.png" id="37_lk2y1"]
+[ext_resource type="Texture2D" uid="uid://bicuury1uoymx" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Death/OgreArmor-Death-E_12.png" id="38_ntdv2"]
+[ext_resource type="Texture2D" uid="uid://fj5qdfdg5fqs" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Charge/OgreArmor-Charge-SE_04.png" id="38_yhca5"]
+[ext_resource type="Texture2D" uid="uid://wt51l5r5ou1r" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Charge/OgreArmor-Charge-SE_05.png" id="39_ksr5w"]
+[ext_resource type="Texture2D" uid="uid://b3bj0my04ml1r" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Death/OgreArmor-Death-N_01.png" id="39_x18se"]
+[ext_resource type="Texture2D" uid="uid://dckoswss18uf" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Death/OgreArmor-Death-N_02.png" id="40_crf7g"]
+[ext_resource type="Texture2D" uid="uid://bvmol70lmc400" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Charge/OgreArmor-Charge-SE_06.png" id="40_dlngk"]
+[ext_resource type="Texture2D" uid="uid://bp5mkv7qnlrym" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Death/OgreArmor-Death-N_03.png" id="41_bk0g1"]
+[ext_resource type="Texture2D" uid="uid://bvrcllw7p4abi" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Charge/OgreArmor-Charge-SE_07.png" id="41_odyik"]
+[ext_resource type="Texture2D" uid="uid://cfq72y4re2qoa" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Death/OgreArmor-Death-N_04.png" id="42_oxw8i"]
+[ext_resource type="Texture2D" uid="uid://c07j1wcv7tp3n" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Charge/OgreArmor-Charge-SE_08.png" id="42_p0dh3"]
+[ext_resource type="Texture2D" uid="uid://dy1kdglw6jm0x" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Death/OgreArmor-Death-N_05.png" id="43_jec6k"]
+[ext_resource type="Texture2D" uid="uid://cbkcf110xofu7" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Death/OgreArmor-Death-N_06.png" id="44_d6afe"]
+[ext_resource type="Texture2D" uid="uid://bfg38x6r4ly31" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Death/OgreArmor-Death-N_07.png" id="45_ook3p"]
+[ext_resource type="Texture2D" uid="uid://ce7hv7r2akxpg" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Death/OgreArmor-Death-N_09.png" id="46_p0rs1"]
+[ext_resource type="Texture2D" uid="uid://biye5nc1eaaei" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Death/OgreArmor-Death-N_10.png" id="47_mqwml"]
+[ext_resource type="Texture2D" uid="uid://clxvcwxry5ng4" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Death/OgreArmor-Death-N_11.png" id="48_nf7o2"]
+[ext_resource type="Texture2D" uid="uid://df8xpt8pyawcq" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Death/OgreArmor-Death-N_12.png" id="49_65ad5"]
+[ext_resource type="Texture2D" uid="uid://vg452rjvmrsd" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Death/OgreArmor-Death-NE_01.png" id="50_4dtu7"]
+[ext_resource type="Texture2D" uid="uid://dvavmjuggq1xq" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Death/OgreArmor-Death-NE_02.png" id="51_iyjf8"]
+[ext_resource type="Texture2D" uid="uid://dfaptrk3l852o" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Death/OgreArmor-Death-NE_03.png" id="52_4opdg"]
+[ext_resource type="Texture2D" uid="uid://colw4oxfvh7m5" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Death/OgreArmor-Death-NE_04.png" id="53_jnvlo"]
+[ext_resource type="Texture2D" uid="uid://bxpf7ny1wb0bn" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Death/OgreArmor-Death-NE_05.png" id="54_2bkmu"]
+[ext_resource type="Texture2D" uid="uid://bn64vf0y0p6bm" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Death/OgreArmor-Death-NE_06.png" id="55_d6jkg"]
+[ext_resource type="Texture2D" uid="uid://swqx05l5acfm" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Death/OgreArmor-Death-NE_07.png" id="56_i7d42"]
+[ext_resource type="Texture2D" uid="uid://bupvrhn7ay8iq" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Death/OgreArmor-Death-NE_08.png" id="57_afu6f"]
+[ext_resource type="Texture2D" uid="uid://de7hmbc64prdu" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Death/OgreArmor-Death-NE_09.png" id="58_b2ak6"]
+[ext_resource type="Texture2D" uid="uid://i4y1ra63taq" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Death/OgreArmor-Death-NE_10.png" id="59_7hc8j"]
+[ext_resource type="Texture2D" uid="uid://db0m3qog83u1e" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Death/OgreArmor-Death-NE_11.png" id="60_whjg4"]
+[ext_resource type="Texture2D" uid="uid://bowh8q5avl4ex" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Death/OgreArmor-Death-NE_12.png" id="61_5onkj"]
+[ext_resource type="Texture2D" uid="uid://bfrsulg30xsbg" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Damaged/OgreArmor-Damaged-E_01.png" id="62_6m37d"]
+[ext_resource type="Texture2D" uid="uid://c88rskbhc8um5" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Damaged/OgreArmor-Damaged-E_02.png" id="63_wuyhy"]
+[ext_resource type="Texture2D" uid="uid://6u8fmsnm5twe" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Damaged/OgreArmor-Damaged-E_03.png" id="64_l16hc"]
+[ext_resource type="Texture2D" uid="uid://b0n0db8efaqbs" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Damaged/OgreArmor-Damaged-E_04.png" id="65_jrfc4"]
+[ext_resource type="Texture2D" uid="uid://b0188pqldhj51" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Damaged/OgreArmor-Damaged-E_05.png" id="66_bctec"]
+[ext_resource type="Texture2D" uid="uid://7qj18tuow01s" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Damaged/OgreArmor-Damaged-E_06.png" id="67_l7i2h"]
+[ext_resource type="Texture2D" uid="uid://qbh27kjhgua6" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Damaged/OgreArmor-Damaged-N_01.png" id="68_shohv"]
+[ext_resource type="Texture2D" uid="uid://cq0ydj02lsem8" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Damaged/OgreArmor-Damaged-N_02.png" id="69_7vlqk"]
+[ext_resource type="Texture2D" uid="uid://brqqdyqjd03ww" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Damaged/OgreArmor-Damaged-N_03.png" id="70_pekch"]
+[ext_resource type="Texture2D" uid="uid://bse77rjrdrtqo" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Damaged/OgreArmor-Damaged-N_04.png" id="71_md2kn"]
+[ext_resource type="Texture2D" uid="uid://dkrwxi1xiuxb7" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Damaged/OgreArmor-Damaged-N_05.png" id="72_sladm"]
+[ext_resource type="Texture2D" uid="uid://dkkkmabtnag7h" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Damaged/OgreArmor-Damaged-N_06.png" id="73_x7ckn"]
+[ext_resource type="Texture2D" uid="uid://dd2stddlyrb6i" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Damaged/OgreArmor-Damaged-NE_01.png" id="74_gx7jm"]
+[ext_resource type="Texture2D" uid="uid://c6pa8rp73ik07" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Damaged/OgreArmor-Damaged-NE_02.png" id="75_hgeih"]
+[ext_resource type="Texture2D" uid="uid://bxj1nqsi6ii2n" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Damaged/OgreArmor-Damaged-NE_03.png" id="76_i6cpm"]
+[ext_resource type="Texture2D" uid="uid://bo6t0h6rcb0ih" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Damaged/OgreArmor-Damaged-NE_04.png" id="77_p8nyy"]
+[ext_resource type="Texture2D" uid="uid://6otama4u72dm" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Death/OgreArmor-Death-S_01.png" id="78_l2ueq"]
+[ext_resource type="Texture2D" uid="uid://bbia2rigc2lpd" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Damaged/OgreArmor-Damaged-NE_05.png" id="78_tvif1"]
+[ext_resource type="Texture2D" uid="uid://cj4y212bny2ea" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Death/OgreArmor-Death-S_02.png" id="79_5ly01"]
+[ext_resource type="Texture2D" uid="uid://lpet6bjqr7lw" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Damaged/OgreArmor-Damaged-NE_06.png" id="79_om2ie"]
+[ext_resource type="Texture2D" uid="uid://qtb1w7oyd8d8" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Idle/OgreArmor-idle-E_01.png" id="80_1ip4x"]
+[ext_resource type="Texture2D" uid="uid://bmci1e5bu7w3k" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Death/OgreArmor-Death-S_03.png" id="80_7ql47"]
+[ext_resource type="Texture2D" uid="uid://baaiqt4nygaxb" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Idle/OgreArmor-idle-E_02.png" id="81_5q1i2"]
+[ext_resource type="Texture2D" uid="uid://c1gr0cf561ohy" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Death/OgreArmor-Death-S_04.png" id="81_kemol"]
+[ext_resource type="Texture2D" uid="uid://c6stx3b745x10" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Death/OgreArmor-Death-S_05.png" id="82_5p65a"]
+[ext_resource type="Texture2D" uid="uid://dhhji1ky2wh2p" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Idle/OgreArmor-idle-E_03.png" id="82_mdy26"]
+[ext_resource type="Texture2D" uid="uid://defljo1jrtq62" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Idle/OgreArmor-idle-E_04.png" id="83_0tx5c"]
+[ext_resource type="Texture2D" uid="uid://dvtth1rklm4su" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Death/OgreArmor-Death-S_06.png" id="83_gf0ip"]
+[ext_resource type="Texture2D" uid="uid://bbt4tpe32ofho" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Idle/OgreArmor-idle-E_05.png" id="84_5ger5"]
+[ext_resource type="Texture2D" uid="uid://b61rg1mxfmyre" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Death/OgreArmor-Death-S_07.png" id="84_nqjoo"]
+[ext_resource type="Texture2D" uid="uid://b6pg7fwjfli86" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Idle/OgreArmor-idle-E_06.png" id="85_hbbae"]
+[ext_resource type="Texture2D" uid="uid://c3kmv424tpwb" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Death/OgreArmor-Death-S_08.png" id="85_x3i4y"]
+[ext_resource type="Texture2D" uid="uid://bthahntaucwcs" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Idle/OgreArmor-idle-E_07.png" id="86_d5t8g"]
+[ext_resource type="Texture2D" uid="uid://dt401v0ewa54p" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Death/OgreArmor-Death-S_09.png" id="86_xc5yv"]
+[ext_resource type="Texture2D" uid="uid://cjcnjjf3rgxut" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Death/OgreArmor-Death-S_10.png" id="87_pu66v"]
+[ext_resource type="Texture2D" uid="uid://d2qocvcse54lk" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Idle/OgreArmor-idle-E_08.png" id="87_rl2v4"]
+[ext_resource type="Texture2D" uid="uid://bg0vs7cx8a7ed" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Idle/OgreArmor-idle-E_09.png" id="88_nbe6t"]
+[ext_resource type="Texture2D" uid="uid://bbdi7r41lxloh" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Death/OgreArmor-Death-S_11.png" id="88_v8n3f"]
+[ext_resource type="Texture2D" uid="uid://bqf4vohknigia" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Idle/OgreArmor-idle-E_10.png" id="89_4jytf"]
+[ext_resource type="Texture2D" uid="uid://m17rs1mopnh4" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Death/OgreArmor-Death-S_12.png" id="89_uwfec"]
+[ext_resource type="Texture2D" uid="uid://cpvf2ms7gf80h" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Idle/OgreArmor-idle-E_11.png" id="90_jcgvj"]
+[ext_resource type="Texture2D" uid="uid://cara6pcwaxk3g" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/death/OgreArmor-Death-SE_01.png" id="90_jpfmf"]
+[ext_resource type="Texture2D" uid="uid://b8ilnuecju3kh" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Idle/OgreArmor-idle-N_01.png" id="91_54jeq"]
+[ext_resource type="Texture2D" uid="uid://b3jilibipvakl" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/death/OgreArmor-Death-SE_02.png" id="91_y5m8b"]
+[ext_resource type="Texture2D" uid="uid://dmb623rh4tubp" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/death/OgreArmor-Death-SE_03.png" id="92_ksc1q"]
+[ext_resource type="Texture2D" uid="uid://bs1kdqbxg84td" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Idle/OgreArmor-idle-N_02.png" id="92_yeayh"]
+[ext_resource type="Texture2D" uid="uid://brjmncbew6b3j" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/death/OgreArmor-Death-SE_04.png" id="93_an2k8"]
+[ext_resource type="Texture2D" uid="uid://biiovcg4wfh83" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Idle/OgreArmor-idle-N_03.png" id="93_fein5"]
+[ext_resource type="Texture2D" uid="uid://xfygaelkxwmp" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/death/OgreArmor-Death-SE_05.png" id="94_qbq7c"]
+[ext_resource type="Texture2D" uid="uid://bclpma0n5lx6s" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Idle/OgreArmor-idle-N_04.png" id="94_yxxmg"]
+[ext_resource type="Texture2D" uid="uid://tgd2yaxb5b2q" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Idle/OgreArmor-idle-N_05.png" id="95_tbjrl"]
+[ext_resource type="Texture2D" uid="uid://duymunxtsgp38" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/death/OgreArmor-Death-SE_06.png" id="95_y6h1c"]
+[ext_resource type="Texture2D" uid="uid://2ps0hr1dpj5x" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/death/OgreArmor-Death-SE_07.png" id="96_3hooh"]
+[ext_resource type="Texture2D" uid="uid://coyx50koj6ufg" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Idle/OgreArmor-idle-N_06.png" id="96_mdux7"]
+[ext_resource type="Texture2D" uid="uid://fh65631gn8c8" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/death/OgreArmor-Death-SE_08.png" id="97_8eqkq"]
+[ext_resource type="Texture2D" uid="uid://b8xpu4q0wbd4r" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Idle/OgreArmor-idle-N_07.png" id="97_pmgmu"]
+[ext_resource type="Texture2D" uid="uid://c78alq3hd02sf" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/death/OgreArmor-Death-SE_09.png" id="98_aoc0u"]
+[ext_resource type="Texture2D" uid="uid://chab3agov60ba" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Idle/OgreArmor-idle-N_08.png" id="98_bumds"]
+[ext_resource type="Texture2D" uid="uid://ccas72f63no13" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Idle/OgreArmor-idle-N_09.png" id="99_674jg"]
+[ext_resource type="Texture2D" uid="uid://x1r1l38vk8do" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/death/OgreArmor-Death-SE_10.png" id="99_b7stl"]
+[ext_resource type="Texture2D" uid="uid://6wkm1ec1sg07" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/death/OgreArmor-Death-SE_11.png" id="100_5ous8"]
+[ext_resource type="Texture2D" uid="uid://beobjnbnc5y3i" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Idle/OgreArmor-idle-N_10.png" id="100_burfl"]
+[ext_resource type="Texture2D" uid="uid://nyrj60m5j6jy" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/death/OgreArmor-Death-SE_12.png" id="101_0d6n1"]
+[ext_resource type="Texture2D" uid="uid://d1cobue2f747l" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Idle/OgreArmor-idle-N_11.png" id="101_y6c0d"]
+[ext_resource type="Texture2D" uid="uid://ja3ptf03sirw" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Idle/OgreArmor-idle-NE_01.png" id="102_w7rwm"]
+[ext_resource type="Texture2D" uid="uid://1w8wdfg4r2gb" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Idle/OgreArmor-idle-NE_02.png" id="103_658g7"]
+[ext_resource type="Texture2D" uid="uid://cmkjb4dpofoi8" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Idle/OgreArmor-idle-NE_03.png" id="104_bfp8u"]
+[ext_resource type="Texture2D" uid="uid://cmpw0pj7xdrph" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Idle/OgreArmor-idle-NE_04.png" id="105_sufou"]
+[ext_resource type="Texture2D" uid="uid://4jiiovw84hfx" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Idle/OgreArmor-idle-NE_05.png" id="106_yshxj"]
+[ext_resource type="Texture2D" uid="uid://nk42l008pvwp" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Idle/OgreArmor-idle-NE_06.png" id="107_6olkn"]
+[ext_resource type="Texture2D" uid="uid://0c0qu40yjdae" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Idle/OgreArmor-idle-NE_07.png" id="108_2eo8y"]
+[ext_resource type="Texture2D" uid="uid://rrtoj5l86byk" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Idle/OgreArmor-idle-NE_08.png" id="109_pgj8c"]
+[ext_resource type="Texture2D" uid="uid://cty7sbg0a06m5" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Idle/OgreArmor-idle-NE_09.png" id="110_g7xpr"]
+[ext_resource type="Texture2D" uid="uid://blokp1wqiw3ph" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Idle/OgreArmor-idle-NE_10.png" id="111_xd4if"]
+[ext_resource type="Texture2D" uid="uid://x8chcsbtcwmd" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Idle/OgreArmor-idle-NE_11.png" id="112_q5rjk"]
+[ext_resource type="Texture2D" uid="uid://d1x37i75lckfe" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack A/OgreArmor-AttackA-E_01.png" id="113_usuwc"]
+[ext_resource type="Texture2D" uid="uid://o5a7yo8c7ayj" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack A/OgreArmor-AttackA-E_02.png" id="114_83pfr"]
+[ext_resource type="Texture2D" uid="uid://bjokxlicqd6lf" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack A/OgreArmor-AttackA-E_03.png" id="115_ke6nu"]
+[ext_resource type="Texture2D" uid="uid://cxvcrrc7t7a4u" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack A/OgreArmor-AttackA-E_04.png" id="116_t7odo"]
+[ext_resource type="Texture2D" uid="uid://dybmphd3ra1ux" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack A/OgreArmor-AttackA-E_05.png" id="117_p3epy"]
+[ext_resource type="Texture2D" uid="uid://cip2e4lhrh0se" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack A/OgreArmor-AttackA-E_06.png" id="118_i3w6h"]
+[ext_resource type="Texture2D" uid="uid://2nwrx12ou4en" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack A/OgreArmor-AttackA-E_07.png" id="119_015s4"]
+[ext_resource type="Texture2D" uid="uid://cdiuppg3rq5lh" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack A/OgreArmor-AttackA-E_08.png" id="120_rypyo"]
+[ext_resource type="Texture2D" uid="uid://bh0m83e2f3mn" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Damaged/OgreArmor-Damaged-S_01.png" id="120_u805n"]
+[ext_resource type="Texture2D" uid="uid://bcmh0u770y7ms" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Damaged/OgreArmor-Damaged-S_02.png" id="121_eydnk"]
+[ext_resource type="Texture2D" uid="uid://bkyqirkgj58w4" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack A/OgreArmor-AttackA-N_01.png" id="121_qtpmm"]
+[ext_resource type="Texture2D" uid="uid://cput1m56pxms7" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Damaged/OgreArmor-Damaged-S_03.png" id="122_26d72"]
+[ext_resource type="Texture2D" uid="uid://bbr42pjm0n2d7" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack A/OgreArmor-AttackA-N_02.png" id="122_nlb7j"]
+[ext_resource type="Texture2D" uid="uid://lvsi3j4b2fky" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Damaged/OgreArmor-Damaged-S_04.png" id="123_ewxn0"]
+[ext_resource type="Texture2D" uid="uid://cq3klwvwc7nqq" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack A/OgreArmor-AttackA-N_03.png" id="123_ugl0q"]
+[ext_resource type="Texture2D" uid="uid://n7dobbott3le" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Damaged/OgreArmor-Damaged-S_05.png" id="124_1pafj"]
+[ext_resource type="Texture2D" uid="uid://dnw57icrgj2c6" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack A/OgreArmor-AttackA-N_04.png" id="124_lxkfs"]
+[ext_resource type="Texture2D" uid="uid://33pcxemy54t0" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Damaged/OgreArmor-Damaged-S_06.png" id="125_8wmrd"]
+[ext_resource type="Texture2D" uid="uid://yxc57rsgkacb" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack A/OgreArmor-AttackA-N_05.png" id="125_x4h5n"]
+[ext_resource type="Texture2D" uid="uid://c11qlml2ymfqx" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Damaged/OgreArmor-Damaged-SE_01.png" id="126_1x40c"]
+[ext_resource type="Texture2D" uid="uid://bvg764xn8etjd" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack A/OgreArmor-AttackA-N_06.png" id="126_pf4xx"]
+[ext_resource type="Texture2D" uid="uid://cntuww7ygu4r0" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack A/OgreArmor-AttackA-N_07.png" id="127_j0g37"]
+[ext_resource type="Texture2D" uid="uid://no5aajd15l42" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Damaged/OgreArmor-Damaged-SE_02.png" id="127_rxqo8"]
+[ext_resource type="Texture2D" uid="uid://b50uu0i53qcyj" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Damaged/OgreArmor-Damaged-SE_03.png" id="128_gchyg"]
+[ext_resource type="Texture2D" uid="uid://njq6fxt5twf8" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack A/OgreArmor-AttackA-N_08.png" id="128_ndwcb"]
+[ext_resource type="Texture2D" uid="uid://cgscs4qn71fws" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack C/OgreArmor-AttackC-E_01.png" id="129_fupf0"]
+[ext_resource type="Texture2D" uid="uid://db3ut822rgknc" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Damaged/OgreArmor-Damaged-SE_04.png" id="129_n76l0"]
+[ext_resource type="Texture2D" uid="uid://33p7mlpxhjdp" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack C/OgreArmor-AttackC-E_02.png" id="130_1jtmn"]
+[ext_resource type="Texture2D" uid="uid://ln22725x5u1f" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Damaged/OgreArmor-Damaged-SE_05.png" id="130_c6bqg"]
+[ext_resource type="Texture2D" uid="uid://copdl2yjug2yk" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack C/OgreArmor-AttackC-E_03.png" id="131_4wbos"]
+[ext_resource type="Texture2D" uid="uid://oj0o3nlfux00" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Damaged/OgreArmor-Damaged-SE_06.png" id="131_f1bwi"]
+[ext_resource type="Texture2D" uid="uid://gnjtuuvyiq2i" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack C/OgreArmor-AttackC-E_04.png" id="132_ss6p1"]
+[ext_resource type="Texture2D" uid="uid://do2ulq82x055l" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack C/OgreArmor-AttackC-E_05.png" id="133_af7iw"]
+[ext_resource type="Texture2D" uid="uid://bp8g1lainrdxc" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack C/OgreArmor-AttackC-E_06.png" id="134_fknwm"]
+[ext_resource type="Texture2D" uid="uid://bunuw7dyjlx1h" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack C/OgreArmor-AttackC-E_07.png" id="135_m3b6a"]
+[ext_resource type="Texture2D" uid="uid://do5s6u6prt5j3" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack C/OgreArmor-AttackC-E_08.png" id="136_ymii3"]
+[ext_resource type="Texture2D" uid="uid://brknwpgnit7sy" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack C/OgreArmor-AttackC-E_09.png" id="137_vgtlp"]
+[ext_resource type="Texture2D" uid="uid://bdb8lrtob5nfc" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack C/OgreArmor-AttackC-E_10.png" id="138_8l8lb"]
+[ext_resource type="Texture2D" uid="uid://de8bevecehc1d" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack C/OgreArmor-AttackC-E_11.png" id="139_faqnk"]
+[ext_resource type="Texture2D" uid="uid://b0g5rm3e5dqb7" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack C/OgreArmor-AttackC-N_01.png" id="140_h6ogu"]
+[ext_resource type="Texture2D" uid="uid://dldekg40mnv0j" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack C/OgreArmor-AttackC-N_02.png" id="141_aah3l"]
+[ext_resource type="Texture2D" uid="uid://cijkxjtwnop25" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack C/OgreArmor-AttackC-N_03.png" id="142_a00ho"]
+[ext_resource type="Texture2D" uid="uid://dilhkc4qdsg5" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack C/OgreArmor-AttackC-N_04.png" id="143_2a5rq"]
+[ext_resource type="Texture2D" uid="uid://cnvj68gxw4kbj" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack C/OgreArmor-AttackC-N_05.png" id="144_y02u2"]
+[ext_resource type="Texture2D" uid="uid://c44tn4gqqadpv" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack C/OgreArmor-AttackC-N_06.png" id="145_yjrhv"]
+[ext_resource type="Texture2D" uid="uid://b2kqbyo5rhmyk" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack C/OgreArmor-AttackC-N_07.png" id="146_hgikw"]
+[ext_resource type="Texture2D" uid="uid://g4rboyac260w" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack C/OgreArmor-AttackC-N_08.png" id="147_4bnnf"]
+[ext_resource type="Texture2D" uid="uid://dproan485qo2v" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack C/OgreArmor-AttackC-N_09.png" id="148_3hytr"]
+[ext_resource type="Texture2D" uid="uid://dm81retkf0v63" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack C/OgreArmor-AttackC-N_10.png" id="149_q18bu"]
+[ext_resource type="Texture2D" uid="uid://qsjjtmaboah" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack C/OgreArmor-AttackC-N_11.png" id="150_e8c23"]
+[ext_resource type="Texture2D" uid="uid://cf1ayqtsirx6p" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Walk/OgreArmor-Walk-E_01.png" id="151_23xtw"]
+[ext_resource type="Texture2D" uid="uid://kxnc0h1idv8l" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Walk/OgreArmor-Walk-E_02.png" id="152_m60hf"]
+[ext_resource type="Texture2D" uid="uid://b572nhn6ki4pc" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Walk/OgreArmor-Walk-E_03.png" id="153_t40me"]
+[ext_resource type="Texture2D" uid="uid://dd7ujj4653lha" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Walk/OgreArmor-Walk-E_04.png" id="154_8gum3"]
+[ext_resource type="Texture2D" uid="uid://35q286u0qupp" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Walk/OgreArmor-Walk-E_05.png" id="155_rdwry"]
+[ext_resource type="Texture2D" uid="uid://dv883k8vconxn" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Walk/OgreArmor-Walk-E_06.png" id="156_msoor"]
+[ext_resource type="Texture2D" uid="uid://cwsy31dak5lc0" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Walk/OgreArmored-Walk-N_01.png" id="157_dha4u"]
+[ext_resource type="Texture2D" uid="uid://b7peni61p66o4" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Walk/OgreArmored-Walk-N_02.png" id="158_1iuks"]
+[ext_resource type="Texture2D" uid="uid://clqvrvm583cgc" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Walk/OgreArmored-Walk-N_03.png" id="159_x0myq"]
+[ext_resource type="Texture2D" uid="uid://bvkh47ssrykye" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Walk/OgreArmored-Walk-N_04.png" id="160_kx4vm"]
+[ext_resource type="Texture2D" uid="uid://bwhgsorntnd5s" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Walk/OgreArmored-Walk-N_05.png" id="161_savid"]
+[ext_resource type="Texture2D" uid="uid://dnsd716y6frx7" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Walk/OgreArmored-Walk-N_06.png" id="162_136jf"]
+[ext_resource type="Texture2D" uid="uid://drbugw2cjrscu" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Idle/OgreArmor-idle-S_01.png" id="165_c8nkx"]
+[ext_resource type="Texture2D" uid="uid://cctn8fv75kk7f" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Idle/OgreArmor-idle-S_02.png" id="166_fnkcb"]
+[ext_resource type="Texture2D" uid="uid://o7ssppahm1fp" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Idle/OgreArmor-idle-S_03.png" id="167_jwbrw"]
+[ext_resource type="Texture2D" uid="uid://bdq0a502xnbix" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Idle/OgreArmor-idle-S_04.png" id="168_c4nig"]
+[ext_resource type="Texture2D" uid="uid://brlg5pbahhrcp" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Idle/OgreArmor-idle-S_05.png" id="169_ycx5u"]
+[ext_resource type="Texture2D" uid="uid://6yievw0amtr2" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Idle/OgreArmor-idle-S_06.png" id="170_wutrs"]
+[ext_resource type="Texture2D" uid="uid://cgr17erl2ncec" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Idle/OgreArmor-idle-S_07.png" id="171_j7ot4"]
+[ext_resource type="Texture2D" uid="uid://d34b4gmo0v14f" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Idle/OgreArmor-idle-S_08.png" id="172_5l3pb"]
+[ext_resource type="Texture2D" uid="uid://d2mx8w6ut4kr" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Idle/OgreArmor-idle-S_09.png" id="173_voy3v"]
+[ext_resource type="Texture2D" uid="uid://drk1t3dka23uu" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Idle/OgreArmor-idle-S_10.png" id="174_cu47b"]
+[ext_resource type="Texture2D" uid="uid://naj6cveo1jur" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Idle/OgreArmor-idle-S_11.png" id="175_0wbiw"]
+[ext_resource type="Texture2D" uid="uid://c7831wa8mx1ip" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Idle/OgreArmor-Idle-SE_01.png" id="176_6ya5n"]
+[ext_resource type="Texture2D" uid="uid://2fwvwpp4qt4b" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Idle/OgreArmor-Idle-SE_02.png" id="177_kdf3e"]
+[ext_resource type="Texture2D" uid="uid://dha3wfivrx1vc" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Idle/OgreArmor-Idle-SE_03.png" id="178_ce4nw"]
+[ext_resource type="Texture2D" uid="uid://dad150iqxro5a" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Idle/OgreArmor-Idle-SE_04.png" id="179_mxsvo"]
+[ext_resource type="Texture2D" uid="uid://oqgvew6prtbj" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Idle/OgreArmor-Idle-SE_05.png" id="180_yqhtl"]
+[ext_resource type="Texture2D" uid="uid://dt37edj87ta4a" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Idle/OgreArmor-Idle-SE_06.png" id="181_pewts"]
+[ext_resource type="Texture2D" uid="uid://dl4myw80ogssk" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Idle/OgreArmor-Idle-SE_07.png" id="182_hiri2"]
+[ext_resource type="Texture2D" uid="uid://b7q1c6soewxnr" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Idle/OgreArmor-Idle-SE_08.png" id="183_16j6s"]
+[ext_resource type="Texture2D" uid="uid://cvfalewyx52dg" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Idle/OgreArmor-Idle-SE_09.png" id="184_ags74"]
+[ext_resource type="Texture2D" uid="uid://begaa2rtoi3iw" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Idle/OgreArmor-Idle-SE_10.png" id="185_2j7ag"]
+[ext_resource type="Texture2D" uid="uid://b2tqqmoruxhyn" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Idle/OgreArmor-Idle-SE_11.png" id="186_7t4qp"]
+[ext_resource type="Texture2D" uid="uid://yrudg3yyasqk" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack A/OgreArmor-AttackA-NE_01.png" id="203_4y1wa"]
+[ext_resource type="Texture2D" uid="uid://duncf5wfkanfh" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack A/OgreArmor-AttackA-NE_02.png" id="204_qv0ys"]
+[ext_resource type="Texture2D" uid="uid://b8koluwj0cywx" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack A/OgreArmor-AttackA-NE_03.png" id="205_w3u4s"]
+[ext_resource type="Texture2D" uid="uid://cg1ructlgk5ef" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack A/OgreArmor-AttackA-NE_04.png" id="206_ptru6"]
+[ext_resource type="Texture2D" uid="uid://buuck30xak4x8" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack A/OgreArmor-AttackA-NE_05.png" id="207_syona"]
+[ext_resource type="Texture2D" uid="uid://nxl4o5vgmdhb" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack A/OgreArmor-AttackA-NE_06.png" id="208_2q8jr"]
+[ext_resource type="Texture2D" uid="uid://b1xhj7lx4xwhu" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack A/OgreArmor-AttackA-NE_07.png" id="209_xavas"]
+[ext_resource type="Texture2D" uid="uid://b2u5w0j5y42bn" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack A/OgreArmor-AttackA-NE_08.png" id="210_rsqa2"]
+[ext_resource type="Texture2D" uid="uid://cceebawak8s4o" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack A/OgreArmor-AttackA-S_01.png" id="211_mbe8y"]
+[ext_resource type="Texture2D" uid="uid://c6fxm6pclrdsu" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack A/OgreArmor-AttackA-S_02.png" id="212_3chwl"]
+[ext_resource type="Texture2D" uid="uid://gswqcnrgflly" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack A/OgreArmor-AttackA-S_03.png" id="213_k3rv4"]
+[ext_resource type="Texture2D" uid="uid://3q5ll7rshrxh" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack A/OgreArmor-AttackA-S_04.png" id="214_01842"]
+[ext_resource type="Texture2D" uid="uid://dd1t716d36w8b" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack A/OgreArmor-AttackA-S_05.png" id="215_hxqgx"]
+[ext_resource type="Texture2D" uid="uid://pqjt2ltxooke" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack A/OgreArmor-AttackA-S_06.png" id="216_1dikc"]
+[ext_resource type="Texture2D" uid="uid://b6cpeb2la1qy" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack A/OgreArmor-AttackA-S_07.png" id="217_c57gd"]
+[ext_resource type="Texture2D" uid="uid://c1c3jdbw364p3" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack A/OgreArmor-AttackA-S_08.png" id="218_xxhiq"]
+[ext_resource type="Texture2D" uid="uid://d2fesx6gaykis" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack A/OgreArmor-AttackA-SE_01.png" id="219_w80gn"]
+[ext_resource type="Texture2D" uid="uid://cx72fys5vgdpl" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack A/OgreArmor-AttackA-SE_02.png" id="220_jlofr"]
+[ext_resource type="Texture2D" uid="uid://dt5b5ftor22i5" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack A/OgreArmor-AttackA-SE_03.png" id="221_0qpaj"]
+[ext_resource type="Texture2D" uid="uid://d1lb5bj7pwiwx" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack A/OgreArmor-AttackA-SE_04.png" id="222_0eaqr"]
+[ext_resource type="Texture2D" uid="uid://cg14hmpjt2r5w" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack A/OgreArmor-AttackA-SE_05.png" id="223_8be0v"]
+[ext_resource type="Texture2D" uid="uid://ce3ne328qy7qb" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack A/OgreArmor-AttackA-SE_06.png" id="224_hjc3j"]
+[ext_resource type="Texture2D" uid="uid://ckby1fmwsedfg" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack A/OgreArmor-AttackA-SE_07.png" id="225_bgukr"]
+[ext_resource type="Texture2D" uid="uid://bqtqdhphcxqp3" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack A/OgreArmor-AttackA-SE_08.png" id="226_xcm8e"]
+[ext_resource type="Texture2D" uid="uid://b8xwwcahptchg" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack C/OgreArmor-AttackC-NE_01.png" id="249_rxk1i"]
+[ext_resource type="Texture2D" uid="uid://hlgwh5eodq40" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack C/OgreArmor-AttackC-NE_02.png" id="250_0slph"]
+[ext_resource type="Texture2D" uid="uid://cy6rj63piqw7w" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack C/OgreArmor-AttackC-NE_03.png" id="251_kwd33"]
+[ext_resource type="Texture2D" uid="uid://xyptuh67x5in" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack C/OgreArmor-AttackC-NE_04.png" id="252_hup7j"]
+[ext_resource type="Texture2D" uid="uid://ds8a1b1ajmdp5" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack C/OgreArmor-AttackC-NE_05.png" id="253_uf3nu"]
+[ext_resource type="Texture2D" uid="uid://llx33p6qx2fd" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack C/OgreArmor-AttackC-NE_06.png" id="254_ad5fb"]
+[ext_resource type="Texture2D" uid="uid://uvlpbb8w0nak" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack C/OgreArmor-AttackC-NE_07.png" id="255_bpsah"]
+[ext_resource type="Texture2D" uid="uid://dsdlboremc4ke" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack C/OgreArmor-AttackC-NE_08.png" id="256_0lwmm"]
+[ext_resource type="Texture2D" uid="uid://j5xns02cadrq" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack C/OgreArmor-AttackC-NE_09.png" id="257_xt4fb"]
+[ext_resource type="Texture2D" uid="uid://bmlu6mfdwrxmw" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack C/OgreArmor-AttackC-NE_10.png" id="258_wsumg"]
+[ext_resource type="Texture2D" uid="uid://ck72v01vwejq1" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack C/OgreArmor-AttackC-NE_11.png" id="259_j86qa"]
+[ext_resource type="Texture2D" uid="uid://b6eri8mkret4t" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack C/OgreArmor-AttackC-S_01.png" id="260_aivax"]
+[ext_resource type="Texture2D" uid="uid://csqmu8ty8ya0t" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack C/OgreArmor-AttackC-S_02.png" id="261_ht3i6"]
+[ext_resource type="Texture2D" uid="uid://ty6we0dji7vg" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack C/OgreArmor-AttackC-S_03.png" id="262_pyr7y"]
+[ext_resource type="Texture2D" uid="uid://bl4ylotqgwnsu" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack C/OgreArmor-AttackC-S_04.png" id="263_23x3d"]
+[ext_resource type="Texture2D" uid="uid://bxfpxgxjijjad" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack C/OgreArmor-AttackC-S_05.png" id="264_pte34"]
+[ext_resource type="Texture2D" uid="uid://by5oa8i5vvjwo" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack C/OgreArmor-AttackC-S_06.png" id="265_qf3ym"]
+[ext_resource type="Texture2D" uid="uid://bcerx20t0h2n8" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack C/OgreArmor-AttackC-S_07.png" id="266_gu7jl"]
+[ext_resource type="Texture2D" uid="uid://dc6a7cgnudqx0" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack C/OgreArmor-AttackC-S_08.png" id="267_2v2b2"]
+[ext_resource type="Texture2D" uid="uid://ccj56ov0vynhp" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack C/OgreArmor-AttackC-S_09.png" id="268_jcihp"]
+[ext_resource type="Texture2D" uid="uid://blm37t06p7k3u" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack C/OgreArmor-AttackC-S_10.png" id="269_ka28c"]
+[ext_resource type="Texture2D" uid="uid://cnr70b8yvnvgr" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack C/OgreArmor-AttackC-S_11.png" id="270_j6g71"]
+[ext_resource type="Texture2D" uid="uid://ciyo7lcvivmxx" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack C/OgreArmor-AttackC-SE_01.png" id="271_ysx2y"]
+[ext_resource type="Texture2D" uid="uid://lpfhmr1ite6d" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack C/OgreArmor-AttackC-SE_02.png" id="272_e42cu"]
+[ext_resource type="Texture2D" uid="uid://d3ehitm7f28in" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack C/OgreArmor-AttackC-SE_03.png" id="273_88snl"]
+[ext_resource type="Texture2D" uid="uid://bll73pw1bdjh1" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack C/OgreArmor-AttackC-SE_04.png" id="274_jfq5n"]
+[ext_resource type="Texture2D" uid="uid://ca4apx35wpehn" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack C/OgreArmor-AttackC-SE_05.png" id="275_smc1d"]
+[ext_resource type="Texture2D" uid="uid://c68rbbarhb6pq" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack C/OgreArmor-AttackC-SE_06.png" id="276_5uaf0"]
+[ext_resource type="Texture2D" uid="uid://4gnmlx7pikfk" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack C/OgreArmor-AttackC-SE_07.png" id="277_kekac"]
+[ext_resource type="Texture2D" uid="uid://q24bierl4862" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack C/OgreArmor-AttackC-SE_08.png" id="278_hwky6"]
+[ext_resource type="Texture2D" uid="uid://bbs447fq67hgn" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack C/OgreArmor-AttackC-SE_09.png" id="279_lbpfq"]
+[ext_resource type="Texture2D" uid="uid://xxcrds5wje6" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack C/OgreArmor-AttackC-SE_10.png" id="280_6xq1t"]
+[ext_resource type="Texture2D" uid="uid://c8valrn2d2yfv" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack C/OgreArmor-AttackC-SE_11.png" id="281_m625n"]
+[ext_resource type="Texture2D" uid="uid://djjol7s45ty4t" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack B/OgreArmor-AttackB-E_01.png" id="282_jhb35"]
+[ext_resource type="Texture2D" uid="uid://c54sm1tvcxn2l" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack B/OgreArmor-AttackB-E_02.png" id="283_yivvv"]
+[ext_resource type="Texture2D" uid="uid://c86sn03q6noi2" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack B/OgreArmor-AttackB-E_03.png" id="284_j8en1"]
+[ext_resource type="Texture2D" uid="uid://dn18cm6ws5ihc" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack B/OgreArmor-AttackB-E_04.png" id="285_w1gs7"]
+[ext_resource type="Texture2D" uid="uid://t6u7ucffhlxk" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack B/OgreArmor-AttackB-E_05.png" id="286_ewox3"]
+[ext_resource type="Texture2D" uid="uid://50ikpfwd8nf5" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack B/OgreArmor-AttackB-E_06.png" id="287_q87x5"]
+[ext_resource type="Texture2D" uid="uid://cqgoixkmonbca" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/East/Attack B/OgreArmor-AttackB-E_07.png" id="288_n257r"]
+[ext_resource type="Texture2D" uid="uid://cbo0b0inr4g7a" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack B/OgreArmor-AttackB-N_01.png" id="289_vdg40"]
+[ext_resource type="Texture2D" uid="uid://b1rwcjfgypc68" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack B/OgreArmor-AttackB-N_02.png" id="290_buo3r"]
+[ext_resource type="Texture2D" uid="uid://yq3a0vwhrxj6" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack B/OgreArmor-AttackB-N_03.png" id="291_k1evq"]
+[ext_resource type="Texture2D" uid="uid://dap3ka4aqm0ts" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack B/OgreArmor-AttackB-N_04.png" id="292_7ayxj"]
+[ext_resource type="Texture2D" uid="uid://dmshnhfqnofi1" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack B/OgreArmor-AttackB-N_05.png" id="293_m8jtq"]
+[ext_resource type="Texture2D" uid="uid://d3vyo3ghmp4dv" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack B/OgreArmor-AttackB-N_06.png" id="294_nfm6f"]
+[ext_resource type="Texture2D" uid="uid://dltejjt68ia1l" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North/Attack B/OgreArmor-AttackB-N_07.png" id="295_kaf72"]
+[ext_resource type="Texture2D" uid="uid://dfeo7gqm0kmdb" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack B/OgreArmor-AttackB-NE_01.png" id="296_qgcks"]
+[ext_resource type="Texture2D" uid="uid://ffost61hc0nb" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack B/OgreArmor-AttackB-NE_02.png" id="297_6dtpp"]
+[ext_resource type="Texture2D" uid="uid://7coaaa57etam" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack B/OgreArmor-AttackB-NE_03.png" id="298_q67ip"]
+[ext_resource type="Texture2D" uid="uid://cdy30qcqfku5b" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack B/OgreArmor-AttackB-NE_04.png" id="299_tl7bv"]
+[ext_resource type="Texture2D" uid="uid://hvx7ra1ertpw" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack B/OgreArmor-AttackB-NE_05.png" id="300_uhi0r"]
+[ext_resource type="Texture2D" uid="uid://0enq3o0ovypy" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack B/OgreArmor-AttackB-NE_06.png" id="301_5b7br"]
+[ext_resource type="Texture2D" uid="uid://dh6cdq0dmh65c" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Attack B/OgreArmor-AttackB-NE_07.png" id="302_dfhdl"]
+[ext_resource type="Texture2D" uid="uid://cw34ulnxi3ulb" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack B/OgreArmor-attackB-S_01.png" id="303_tq2ik"]
+[ext_resource type="Texture2D" uid="uid://cjmkft8wyvmks" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack B/OgreArmor-attackB-S_02.png" id="304_103gq"]
+[ext_resource type="Texture2D" uid="uid://5uua458ciwtc" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack B/OgreArmor-attackB-S_03.png" id="305_a2r4v"]
+[ext_resource type="Texture2D" uid="uid://cv8gtcb8gsmw7" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack B/OgreArmor-attackB-S_04.png" id="306_2jd6l"]
+[ext_resource type="Texture2D" uid="uid://dl4ylpf3nagwn" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack B/OgreArmor-attackB-S_05.png" id="307_yi7a1"]
+[ext_resource type="Texture2D" uid="uid://bjquny63ooiym" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack B/OgreArmor-attackB-S_06.png" id="308_dhccw"]
+[ext_resource type="Texture2D" uid="uid://3hlj8580qt3r" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Attack B/OgreArmor-attackB-S_07.png" id="309_p40a8"]
+[ext_resource type="Texture2D" uid="uid://dmr8gqykn0mll" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack B/OgreArmor-AttackB-SE_01.png" id="310_y4n5v"]
+[ext_resource type="Texture2D" uid="uid://drtdg1kqyiggc" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack B/OgreArmor-AttackB-SE_02.png" id="311_sjtt7"]
+[ext_resource type="Texture2D" uid="uid://cl6k5l7c4p31y" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack B/OgreArmor-AttackB-SE_03.png" id="312_dkgdu"]
+[ext_resource type="Texture2D" uid="uid://y2pjcsfjdjyb" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack B/OgreArmor-AttackB-SE_04.png" id="313_xlrod"]
+[ext_resource type="Texture2D" uid="uid://ci0eroyr4aowm" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack B/OgreArmor-AttackB-SE_05.png" id="314_kv1uh"]
+[ext_resource type="Texture2D" uid="uid://qva3jty8ud2n" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack B/OgreArmor-AttackB-SE_06.png" id="315_kwio8"]
+[ext_resource type="Texture2D" uid="uid://dxpromrykhjql" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Attack B/OgreArmor-AttackB-SE_07.png" id="316_fhd4q"]
+[ext_resource type="Texture2D" uid="uid://u8m7ej5wqcku" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Walk/OgreArmor-Walk-NE_01.png" id="329_4d38y"]
+[ext_resource type="Texture2D" uid="uid://dyp6x2f1harna" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Walk/OgreArmor-Walk-NE_02.png" id="330_rnbfm"]
+[ext_resource type="Texture2D" uid="uid://dgoq376ty8dtw" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Walk/OgreArmor-Walk-NE_03.png" id="331_lew8q"]
+[ext_resource type="Texture2D" uid="uid://gh403lbwvgel" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Walk/OgreArmor-Walk-NE_04.png" id="332_mx0dc"]
+[ext_resource type="Texture2D" uid="uid://b4irr2mwu0ubo" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Walk/OgreArmor-Walk-NE_05.png" id="333_ygpt2"]
+[ext_resource type="Texture2D" uid="uid://uy8jsny0dsc2" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/North East/Walk/OgreArmor-Walk-NE_06.png" id="334_txp3b"]
+[ext_resource type="Texture2D" uid="uid://rsrpkl6g3s73" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Walk/OgreArmor-Walk-S_01.png" id="335_6wvnl"]
+[ext_resource type="Texture2D" uid="uid://ch5s35spir6ce" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Walk/OgreArmor-Walk-S_02.png" id="336_lv081"]
+[ext_resource type="Texture2D" uid="uid://r2ahn2e18luu" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Walk/OgreArmor-Walk-S_03.png" id="337_1hlr4"]
+[ext_resource type="Texture2D" uid="uid://b4gxiucf827w1" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Walk/OgreArmor-Walk-S_04.png" id="338_i0lgp"]
+[ext_resource type="Texture2D" uid="uid://dcle5clhgu3gg" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Walk/OgreArmor-Walk-S_05.png" id="339_ogsv5"]
+[ext_resource type="Texture2D" uid="uid://chtbwjlrh104f" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South/Walk/OgreArmor-Walk-S_06.png" id="340_t5m3q"]
+[ext_resource type="Texture2D" uid="uid://dh5hsr8isardp" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Walk/OgreArmor-Walk-SE_01.png" id="341_m2d3r"]
+[ext_resource type="Texture2D" uid="uid://blyil7nb476n4" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Walk/OgreArmor-Walk-SE_02.png" id="342_eaxq8"]
+[ext_resource type="Texture2D" uid="uid://u77hmy2r2llq" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Walk/OgreArmor-Walk-SE_03.png" id="343_f0gqv"]
+[ext_resource type="Texture2D" uid="uid://c2wetkvfhc0vv" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Walk/OgreArmor-Walk-SE_04.png" id="344_rvulo"]
+[ext_resource type="Texture2D" uid="uid://cr7hwawcdesa2" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Walk/OgreArmor-Walk-SE_05.png" id="345_tpf74"]
+[ext_resource type="Texture2D" uid="uid://b2ytgqy2l750d" path="res://Sprites/Personajes/The Ogre-Armored/The Ogre-Armored/South East/Walk/OgreArmor-Walk-SE_06.png" id="346_ws7fb"]
+[ext_resource type="AudioStream" uid="uid://ds438kvqsl7q" path="res://Sonidos/HitBoss.wav" id="347_x31y3"]
+[ext_resource type="AudioStream" uid="uid://d2wionywocpqa" path="res://Sonidos/DeathBoss.wav" id="348_o4nti"]
+[ext_resource type="AudioStream" uid="uid://bkjbk4mdqn77s" path="res://Sonidos/Ataque1.wav" id="349_mk3qb"]
+[ext_resource type="AudioStream" uid="uid://c5eweln1ho5lc" path="res://Sonidos/Ataque-2.wav" id="350_6u0gb"]
+[ext_resource type="AudioStream" uid="uid://d2bgq2nij8ftq" path="res://Sonidos/Ataque3-enemigo.wav" id="351_xv4cn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qloq4"]
+atlas = ExtResource("3_rbrdv")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0v5nw"]
+atlas = ExtResource("4_nhyy8")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_81tqp"]
+atlas = ExtResource("5_ekph7")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ecr5"]
+atlas = ExtResource("6_a8kjb")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_akpjm"]
+atlas = ExtResource("7_oi1dp")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mulj8"]
+atlas = ExtResource("8_ljb7k")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2s47h"]
+atlas = ExtResource("9_l31sr")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rh3cr"]
+atlas = ExtResource("10_4apxs")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s8rxb"]
+atlas = ExtResource("11_ds2r0")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sku3j"]
+atlas = ExtResource("12_r0yg2")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xwlot"]
+atlas = ExtResource("13_qcytn")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_avsro"]
+atlas = ExtResource("14_nuds0")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u86ia"]
+atlas = ExtResource("15_nvcin")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5sahs"]
+atlas = ExtResource("16_o550p")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qo6m3"]
+atlas = ExtResource("17_o7on0")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kucg6"]
+atlas = ExtResource("18_gnakn")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cjkra"]
+atlas = ExtResource("27_bldmh")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cem0e"]
+atlas = ExtResource("28_uwj4m")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yk3kc"]
+atlas = ExtResource("29_s3x7f")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_56qo2"]
+atlas = ExtResource("30_rd434")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b4vhp"]
+atlas = ExtResource("31_xhhwm")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s146w"]
+atlas = ExtResource("32_ox2mt")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ib0pk"]
+atlas = ExtResource("33_cb85t")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eu41o"]
+atlas = ExtResource("34_eex82")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lgywp"]
+atlas = ExtResource("35_ypdke")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x31y3"]
+atlas = ExtResource("36_x74ql")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o4nti"]
+atlas = ExtResource("37_lk2y1")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qc5r3"]
+atlas = ExtResource("38_ntdv2")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mk3qb"]
+atlas = ExtResource("39_x18se")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6u0gb"]
+atlas = ExtResource("40_crf7g")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xv4cn"]
+atlas = ExtResource("41_bk0g1")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h4wke"]
+atlas = ExtResource("42_oxw8i")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_83qf4"]
+atlas = ExtResource("43_jec6k")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ai6y"]
+atlas = ExtResource("44_d6afe")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yhca5"]
+atlas = ExtResource("44_d6afe")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ksr5w"]
+atlas = ExtResource("45_ook3p")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dlngk"]
+atlas = ExtResource("46_p0rs1")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_odyik"]
+atlas = ExtResource("47_mqwml")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p0dh3"]
+atlas = ExtResource("48_nf7o2")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l2ueq"]
+atlas = ExtResource("49_65ad5")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ly01"]
+atlas = ExtResource("62_6m37d")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ql47"]
+atlas = ExtResource("63_wuyhy")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kemol"]
+atlas = ExtResource("64_l16hc")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5p65a"]
+atlas = ExtResource("65_jrfc4")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gf0ip"]
+atlas = ExtResource("66_bctec")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nqjoo"]
+atlas = ExtResource("67_l7i2h")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x3i4y"]
+atlas = ExtResource("68_shohv")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xc5yv"]
+atlas = ExtResource("69_7vlqk")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pu66v"]
+atlas = ExtResource("70_pekch")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v8n3f"]
+atlas = ExtResource("71_md2kn")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uwfec"]
+atlas = ExtResource("72_sladm")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jpfmf"]
+atlas = ExtResource("73_x7ckn")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y5m8b"]
+atlas = ExtResource("80_1ip4x")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ksc1q"]
+atlas = ExtResource("81_5q1i2")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_an2k8"]
+atlas = ExtResource("82_mdy26")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qbq7c"]
+atlas = ExtResource("83_0tx5c")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y6h1c"]
+atlas = ExtResource("84_5ger5")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3hooh"]
+atlas = ExtResource("85_hbbae")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8eqkq"]
+atlas = ExtResource("86_d5t8g")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aoc0u"]
+atlas = ExtResource("87_rl2v4")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7stl"]
+atlas = ExtResource("88_nbe6t")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ous8"]
+atlas = ExtResource("89_4jytf")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0d6n1"]
+atlas = ExtResource("90_jcgvj")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u805n"]
+atlas = ExtResource("113_usuwc")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eydnk"]
+atlas = ExtResource("114_83pfr")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_26d72"]
+atlas = ExtResource("115_ke6nu")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ewxn0"]
+atlas = ExtResource("116_t7odo")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1pafj"]
+atlas = ExtResource("117_p3epy")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8wmrd"]
+atlas = ExtResource("118_i3w6h")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1x40c"]
+atlas = ExtResource("119_015s4")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rxqo8"]
+atlas = ExtResource("120_rypyo")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gchyg"]
+atlas = ExtResource("129_fupf0")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n76l0"]
+atlas = ExtResource("130_1jtmn")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c6bqg"]
+atlas = ExtResource("131_4wbos")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f1bwi"]
+atlas = ExtResource("132_ss6p1")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c8nkx"]
+atlas = ExtResource("133_af7iw")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fnkcb"]
+atlas = ExtResource("134_fknwm")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jwbrw"]
+atlas = ExtResource("135_m3b6a")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c4nig"]
+atlas = ExtResource("136_ymii3")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ycx5u"]
+atlas = ExtResource("137_vgtlp")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wutrs"]
+atlas = ExtResource("138_8l8lb")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j7ot4"]
+atlas = ExtResource("139_faqnk")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5l3pb"]
+atlas = ExtResource("151_23xtw")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_voy3v"]
+atlas = ExtResource("152_m60hf")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cu47b"]
+atlas = ExtResource("153_t40me")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0wbiw"]
+atlas = ExtResource("154_8gum3")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ya5n"]
+atlas = ExtResource("155_rdwry")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kdf3e"]
+atlas = ExtResource("156_msoor")
+region = Rect2(0, 0, 147, 144)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_72rsm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qloq4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0v5nw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_81tqp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ecr5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_akpjm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mulj8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2s47h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rh3cr")
+}],
+"loop": false,
+"name": &"bcharge",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s8rxb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sku3j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xwlot")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_avsro")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u86ia")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5sahs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qo6m3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kucg6")
+}],
+"loop": false,
+"name": &"bcharge_north",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_rmcw1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_nqwfb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_0syn7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_atdva")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_kdlgi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_mx5ks")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_5ivir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_w4iua")
+}],
+"loop": false,
+"name": &"bcharge_northE",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_eu41o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_lgywp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_x31y3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_o4nti")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_qc5r3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_mk3qb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_6u0gb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_xv4cn")
+}],
+"loop": false,
+"name": &"bcharge_south",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("35_h4wke")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_83qf4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_8ai6y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_yhca5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_ksr5w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_dlngk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_odyik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_p0dh3")
+}],
+"loop": false,
+"name": &"bcharge_southE",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cjkra")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cem0e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yk3kc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_56qo2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b4vhp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s146w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ib0pk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eu41o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lgywp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x31y3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o4nti")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qc5r3")
+}],
+"loop": false,
+"name": &"bdeath",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mk3qb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6u0gb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xv4cn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h4wke")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_83qf4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ai6y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yhca5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ksr5w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dlngk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_odyik")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p0dh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l2ueq")
+}],
+"loop": false,
+"name": &"bdeath_north",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("50_4dtu7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_iyjf8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_4opdg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_jnvlo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_2bkmu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_d6jkg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_i7d42")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_afu6f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_b2ak6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_7hc8j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_whjg4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_5onkj")
+}],
+"loop": false,
+"name": &"bdeath_northE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("78_l2ueq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_5ly01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_7ql47")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_kemol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_5p65a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_gf0ip")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_nqjoo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_x3i4y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_xc5yv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_pu66v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_v8n3f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_uwfec")
+}],
+"loop": false,
+"name": &"bdeath_south",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("90_jpfmf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_y5m8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_ksc1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_an2k8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_qbq7c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_y6h1c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_3hooh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_8eqkq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_aoc0u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_b7stl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_5ous8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_0d6n1")
+}],
+"loop": false,
+"name": &"bdeath_southE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ly01")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ql47")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kemol")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5p65a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gf0ip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nqjoo")
+}],
+"loop": false,
+"name": &"bdmg",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x3i4y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xc5yv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pu66v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v8n3f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uwfec")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jpfmf")
+}],
+"loop": false,
+"name": &"bdmg_north",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("74_gx7jm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_hgeih")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_i6cpm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_p8nyy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_tvif1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_om2ie")
+}],
+"loop": false,
+"name": &"bdmg_northE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("120_u805n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121_eydnk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_26d72")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_ewxn0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_1pafj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("125_8wmrd")
+}],
+"loop": false,
+"name": &"bdmg_south",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("126_1x40c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127_rxqo8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128_gchyg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("129_n76l0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("130_c6bqg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("131_f1bwi")
+}],
+"loop": false,
+"name": &"bdmg_southE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y5m8b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ksc1q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_an2k8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qbq7c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y6h1c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3hooh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8eqkq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aoc0u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7stl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ous8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0d6n1")
+}],
+"loop": false,
+"name": &"bidle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("91_54jeq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_yeayh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_fein5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_yxxmg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_tbjrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_mdux7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_pmgmu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_bumds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_674jg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_burfl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_y6c0d")
+}],
+"loop": false,
+"name": &"bidle_north",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("102_w7rwm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_658g7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_bfp8u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_sufou")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_yshxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_6olkn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_2eo8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_pgj8c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_g7xpr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_xd4if")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_q5rjk")
+}],
+"loop": false,
+"name": &"bidle_northE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("165_c8nkx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("166_fnkcb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("167_jwbrw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("168_c4nig")
+}, {
+"duration": 1.0,
+"texture": ExtResource("169_ycx5u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("170_wutrs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("171_j7ot4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("172_5l3pb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("173_voy3v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("174_cu47b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("175_0wbiw")
+}],
+"loop": false,
+"name": &"bidle_south",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("176_6ya5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("177_kdf3e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("178_ce4nw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("179_mxsvo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("180_yqhtl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("181_pewts")
+}, {
+"duration": 1.0,
+"texture": ExtResource("182_hiri2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183_16j6s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_ags74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185_2j7ag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("186_7t4qp")
+}],
+"loop": false,
+"name": &"bidle_southE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u805n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eydnk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_26d72")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ewxn0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1pafj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8wmrd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1x40c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rxqo8")
+}],
+"loop": false,
+"name": &"bmelee1",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("121_qtpmm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_nlb7j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_ugl0q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_lxkfs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("125_x4h5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("126_pf4xx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127_j0g37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128_ndwcb")
+}],
+"loop": false,
+"name": &"bmelee1_north",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("203_4y1wa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("204_qv0ys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("205_w3u4s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("206_ptru6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("207_syona")
+}, {
+"duration": 1.0,
+"texture": ExtResource("208_2q8jr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("209_xavas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("210_rsqa2")
+}],
+"loop": false,
+"name": &"bmelee1_northE",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("211_mbe8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("212_3chwl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("213_k3rv4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("214_01842")
+}, {
+"duration": 1.0,
+"texture": ExtResource("215_hxqgx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("216_1dikc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("217_c57gd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("218_xxhiq")
+}],
+"loop": false,
+"name": &"bmelee1_south",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("219_w80gn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("220_jlofr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("221_0qpaj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("222_0eaqr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("223_8be0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("224_hjc3j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("225_bgukr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("226_xcm8e")
+}],
+"loop": false,
+"name": &"bmelee1_southE",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gchyg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n76l0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c6bqg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f1bwi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c8nkx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fnkcb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jwbrw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c4nig")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ycx5u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wutrs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j7ot4")
+}],
+"loop": false,
+"name": &"bmelee2",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("140_h6ogu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("141_aah3l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("142_a00ho")
+}, {
+"duration": 1.0,
+"texture": ExtResource("143_2a5rq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("144_y02u2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("145_yjrhv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("146_hgikw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("147_4bnnf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("148_3hytr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("149_q18bu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("150_e8c23")
+}],
+"loop": false,
+"name": &"bmelee2_north",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("249_rxk1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("250_0slph")
+}, {
+"duration": 1.0,
+"texture": ExtResource("251_kwd33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("252_hup7j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("253_uf3nu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("254_ad5fb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("255_bpsah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("256_0lwmm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("257_xt4fb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("258_wsumg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("259_j86qa")
+}],
+"loop": false,
+"name": &"bmelee2_northE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("260_aivax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("261_ht3i6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("262_pyr7y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("263_23x3d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("264_pte34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("265_qf3ym")
+}, {
+"duration": 1.0,
+"texture": ExtResource("266_gu7jl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("267_2v2b2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("268_jcihp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("269_ka28c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("270_j6g71")
+}],
+"loop": false,
+"name": &"bmelee2_south",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("271_ysx2y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("272_e42cu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("273_88snl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("274_jfq5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("275_smc1d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("276_5uaf0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("277_kekac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("278_hwky6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("279_lbpfq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("280_6xq1t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("281_m625n")
+}],
+"loop": false,
+"name": &"bmelee2_southE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("282_jhb35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("283_yivvv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("284_j8en1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("285_w1gs7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("286_ewox3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("287_q87x5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("288_n257r")
+}],
+"loop": false,
+"name": &"bmelee3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("289_vdg40")
+}, {
+"duration": 1.0,
+"texture": ExtResource("290_buo3r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("291_k1evq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("292_7ayxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("293_m8jtq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("294_nfm6f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("295_kaf72")
+}],
+"loop": false,
+"name": &"bmelee3_north",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("296_qgcks")
+}, {
+"duration": 1.0,
+"texture": ExtResource("297_6dtpp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("298_q67ip")
+}, {
+"duration": 1.0,
+"texture": ExtResource("299_tl7bv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("300_uhi0r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("301_5b7br")
+}, {
+"duration": 1.0,
+"texture": ExtResource("302_dfhdl")
+}],
+"loop": false,
+"name": &"bmelee3_northE",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("303_tq2ik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("304_103gq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("305_a2r4v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("306_2jd6l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("307_yi7a1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("308_dhccw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("309_p40a8")
+}],
+"loop": false,
+"name": &"bmelee3_south",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("310_y4n5v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("311_sjtt7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("312_dkgdu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("313_xlrod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("314_kv1uh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("315_kwio8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("316_fhd4q")
+}],
+"loop": false,
+"name": &"bmelee3_southE",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5l3pb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_voy3v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cu47b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0wbiw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6ya5n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kdf3e")
+}],
+"loop": false,
+"name": &"brun",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("157_dha4u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("158_1iuks")
+}, {
+"duration": 1.0,
+"texture": ExtResource("159_x0myq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("160_kx4vm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("161_savid")
+}, {
+"duration": 1.0,
+"texture": ExtResource("162_136jf")
+}],
+"loop": false,
+"name": &"brun_north",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("329_4d38y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("330_rnbfm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("331_lew8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("332_mx0dc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("333_ygpt2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("334_txp3b")
+}],
+"loop": false,
+"name": &"brun_northE",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("335_6wvnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("336_lv081")
+}, {
+"duration": 1.0,
+"texture": ExtResource("337_1hlr4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("338_i0lgp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("339_ogsv5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("340_t5m3q")
+}],
+"loop": false,
+"name": &"brun_south",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("341_m2d3r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("342_eaxq8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("343_f0gqv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("344_rvulo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("345_tpf74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("346_ws7fb")
+}],
+"loop": false,
+"name": &"brun_southE",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ndubs"]
+size = Vector2(33.75, 41.57422)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tk545"]
+radius = 14.183329
+height = 45.32658
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pqsqr"]
+radius = 11.638934
+height = 51.821617
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_85pma"]
+radius = 15.541786
+height = 47.29836
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eu41o"]
+radius = 195.20758
+
+[node name="Boss" type="Node2D"]
+
+[node name="Boss" type="CharacterBody2D" parent="."]
+z_index = 5
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("2_x1bmr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Boss"]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_72rsm")
+animation = &"brun_southE"
+offset = Vector2(10, -14.0625)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boss"]
+position = Vector2(0, 3)
+shape = SubResource("RectangleShape2D_ndubs")
+
+[node name="Attack" type="Area2D" parent="Boss"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boss/Attack"]
+position = Vector2(30, 4.000002)
+rotation = 0.7500006
+shape = SubResource("CapsuleShape2D_tk545")
+disabled = true
+
+[node name="Attack_north-attack_northE" type="Area2D" parent="Boss"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boss/Attack_north-attack_northE"]
+position = Vector2(16.000002, -23.000002)
+rotation = 2.048443
+shape = SubResource("CapsuleShape2D_pqsqr")
+disabled = true
+
+[node name="Attack_south-attack_southE" type="Area2D" parent="Boss"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boss/Attack_south-attack_southE"]
+position = Vector2(21, 27.000002)
+rotation = 0.82867444
+shape = SubResource("CapsuleShape2D_85pma")
+disabled = true
+
+[node name="Hitbox" type="Area2D" parent="Boss"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boss/Hitbox"]
+position = Vector2(0, 3)
+shape = SubResource("RectangleShape2D_ndubs")
+
+[node name="AreaDetection" type="Area2D" parent="Boss"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boss/AreaDetection"]
+shape = SubResource("CircleShape2D_eu41o")
+
+[node name="HitAudio" type="AudioStreamPlayer2D" parent="Boss"]
+stream = ExtResource("347_x31y3")
+volume_db = 6.0
+
+[node name="DeathAudio" type="AudioStreamPlayer2D" parent="Boss"]
+stream = ExtResource("348_o4nti")
+volume_db = 6.0
+
+[node name="Attack1Audio" type="AudioStreamPlayer2D" parent="Boss"]
+stream = ExtResource("349_mk3qb")
+volume_db = 6.0
+
+[node name="Attack2Audio" type="AudioStreamPlayer2D" parent="Boss"]
+stream = ExtResource("350_6u0gb")
+volume_db = 6.0
+
+[node name="Attack3Audio" type="AudioStreamPlayer2D" parent="Boss"]
+stream = ExtResource("351_xv4cn")
+volume_db = 6.0

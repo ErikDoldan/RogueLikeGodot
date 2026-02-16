@@ -1,0 +1,160 @@
+[gd_scene load_steps=7 format=3 uid="uid://b40xxpmcydlhs"]
+
+[ext_resource type="Script" uid="uid://la8jhnamsp1s" path="res://Scripts/menupartidas.gd" id="1_3er0q"]
+[ext_resource type="Texture2D" uid="uid://cu7e88if52a82" path="res://Sprites/Tilemaps/Gemini_Generated_Image_dawvomdawvomdawv.png" id="1_r2so1"]
+[ext_resource type="FontFile" uid="uid://dhhsmmeawun0c" path="res://Sprites/Fonts/PixelOperator8-Bold[1].ttf" id="2_3er0q"]
+[ext_resource type="FontFile" uid="uid://ctmcx3gwi2nru" path="res://Sprites/Fonts/PixelOperator8[1].ttf" id="3_gvqew"]
+[ext_resource type="FontFile" uid="uid://cmbo37b4ijg4s" path="res://Sprites/Fonts/PixelOperator8-Bold.ttf" id="5_gvqew"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3er0q"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="menupartidas" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_3er0q")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1231.0
+texture = ExtResource("1_r2so1")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 767.0
+offset_top = 145.0
+offset_right = 1154.0
+offset_bottom = 322.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_3er0q")
+theme_override_font_sizes/font_size = 100
+text = "Jugar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Games" type="VBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 245.0
+offset_top = 392.0
+offset_right = 1711.0
+offset_bottom = 906.0
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="game1" type="Button" parent="Games"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_gvqew")
+theme_override_font_sizes/font_size = 90
+alignment = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Games/game1"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+alignment = 1
+
+[node name="Titulo" type="Label" parent="Games/game1/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_gvqew")
+theme_override_font_sizes/font_size = 50
+
+[node name="Stats" type="Label" parent="Games/game1/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_gvqew")
+theme_override_font_sizes/font_size = 30
+
+[node name="game2" type="Button" parent="Games"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_gvqew")
+theme_override_font_sizes/font_size = 90
+alignment = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Games/game2"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+alignment = 1
+
+[node name="Titulo" type="Label" parent="Games/game2/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_gvqew")
+theme_override_font_sizes/font_size = 50
+
+[node name="Stats" type="Label" parent="Games/game2/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_gvqew")
+theme_override_font_sizes/font_size = 30
+
+[node name="game3" type="Button" parent="Games"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_gvqew")
+theme_override_font_sizes/font_size = 90
+alignment = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Games/game3"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+alignment = 1
+
+[node name="Titulo" type="Label" parent="Games/game3/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_gvqew")
+theme_override_font_sizes/font_size = 50
+
+[node name="Stats" type="Label" parent="Games/game3/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_gvqew")
+theme_override_font_sizes/font_size = 30
+
+[node name="volver" type="Button" parent="."]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 137.0
+offset_bottom = 216.0
+scale = Vector2(1.7393278, 0.7281683)
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 1)
+theme_override_fonts/font = ExtResource("3_gvqew")
+theme_override_font_sizes/font_size = 150
+theme_override_styles/normal = SubResource("StyleBoxFlat_3er0q")
+text = "←"
+
+[node name="HTTP_GetGames" type="HTTPRequest" parent="."]
+
+[connection signal="pressed" from="Games/game1" to="." method="_on_game_1_pressed"]
+[connection signal="pressed" from="Games/game2" to="." method="_on_game_2_pressed"]
+[connection signal="pressed" from="Games/game3" to="." method="_on_game_3_pressed"]
+[connection signal="pressed" from="volver" to="." method="_on_volver_pressed"]

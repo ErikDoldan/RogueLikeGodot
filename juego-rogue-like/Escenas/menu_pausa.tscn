@@ -1,0 +1,115 @@
+[gd_scene load_steps=3 format=3 uid="uid://cex5iuc61h0io"]
+
+[ext_resource type="Script" uid="uid://sijjbbobq3m7" path="res://Scripts/menu_pausa.gd" id="1_u1its"]
+[ext_resource type="FontFile" uid="uid://dhi0q6p2ixhqb" path="res://Sprites/Fonts/PixelOperator8.ttf" id="2_112xm"]
+
+[node name="MenuPausa" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_u1its")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5019608)
+
+[node name="ContenedorBotones" type="VBoxContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -173.0
+offset_top = -176.0
+offset_right = 173.0
+offset_bottom = 176.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="BtnContinuar" type="Button" parent="ContenedorBotones"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_112xm")
+theme_override_font_sizes/font_size = 70
+text = "Continuar"
+
+[node name="BtnAjustes" type="Button" parent="ContenedorBotones"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_112xm")
+theme_override_font_sizes/font_size = 70
+text = "Ajustes"
+
+[node name="BtnSalir" type="Button" parent="ContenedorBotones"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_112xm")
+theme_override_font_sizes/font_size = 70
+text = "Salir"
+
+[node name="PanelAdvertencia" type="Panel" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -525.5
+offset_top = -234.25
+offset_right = 525.5
+offset_bottom = 234.25
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="PanelAdvertencia"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -448.0
+offset_top = -206.5
+offset_right = 448.0
+offset_bottom = 6.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_112xm")
+theme_override_font_sizes/font_size = 50
+text = "¿Seguro? 
+Perderás el progreso 
+no guardado"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelAdvertencia"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = 9.0
+offset_right = 240.0
+offset_bottom = 167.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 40
+
+[node name="BtnSi" type="Button" parent="PanelAdvertencia/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_112xm")
+theme_override_font_sizes/font_size = 50
+text = "Salir"
+
+[node name="BtnNo" type="Button" parent="PanelAdvertencia/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_112xm")
+theme_override_font_sizes/font_size = 50
+text = "Volver"
+
+[connection signal="pressed" from="ContenedorBotones/BtnContinuar" to="." method="_on_btn_continuar_pressed"]
+[connection signal="pressed" from="ContenedorBotones/BtnAjustes" to="." method="_on_btn_ajustes_pressed"]
+[connection signal="pressed" from="ContenedorBotones/BtnSalir" to="." method="_on_btn_salir_pressed"]
+[connection signal="pressed" from="PanelAdvertencia/VBoxContainer/BtnSi" to="." method="_on_btn_si_pressed"]
+[connection signal="pressed" from="PanelAdvertencia/VBoxContainer/BtnNo" to="." method="_on_btn_no_pressed"]

@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://cksvhfq71csya"]
+
+[ext_resource type="Texture2D" uid="uid://c0n2ag5fp04hg" path="res://Sprites/Tilemaps/fondo.jpg" id="1_leh6h"]
+[ext_resource type="PackedScene" uid="uid://dbvl28ihxx6sy" path="res://Escenas/Personaje.tscn" id="1_p7im4"]
+[ext_resource type="PackedScene" uid="uid://cxsqxworvqf3n" path="res://Escenas/Enemigo.tscn" id="2_p7im4"]
+[ext_resource type="PackedScene" uid="uid://cr7c341trvk1r" path="res://Escenas/Boss.tscn" id="3_leh6h"]
+
+[node name="MundoPrueba" type="Node2D"]
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(159, -83.00001)
+scale = Vector2(5.7153277, 4.407609)
+texture = ExtResource("1_leh6h")
+
+[node name="Boss" parent="." instance=ExtResource("3_leh6h")]
+position = Vector2(-132, -174)
+
+[node name="Enemigo" parent="." instance=ExtResource("2_p7im4")]
+position = Vector2(193, -79)
+
+[node name="Personaje" parent="." instance=ExtResource("1_p7im4")]

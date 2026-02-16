@@ -1,0 +1,91 @@
+[gd_scene load_steps=9 format=3 uid="uid://cyodkaaghc5"]
+
+[ext_resource type="Script" uid="uid://cem2kr2ecv0r7" path="res://Scripts/pantalla_titulo.gd" id="1_vl0sn"]
+[ext_resource type="Texture2D" uid="uid://bwa85cog4ugoi" path="res://Sprites/Tilemaps/foto_dungeon.png" id="2_7ews1"]
+[ext_resource type="FontFile" uid="uid://cmbo37b4ijg4s" path="res://Sprites/Fonts/PixelOperator8-Bold.ttf" id="3_3uhml"]
+[ext_resource type="Texture2D" uid="uid://cmgrnxvycevlj" path="res://Sprites/Tilemaps/Foto_HomoGnomo_final.png" id="4_hskda"]
+[ext_resource type="AudioStream" uid="uid://nl4s4q50m3m3" path="res://Sonidos/836450__feraly__simple-or-cute-ui-ux-interface-confirm-sound.wav" id="5_7ews1"]
+
+[sub_resource type="Animation" id="Animation_hr4bv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_ms8np"]
+resource_name = "parpadear"
+loop_mode = 1
+step = 0.015
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(0.012617188, 0.012617188, 0.012617188, 0.4627451), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_8ugqb"]
+_data = {
+&"RESET": SubResource("Animation_hr4bv"),
+&"parpadear": SubResource("Animation_ms8np")
+}
+
+[node name="PantallaTitulo" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vl0sn")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(955, 538.26)
+scale = Vector2(0.73, 0.75313896)
+texture = ExtResource("2_7ews1")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 580.0
+offset_top = 603.0
+offset_right = 1347.0
+offset_bottom = 868.0
+
+[node name="PresionarTecla" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_3uhml")
+theme_override_font_sizes/font_size = 34
+text = "Presione cualquier tecla"
+horizontal_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="VBoxContainer/PresionarTecla"]
+libraries = {
+&"": SubResource("AnimationLibrary_8ugqb")
+}
+autoplay = "parpadear"
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+z_index = 2
+texture_filter = 1
+position = Vector2(979, 274)
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("4_hskda")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("5_7ews1")

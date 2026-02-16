@@ -1,0 +1,162 @@
+[gd_scene load_steps=16 format=3 uid="uid://gwewu185gpy"]
+
+[ext_resource type="Script" uid="uid://ccch08t73sljd" path="res://Scripts/menustats.gd" id="1_crx6f"]
+[ext_resource type="Texture2D" uid="uid://c51dfk0nqdggj" path="res://Sprites/Tilemaps/Gemini_Generated_Image_gzi3kjgzi3kjgzi3.png" id="1_oc60o"]
+[ext_resource type="FontFile" uid="uid://ctmcx3gwi2nru" path="res://Sprites/Fonts/PixelOperator8[1].ttf" id="2_crx6f"]
+[ext_resource type="FontFile" uid="uid://cmbo37b4ijg4s" path="res://Sprites/Fonts/PixelOperator8-Bold.ttf" id="4_bbfef"]
+[ext_resource type="Texture2D" uid="uid://cq5seqyjg8neb" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_01.png" id="5_5grem"]
+[ext_resource type="Texture2D" uid="uid://4avqy4411ftp" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_02.png" id="6_2k54a"]
+[ext_resource type="Texture2D" uid="uid://cf5hrvhvuep4t" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_03.png" id="7_rxmfo"]
+[ext_resource type="Texture2D" uid="uid://cslac4r2hkjrl" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_04.png" id="8_g23nc"]
+[ext_resource type="Texture2D" uid="uid://wal2urn5gp80" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_05.png" id="9_ucmxl"]
+[ext_resource type="Texture2D" uid="uid://t28vs2o2al8m" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_06.png" id="10_sgwjb"]
+[ext_resource type="Texture2D" uid="uid://d4d1uj2gw0l7v" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_07.png" id="11_ssrt5"]
+[ext_resource type="Texture2D" uid="uid://dtdfn2sstr7o4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_08.png" id="12_gu7ej"]
+[ext_resource type="AudioStream" uid="uid://bgwhsj17eydg3" path="res://Sonidos/618437__newlocknew__dsgnstngr_big-impactwith-metal-top-and-swoosh-2_em_9lrs.wav" id="13_2k54a"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oc60o"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_05p5l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_5grem")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2k54a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_rxmfo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_g23nc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ucmxl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_sgwjb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ssrt5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_gu7ej")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_crx6f")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 2065.0
+offset_bottom = 1228.0
+texture = ExtResource("1_oc60o")
+expand_mode = 1
+
+[node name="Botones" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -770.0
+offset_top = -162.0
+offset_right = -332.0
+offset_bottom = 217.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 35
+alignment = 1
+
+[node name="Iniciar" type="Button" parent="Botones"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_crx6f")
+theme_override_font_sizes/font_size = 80
+text = "Iniciar"
+
+[node name="Borrar" type="Button" parent="Botones"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_crx6f")
+theme_override_font_sizes/font_size = 80
+text = "Borrar"
+
+[node name="volver" type="Button" parent="."]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 137.0
+offset_bottom = 216.0
+scale = Vector2(1.7393278, 0.7281683)
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 1)
+theme_override_fonts/font = ExtResource("2_crx6f")
+theme_override_font_sizes/font_size = 150
+theme_override_styles/normal = SubResource("StyleBoxFlat_oc60o")
+text = "←"
+
+[node name="HTTP_Delete" type="HTTPRequest" parent="."]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+z_index = 2
+layout_mode = 0
+offset_left = 1489.0
+offset_top = 306.0
+offset_right = 1843.0
+offset_bottom = 721.0
+theme_override_constants/separation = 50
+
+[node name="Stats" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_bbfef")
+theme_override_font_sizes/font_size = 45
+text = "Stats"
+horizontal_alignment = 1
+
+[node name="Vida" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/line_spacing = 30
+theme_override_fonts/font = ExtResource("4_bbfef")
+theme_override_font_sizes/font_size = 22
+
+[node name="Fuerza" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/line_spacing = 100
+theme_override_fonts/font = ExtResource("4_bbfef")
+theme_override_font_sizes/font_size = 22
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 1456.0
+offset_top = 272.0
+offset_right = 1883.0
+offset_bottom = 772.0
+color = Color(0.03137255, 0.03137255, 0.03137255, 0.5803922)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(1053, 420.62494)
+scale = Vector2(11.749998, 9.156817)
+sprite_frames = SubResource("SpriteFrames_05p5l")
+autoplay = "default"
+frame_progress = 0.11109896
+
+[node name="HTTP_Create" type="HTTPRequest" parent="."]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("13_2k54a")
+
+[connection signal="pressed" from="Botones/Iniciar" to="." method="_on_iniciar_pressed"]
+[connection signal="pressed" from="Botones/Borrar" to="." method="_on_borrar_pressed"]
+[connection signal="pressed" from="volver" to="." method="_on_volver_pressed"]
+[connection signal="request_completed" from="HTTP_Delete" to="." method="on_delete_completed"]

@@ -1,0 +1,75 @@
+[gd_scene load_steps=6 format=3 uid="uid://chl4w0y4pilnd"]
+
+[ext_resource type="Theme" uid="uid://yh33swlom8ol" path="res://Temas/GameTheme.tres" id="1_20xqe"]
+[ext_resource type="Texture2D" uid="uid://lc7rdtrwf7fy" path="res://Sprites/Tilemaps/Gemini_Generated_Image_n4dmmnn4dmmnn4dm.png" id="2_dkbk5"]
+[ext_resource type="Script" uid="uid://c5vo4wjg4wcag" path="res://Scripts/welcome_screen.gd" id="2_mhmns"]
+[ext_resource type="FontFile" uid="uid://cmbo37b4ijg4s" path="res://Sprites/Fonts/PixelOperator8-Bold.ttf" id="2_pq2hr"]
+[ext_resource type="VideoStream" uid="uid://d018altigldto" path="res://Videos/AnimacionFuego.ogv" id="3_mhmns"]
+
+[node name="WelcomeScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_20xqe")
+script = ExtResource("2_mhmns")
+metadata/_edit_use_anchors_ = true
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.06574074
+anchor_right = 1.0702916
+anchor_bottom = 1.0424445
+offset_right = 0.040039063
+offset_bottom = 0.16003418
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("3_mhmns")
+volume_db = -80.0
+autoplay = true
+expand = true
+loop = true
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_right = 2034.0
+offset_bottom = 1193.0
+texture = ExtResource("2_dkbk5")
+expand_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="Button" type="Button" parent="CenterContainer/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_pq2hr")
+theme_override_font_sizes/font_size = 60
+text = "Inicio de sesion
+"
+
+[node name="Button2" type="Button" parent="CenterContainer/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_pq2hr")
+theme_override_font_sizes/font_size = 60
+text = "Registrarse"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Button" to="." method="_on_boton_inicio_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Button2" to="." method="_on_boton_registro_pressed"]

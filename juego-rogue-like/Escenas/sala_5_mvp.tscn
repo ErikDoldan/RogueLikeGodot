@@ -1,0 +1,2992 @@
+[gd_scene load_steps=489 format=3 uid="uid://dvwva0tl5kluy"]
+
+[ext_resource type="Texture2D" uid="uid://bo8hs3chp8g0u" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Floors/Floor tilemap.png" id="1_4c6rs"]
+[ext_resource type="Texture2D" uid="uid://c24n2pw7708qr" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Walls/Dungeon WallsTilemap.png" id="2_48tra"]
+[ext_resource type="Texture2D" uid="uid://bv6tft3ddd8lq" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Tileset/PD_Lava Tileset_08.png" id="3_k4evk"]
+[ext_resource type="Texture2D" uid="uid://dfycyt3vxrthk" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/Animated/Fire/PD_Props_FireC_04.png" id="3_vgelr"]
+[ext_resource type="Texture2D" uid="uid://bbcm0j0nf7g22" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Tileset/PD_Lava Tileset_01.png" id="4_n81y0"]
+[ext_resource type="Texture2D" uid="uid://c7vanw500xvfm" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Tileset/PD_Lava Border.png" id="4_rh5km"]
+[ext_resource type="Texture2D" uid="uid://d0grah6j0h3yw" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/Animated/Fire/PD_Props_FireC_03.png" id="4_vfcb4"]
+[ext_resource type="Texture2D" uid="uid://8ch1wn4yksqf" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/Animated/Fire/PD_Props_FireC_02.png" id="5_brhbl"]
+[ext_resource type="Texture2D" uid="uid://dxlbeatjn6q7g" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Tileset/PD_Lava Tileset_02.png" id="5_rh5km"]
+[ext_resource type="Texture2D" uid="uid://dg6lvqowplbq8" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/Animated/Fire/PD_Props_FireC_01.png" id="6_h8g3l"]
+[ext_resource type="Texture2D" uid="uid://df4oya2kykbn5" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Tileset/PD_Lava Tileset_03.png" id="6_mhu82"]
+[ext_resource type="Texture2D" uid="uid://dw6rcpneyx8fg" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/Animated/Fire/PD_Props_FireB_01.png" id="7_5mnx7"]
+[ext_resource type="Texture2D" uid="uid://qanx807622q1" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Tileset/PD_Lava Tileset_04.png" id="7_p4v7g"]
+[ext_resource type="Texture2D" uid="uid://b816dgqhpefeb" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Tileset/PD_Lava Tileset_05.png" id="8_nmt2j"]
+[ext_resource type="Texture2D" uid="uid://va1j253tjmtb" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/Animated/Fire/PD_Props_FireB_02.png" id="8_pryw5"]
+[ext_resource type="Texture2D" uid="uid://7kar68ryys3b" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Tileset/PD_Lava Tileset_06.png" id="9_m1jbm"]
+[ext_resource type="Texture2D" uid="uid://821685xt5jsu" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/Animated/Fire/PD_Props_FireB_03.png" id="9_yh6cn"]
+[ext_resource type="Texture2D" uid="uid://cufvx2n55shd2" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/Animated/Fire/PD_Props_FireB_04.png" id="10_7ayw6"]
+[ext_resource type="Texture2D" uid="uid://0ow6d665d65n" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Tileset/PD_Lava Tileset_07.png" id="10_qlx1q"]
+[ext_resource type="Texture2D" uid="uid://dgg56pflc4mf2" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/PD_Props_Statue_D.png" id="11_adwym"]
+[ext_resource type="Texture2D" uid="uid://b811sge670tun" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/PD_Props_Banner_03 B.png" id="20_erhrs"]
+[ext_resource type="Texture2D" uid="uid://d4etit4jss4re" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/PD_Props_Bones_04.png" id="21_nsfk6"]
+[ext_resource type="Texture2D" uid="uid://djv8a78q7lm1o" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/PD_Props_Bones_03.png" id="22_x7vp4"]
+[ext_resource type="Texture2D" uid="uid://dwqvxkj3tlwx8" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/PD_Props_Bones_02.png" id="23_nqyij"]
+[ext_resource type="Texture2D" uid="uid://b0a3k3kwio28v" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Props/PD_Props_Vegetation_05.png" id="24_g3tmu"]
+[ext_resource type="Texture2D" uid="uid://p3yjb7thigov" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Fall/PD_Lava Fall A_01.png" id="25_ndjra"]
+[ext_resource type="Texture2D" uid="uid://cglcl0oma43kw" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Fall/PD_Lava Fall A_02.png" id="26_ue1i5"]
+[ext_resource type="Texture2D" uid="uid://bkra5k40h73hh" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Fall/PD_Lava Fall A_03.png" id="27_7e6wv"]
+[ext_resource type="Texture2D" uid="uid://jog6pb8r6ncg" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Fall/PD_Lava Fall A_04.png" id="28_spr1j"]
+[ext_resource type="Texture2D" uid="uid://sc45ia05xp0a" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Fall/PD_Lava Fall A_05.png" id="29_vgnww"]
+[ext_resource type="Texture2D" uid="uid://bpji8yhrvcvve" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Fall/PD_Lava Fall A_06.png" id="30_rxktq"]
+[ext_resource type="Texture2D" uid="uid://crqisnb2f4jwb" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Fall/PD_Lava Fall A_07.png" id="31_bq2ko"]
+[ext_resource type="Texture2D" uid="uid://blsktkt166afx" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Lava/Lava Fall/PD_Lava Fall A_08.png" id="32_hap3w"]
+[ext_resource type="Texture2D" uid="uid://bi252qag4qiqs" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_01.png" id="33_cdixs"]
+[ext_resource type="Texture2D" uid="uid://cwtwf2i6give5" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_02.png" id="34_l4xdt"]
+[ext_resource type="Texture2D" uid="uid://c0oa54mrq2ui7" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_03.png" id="35_4hv7v"]
+[ext_resource type="Texture2D" uid="uid://d3u21hauek2xd" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_04.png" id="36_xpakq"]
+[ext_resource type="Texture2D" uid="uid://damebg4wsee72" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_05.png" id="37_dbxoj"]
+[ext_resource type="Texture2D" uid="uid://cy3fsy7k8t43l" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_06.png" id="38_ne2sv"]
+[ext_resource type="Texture2D" uid="uid://bnh5fvrmhheyy" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_07.png" id="39_lumt6"]
+[ext_resource type="Texture2D" uid="uid://dh80um0vfj8gh" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_08.png" id="40_nvtn4"]
+[ext_resource type="Texture2D" uid="uid://2k0njrhlbiqc" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_09.png" id="41_a051p"]
+[ext_resource type="Texture2D" uid="uid://cs50b8cc32f2l" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_10.png" id="42_fagdy"]
+[ext_resource type="Texture2D" uid="uid://brcuqrlnvq47j" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_11.png" id="43_xk6ls"]
+[ext_resource type="Texture2D" uid="uid://ddxlurriceg4e" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_12.png" id="44_846sf"]
+[ext_resource type="Texture2D" uid="uid://c0ntfgdbxeu3s" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_13.png" id="45_d5j41"]
+[ext_resource type="Texture2D" uid="uid://632xgg4qtq5f" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_14.png" id="46_ba0qx"]
+[ext_resource type="Texture2D" uid="uid://cg6tb33rm5sth" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_15.png" id="47_jgh5r"]
+[ext_resource type="Texture2D" uid="uid://1w80j56vdee7" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_16.png" id="48_k77p3"]
+[ext_resource type="Texture2D" uid="uid://b5wjyiipvbbdg" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_17.png" id="49_0gplw"]
+[ext_resource type="Texture2D" uid="uid://cm2uwywgjty8o" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_18.png" id="50_xug17"]
+[ext_resource type="Texture2D" uid="uid://c48851wai64yq" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_19.png" id="51_51km4"]
+[ext_resource type="Texture2D" uid="uid://81wrljyb8672" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_20.png" id="52_2hv5j"]
+[ext_resource type="Texture2D" uid="uid://coth6ovhju5tb" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_21.png" id="53_fqryc"]
+[ext_resource type="Texture2D" uid="uid://5e0318i4md7e" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_22.png" id="54_3ejev"]
+[ext_resource type="Texture2D" uid="uid://dyag80l1tvrnm" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_23.png" id="55_q882d"]
+[ext_resource type="Texture2D" uid="uid://di2n3wqprmrno" path="res://Sprites/Tilemaps/2D Pixel Dungeon_The Dungeon_Assets Pack/Doors and Gates/Gates/Gate B/PD_GateB_24.png" id="56_8tu7b"]
+[ext_resource type="Script" uid="uid://di11rbqdv28wf" path="res://Scripts/boss_door_2.gd" id="57_n81y0"]
+[ext_resource type="Script" uid="uid://b320t0mv3uk5w" path="res://Scripts/Enemigo.gd" id="59_kiy6w"]
+[ext_resource type="Texture2D" uid="uid://bf57moj2yh4q" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_01.png" id="60_78r2d"]
+[ext_resource type="Texture2D" uid="uid://crcl4127lv0kg" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_02.png" id="61_3rxll"]
+[ext_resource type="Texture2D" uid="uid://bg1ev6jo61mpg" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_03.png" id="62_ol14n"]
+[ext_resource type="Texture2D" uid="uid://cn88422k8wehi" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_04.png" id="63_eoi2g"]
+[ext_resource type="Texture2D" uid="uid://bk1it1cf277sl" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_05.png" id="64_p4q4s"]
+[ext_resource type="Texture2D" uid="uid://bo2pi73r5p11w" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_06.png" id="65_m0wyr"]
+[ext_resource type="Texture2D" uid="uid://jc4fym4qedng" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_07.png" id="66_g1xnl"]
+[ext_resource type="Texture2D" uid="uid://mklo3pgj5xn8" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_08.png" id="67_sh3qr"]
+[ext_resource type="Texture2D" uid="uid://bjd2dsgo2j2st" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_09.png" id="68_hghsr"]
+[ext_resource type="Texture2D" uid="uid://0yavw3oex4jg" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_10.png" id="69_f4vxv"]
+[ext_resource type="Texture2D" uid="uid://dsshr7lrbmjm4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_11.png" id="70_eytfr"]
+[ext_resource type="Texture2D" uid="uid://c2j55hbo7fl05" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_12.png" id="71_yie2d"]
+[ext_resource type="Texture2D" uid="uid://dl4olpt755nhd" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_13.png" id="72_dvuxt"]
+[ext_resource type="Texture2D" uid="uid://bmtruoo0y5be7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_14.png" id="73_olhy7"]
+[ext_resource type="Texture2D" uid="uid://o25mbnm5p2q0" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_15.png" id="74_f3ttf"]
+[ext_resource type="Texture2D" uid="uid://b8p6ow5d7u152" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_16.png" id="75_srujy"]
+[ext_resource type="Texture2D" uid="uid://cd3lici0cjbul" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_01.png" id="76_n35fi"]
+[ext_resource type="Texture2D" uid="uid://c2xcxx3w8x8hc" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_02.png" id="77_lnbcy"]
+[ext_resource type="Texture2D" uid="uid://hyrvdjwfeqf6" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_03.png" id="78_2bit7"]
+[ext_resource type="Texture2D" uid="uid://brwcfic6ocq76" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_04.png" id="79_dxru1"]
+[ext_resource type="Texture2D" uid="uid://qkwfkq2ssaaa" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_05.png" id="80_jrdkw"]
+[ext_resource type="Texture2D" uid="uid://dd0vxmffvsuwh" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_06.png" id="81_j7ama"]
+[ext_resource type="Texture2D" uid="uid://d21kjsvvfvbw6" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_07.png" id="82_s0f61"]
+[ext_resource type="Texture2D" uid="uid://cnew65dh3jwi4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_08.png" id="83_s0wft"]
+[ext_resource type="Texture2D" uid="uid://duydk7c20vtvg" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_09.png" id="84_ijn8f"]
+[ext_resource type="Texture2D" uid="uid://djdleiqp5sq2y" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_10.png" id="85_73onk"]
+[ext_resource type="Texture2D" uid="uid://3as66pelevsk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_11.png" id="86_oia5q"]
+[ext_resource type="Texture2D" uid="uid://bokhff37nyave" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_12.png" id="87_hnoxu"]
+[ext_resource type="Texture2D" uid="uid://cag0hr8r0timk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_13.png" id="88_x3n2i"]
+[ext_resource type="Texture2D" uid="uid://cdokebook8v0p" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_14.png" id="89_hd7fc"]
+[ext_resource type="Texture2D" uid="uid://c0n1e6xqxo43w" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_15.png" id="90_lff80"]
+[ext_resource type="Texture2D" uid="uid://qd6jls0lr64s" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_16.png" id="91_xnv62"]
+[ext_resource type="Texture2D" uid="uid://yt6n6dtmhwqm" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_01.png" id="92_bmi78"]
+[ext_resource type="Texture2D" uid="uid://cy78x1fltu1nn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_02.png" id="93_1b5lk"]
+[ext_resource type="Texture2D" uid="uid://brgfvncvg2lc1" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_03.png" id="94_xhnjn"]
+[ext_resource type="Texture2D" uid="uid://hjh2fsyf3mxd" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_04.png" id="95_fikvs"]
+[ext_resource type="Texture2D" uid="uid://cwn5ds8lnll10" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_05.png" id="96_0l1rq"]
+[ext_resource type="Texture2D" uid="uid://d1tw3gwnsftjb" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_06.png" id="97_n5np6"]
+[ext_resource type="Texture2D" uid="uid://7shs1ui0bsox" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_07.png" id="98_it8ks"]
+[ext_resource type="Texture2D" uid="uid://ce2a7duwytbej" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_08.png" id="99_noisw"]
+[ext_resource type="Texture2D" uid="uid://htpgon2qits7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_09.png" id="100_1twfe"]
+[ext_resource type="Texture2D" uid="uid://dajxkbb44i20b" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_10.png" id="101_nm1hi"]
+[ext_resource type="Texture2D" uid="uid://4nkrkp21rk6p" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_11.png" id="102_hfr8o"]
+[ext_resource type="Texture2D" uid="uid://c2hm01r7brmsp" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_12.png" id="103_ds8k6"]
+[ext_resource type="Texture2D" uid="uid://ctiul4ragntbh" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_13.png" id="104_ds1et"]
+[ext_resource type="Texture2D" uid="uid://b3se664v350ub" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_14.png" id="105_665em"]
+[ext_resource type="Texture2D" uid="uid://bxak3hcervlc2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_15.png" id="106_ynbb8"]
+[ext_resource type="Texture2D" uid="uid://bvervl4psxhrc" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_16.png" id="107_14hi2"]
+[ext_resource type="Texture2D" uid="uid://2dddmpifo04x" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_01.png" id="108_24aty"]
+[ext_resource type="Texture2D" uid="uid://bx8ipdngtdyco" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_02.png" id="109_j6nun"]
+[ext_resource type="Texture2D" uid="uid://cbxgh866nt485" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_03.png" id="110_d4mm4"]
+[ext_resource type="Texture2D" uid="uid://bapol21uehitb" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_04.png" id="111_s3ysf"]
+[ext_resource type="Texture2D" uid="uid://di21d51mvemfl" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_05.png" id="112_ceouy"]
+[ext_resource type="Texture2D" uid="uid://vvw76y71isd4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_06.png" id="113_akdbm"]
+[ext_resource type="Texture2D" uid="uid://cs622au5nl4pb" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_07.png" id="114_4rah7"]
+[ext_resource type="Texture2D" uid="uid://dnndvk7n8up1n" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_08.png" id="115_dol7g"]
+[ext_resource type="Texture2D" uid="uid://c1w2dk42ctl8u" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_09.png" id="116_vrmj1"]
+[ext_resource type="Texture2D" uid="uid://dnnykli5k25tk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_10.png" id="117_3u28o"]
+[ext_resource type="Texture2D" uid="uid://dn28jc2m4h3j0" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_11.png" id="118_b0341"]
+[ext_resource type="Texture2D" uid="uid://lts1c2c63fp5" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_12.png" id="119_bil73"]
+[ext_resource type="Texture2D" uid="uid://cjc74000lrtga" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_13.png" id="120_gnjrq"]
+[ext_resource type="Texture2D" uid="uid://cqmadct5nf36j" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_14.png" id="121_73mds"]
+[ext_resource type="Texture2D" uid="uid://c5k7ynu6ouomt" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_15.png" id="122_jpwgl"]
+[ext_resource type="Texture2D" uid="uid://dxbrtqp806yjq" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_16.png" id="123_c5ufy"]
+[ext_resource type="Texture2D" uid="uid://c0y35crqmeid8" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_01.png" id="124_ac5hf"]
+[ext_resource type="Texture2D" uid="uid://bq74qr07sl22r" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_02.png" id="125_skj0q"]
+[ext_resource type="Texture2D" uid="uid://yy65ru533fqe" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_03.png" id="126_f8yhf"]
+[ext_resource type="Texture2D" uid="uid://cr4upavwx5f53" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_04.png" id="127_1ax3i"]
+[ext_resource type="Texture2D" uid="uid://jo453vjrduah" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_05.png" id="128_qy4ox"]
+[ext_resource type="Texture2D" uid="uid://dji21ihhfospw" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_06.png" id="129_k3ei4"]
+[ext_resource type="Texture2D" uid="uid://bmofvqs1xrqmy" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_07.png" id="130_stum3"]
+[ext_resource type="Texture2D" uid="uid://mxnuvf1fcf65" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_08.png" id="131_rrh8w"]
+[ext_resource type="Texture2D" uid="uid://dlcdbhe7gcqgk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_09.png" id="132_xbgtr"]
+[ext_resource type="Texture2D" uid="uid://biuf62d8eamv5" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_10.png" id="133_pwsfv"]
+[ext_resource type="Texture2D" uid="uid://q56wtidd0qym" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_11.png" id="134_y7ttg"]
+[ext_resource type="Texture2D" uid="uid://bamyayj0fbn3n" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_12.png" id="135_jh726"]
+[ext_resource type="Texture2D" uid="uid://ci7r7kdjtgvr" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_13.png" id="136_mnfb5"]
+[ext_resource type="Texture2D" uid="uid://b1a63mcigan06" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_14.png" id="137_ja3i3"]
+[ext_resource type="Texture2D" uid="uid://c3ertvwx72su0" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_15.png" id="138_5tdj4"]
+[ext_resource type="Texture2D" uid="uid://de6m3hjamf04a" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_16.png" id="139_tj6ge"]
+[ext_resource type="Texture2D" uid="uid://yavhaw21k4x3" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged East/Common_DamagedE_01.png" id="140_tr5f3"]
+[ext_resource type="Texture2D" uid="uid://dou5el5o2akh4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged East/Common_DamagedE_02.png" id="141_r8tc7"]
+[ext_resource type="Texture2D" uid="uid://cedrcfa1ey5ud" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged East/Common_DamagedE_03.png" id="142_gdasp"]
+[ext_resource type="Texture2D" uid="uid://bfbttsl5hiwrn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged East/Common_DamagedE_04.png" id="143_6okin"]
+[ext_resource type="Texture2D" uid="uid://bhkshjdor01mj" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged East/Common_DamagedE_05.png" id="144_c6g7r"]
+[ext_resource type="Texture2D" uid="uid://dfijbt8wmhity" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged East/Common_DamagedE_06.png" id="145_hbvrw"]
+[ext_resource type="Texture2D" uid="uid://de0ihjl8innf5" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North/Common_DamagedN_01.png" id="146_3umku"]
+[ext_resource type="Texture2D" uid="uid://css8ro1a70g58" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North/Common_DamagedN_02.png" id="147_pn8dl"]
+[ext_resource type="Texture2D" uid="uid://dm3xgnwfof41k" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North/Common_DamagedN_03.png" id="148_1qaeq"]
+[ext_resource type="Texture2D" uid="uid://c3gkd78xpqxxw" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North/Common_DamagedN_04.png" id="149_7frhs"]
+[ext_resource type="Texture2D" uid="uid://8hhek3a7ru2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North/Common_DamagedN_05.png" id="150_nw5n0"]
+[ext_resource type="Texture2D" uid="uid://dy1ib3t8x2e2p" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North/Common_DamagedN_06.png" id="151_7puek"]
+[ext_resource type="Texture2D" uid="uid://b01jqenhqfo2v" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North East/Common_DamagedNE_01.png" id="152_ouc22"]
+[ext_resource type="Texture2D" uid="uid://bhu060ndduf2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North East/Common_DamagedNE_02.png" id="153_804ld"]
+[ext_resource type="Texture2D" uid="uid://cejqbn50rn62u" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North East/Common_DamagedNE_03.png" id="154_mbya3"]
+[ext_resource type="Texture2D" uid="uid://bynsws765kleq" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North East/Common_DamagedNE_04.png" id="155_o2yah"]
+[ext_resource type="Texture2D" uid="uid://blqm50mnw7wo7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North East/Common_DamagedNE_05.png" id="156_hdvrc"]
+[ext_resource type="Texture2D" uid="uid://byglsg2dcbece" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North East/Common_DamagedNE_06.png" id="157_sxm21"]
+[ext_resource type="Texture2D" uid="uid://c3gdpu3d4sl8u" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South/Common_DamagedS_01.png" id="158_4lq5d"]
+[ext_resource type="Texture2D" uid="uid://k5pj0ykr48ia" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South/Common_DamagedS_02.png" id="159_0wlwh"]
+[ext_resource type="Texture2D" uid="uid://rb78rq6dntuh" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South/Common_DamagedS_03.png" id="160_syq06"]
+[ext_resource type="Texture2D" uid="uid://ieo34plwhg8b" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South/Common_DamagedS_04.png" id="161_01dku"]
+[ext_resource type="Texture2D" uid="uid://db7sdqabvwsa6" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South/Common_DamagedS_05.png" id="162_bw73j"]
+[ext_resource type="Texture2D" uid="uid://kvuh00jhp0cn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South/Common_DamagedS_06.png" id="163_8w16u"]
+[ext_resource type="Texture2D" uid="uid://bx1u3nase4d3a" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South East/Common_DamagedSE_01.png" id="164_ko6w3"]
+[ext_resource type="Texture2D" uid="uid://dlxflqwbe2420" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South East/Common_DamagedSE_02.png" id="165_xkyo0"]
+[ext_resource type="Texture2D" uid="uid://dmq85didglkks" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South East/Common_DamagedSE_03.png" id="166_vn71r"]
+[ext_resource type="Texture2D" uid="uid://c6xmh8tts62iq" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South East/Common_DamagedSE_04.png" id="167_3ewo3"]
+[ext_resource type="Texture2D" uid="uid://cl8hifoofko2w" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South East/Common_DamagedSE_05.png" id="168_kwyoh"]
+[ext_resource type="Texture2D" uid="uid://dre2lgwmtm0eu" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South East/Common_DamagedSE_06.png" id="169_wi8kr"]
+[ext_resource type="Texture2D" uid="uid://ln6pnkyw3pxw" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle East/Common_IdleE_01.png" id="170_eyks0"]
+[ext_resource type="Texture2D" uid="uid://ctv6kyiubd2h1" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle East/Common_IdleE_02.png" id="171_gt055"]
+[ext_resource type="Texture2D" uid="uid://b0vch0qa2rv4w" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle East/Common_IdleE_03.png" id="172_ja4oa"]
+[ext_resource type="Texture2D" uid="uid://mipivipc57sk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle East/Common_IdleE_04.png" id="173_7hphq"]
+[ext_resource type="Texture2D" uid="uid://cjephfy2wwald" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle East/Common_IdleE_05.png" id="174_w4pto"]
+[ext_resource type="Texture2D" uid="uid://bowll7k605v75" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North/Common_IdleN_01.png" id="175_5dxkf"]
+[ext_resource type="Texture2D" uid="uid://ctgwkmhu7lv2q" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North/Common_IdleN_02.png" id="176_taf25"]
+[ext_resource type="Texture2D" uid="uid://wrd4kt13f15c" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North/Common_IdleN_03.png" id="177_ud1o5"]
+[ext_resource type="Texture2D" uid="uid://doc7l4d8ae7rg" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North/Common_IdleN_04.png" id="178_aty4i"]
+[ext_resource type="Texture2D" uid="uid://ctjdtkcl57qwb" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North/Common_IdleN_05.png" id="179_uvnlr"]
+[ext_resource type="Texture2D" uid="uid://b4q5scsbxgngc" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North East/Common_IdleNE_01.png" id="180_rmphu"]
+[ext_resource type="Texture2D" uid="uid://dymsh56n2o3y2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North East/Common_IdleNE_02.png" id="181_e7eng"]
+[ext_resource type="Texture2D" uid="uid://cwgp2qfe7eibc" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North East/Common_IdleNE_03.png" id="182_fp3ad"]
+[ext_resource type="Texture2D" uid="uid://dt2dfwhnra1fk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North East/Common_IdleNE_04.png" id="183_b2rh1"]
+[ext_resource type="Texture2D" uid="uid://dcq6326ut7s18" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North East/Common_IdleNE_05.png" id="184_csyb7"]
+[ext_resource type="Texture2D" uid="uid://dv0xct0kxixy8" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South/Common_IdleS_01.png" id="185_2dxn1"]
+[ext_resource type="Texture2D" uid="uid://60bulwodssdn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South/Common_IdleS_02.png" id="186_kdiic"]
+[ext_resource type="Texture2D" uid="uid://b5auwkm8mw6q2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South/Common_IdleS_03.png" id="187_icd3y"]
+[ext_resource type="Texture2D" uid="uid://dys4yuc7r3mog" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South/Common_IdleS_04.png" id="188_l45yi"]
+[ext_resource type="Texture2D" uid="uid://cgxqj4p7orx44" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South/Common_IdleS_05.png" id="189_mmbgk"]
+[ext_resource type="Texture2D" uid="uid://dba154igqqjys" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South East/Common_IdleSE_01.png" id="190_jch25"]
+[ext_resource type="Texture2D" uid="uid://bg3htaugjl00o" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South East/Common_IdleSE_02.png" id="191_a0ay2"]
+[ext_resource type="Texture2D" uid="uid://bgvb1l2ytldx5" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South East/Common_IdleSE_03.png" id="192_fvovx"]
+[ext_resource type="Texture2D" uid="uid://b4hxpxbjbh1x3" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South East/Common_IdleSE_04.png" id="193_chdk5"]
+[ext_resource type="Texture2D" uid="uid://dhpprvaexxje7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South East/Common_IdleSE_05.png" id="194_bcras"]
+[ext_resource type="Texture2D" uid="uid://c7p8q8hop5bkj" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack East/Common_AttackE_01.png" id="195_shgw3"]
+[ext_resource type="Texture2D" uid="uid://cvmocymb8outj" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack East/Common_AttackE_02.png" id="196_5bnmk"]
+[ext_resource type="Texture2D" uid="uid://c5iw2ta5odco" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack East/Common_AttackE_03.png" id="197_snrf6"]
+[ext_resource type="Texture2D" uid="uid://d1ovd1ngfv222" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack East/Common_AttackE_04.png" id="198_0yrp3"]
+[ext_resource type="Texture2D" uid="uid://23a2bq72nukt" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack East/Common_AttackE_05.png" id="199_rhs4r"]
+[ext_resource type="Texture2D" uid="uid://hcws6h0lufcm" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack East/Common_AttackE_06.png" id="200_raa0o"]
+[ext_resource type="Texture2D" uid="uid://d2kto42lgb57f" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North/Common_AttackN_01.png" id="201_l6pty"]
+[ext_resource type="Texture2D" uid="uid://dyae7adnffowg" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North/Common_AttackN_02.png" id="202_bmrfi"]
+[ext_resource type="Texture2D" uid="uid://1terkmnw5ty7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North/Common_AttackN_03.png" id="203_4it4l"]
+[ext_resource type="Texture2D" uid="uid://ijjfdyhhka45" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North/Common_AttackN_04.png" id="204_5ornp"]
+[ext_resource type="Texture2D" uid="uid://bbus8qckaheid" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North/Common_AttackN_05.png" id="205_4m2lb"]
+[ext_resource type="Texture2D" uid="uid://bbsss8kbqc5d1" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North/Common_AttackN_06.png" id="206_nc7xw"]
+[ext_resource type="Texture2D" uid="uid://1517b0q6ho0f" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North East/Common_AttackNE_01.png" id="207_ngabh"]
+[ext_resource type="Texture2D" uid="uid://dbmpsvu48s6va" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North East/Common_AttackNE_02.png" id="208_jqsft"]
+[ext_resource type="Texture2D" uid="uid://dyqqt5ufabwem" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North East/Common_AttackNE_03.png" id="209_xhglk"]
+[ext_resource type="Texture2D" uid="uid://cndlx0qpkyqsi" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North East/Common_AttackNE_04.png" id="210_m25px"]
+[ext_resource type="Texture2D" uid="uid://b46hqvbfeg5bq" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North East/Common_AttackNE_05.png" id="211_qql43"]
+[ext_resource type="Texture2D" uid="uid://ben5vmyu1nel2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North East/Common_AttackNE_06.png" id="212_uio20"]
+[ext_resource type="Texture2D" uid="uid://kbcjtxj8uau3" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South/Common_AttackS_01.png" id="213_u0sll"]
+[ext_resource type="Texture2D" uid="uid://dgnbiq6nkgons" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South/Common_AttackS_02.png" id="214_ecwy8"]
+[ext_resource type="Texture2D" uid="uid://bbbtcp7hkjlit" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South/Common_AttackS_03.png" id="215_6yyd3"]
+[ext_resource type="Texture2D" uid="uid://barmrtbn01a2b" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South/Common_AttackS_04.png" id="216_3rrtw"]
+[ext_resource type="Texture2D" uid="uid://t0nrc2dscpcm" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South/Common_AttackS_05.png" id="217_vuy6w"]
+[ext_resource type="Texture2D" uid="uid://dcor41h2k6uoo" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South/Common_AttackS_06.png" id="218_dles4"]
+[ext_resource type="Texture2D" uid="uid://bno3uxfkork1f" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South East/Common_AttackSE_01.png" id="219_4pf3i"]
+[ext_resource type="Texture2D" uid="uid://bhhsvrfje5j4u" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South East/Common_AttackSE_02.png" id="220_epuv1"]
+[ext_resource type="Texture2D" uid="uid://p1x7o7vgch5" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South East/Common_AttackSE_03.png" id="221_m6a8c"]
+[ext_resource type="Texture2D" uid="uid://42n8lbve0bp4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South East/Common_AttackSE_04.png" id="222_icv03"]
+[ext_resource type="Texture2D" uid="uid://ddf6g66ipps50" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South East/Common_AttackSE_05.png" id="223_28ibq"]
+[ext_resource type="Texture2D" uid="uid://d2p3n7w4au4o4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South East/Common_AttackSE_06.png" id="224_c076g"]
+[ext_resource type="Texture2D" uid="uid://cn31h8o6q6bwp" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk East/Common_WalkE_01.png" id="225_4vq4g"]
+[ext_resource type="Texture2D" uid="uid://boehyhev628b3" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk East/Common_WalkE_02.png" id="226_r7o05"]
+[ext_resource type="Texture2D" uid="uid://d12hq3rj1dahn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk East/Common_WalkE_03.png" id="227_h7nsp"]
+[ext_resource type="Texture2D" uid="uid://bm761iiur32tk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk East/Common_WalkE_04.png" id="228_bldvc"]
+[ext_resource type="Texture2D" uid="uid://cvths8omvcavc" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North/Common_WalkN_01.png" id="229_hx6xw"]
+[ext_resource type="Texture2D" uid="uid://d4cc5pbwqcnmh" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North/Common_WalkN_02.png" id="230_8hgq5"]
+[ext_resource type="Texture2D" uid="uid://ubl14di8j2rn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North/Common_WalkN_03.png" id="231_8g7l6"]
+[ext_resource type="Texture2D" uid="uid://bsqwr42uggey1" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North/Common_WalkN_04.png" id="232_vl7mi"]
+[ext_resource type="Texture2D" uid="uid://c4wner80t3t54" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North East/Common_WalkNE_01.png" id="233_rdvp7"]
+[ext_resource type="Texture2D" uid="uid://crm75pjhe2ens" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North East/Common_WalkNE_02.png" id="234_rc75e"]
+[ext_resource type="Texture2D" uid="uid://djpgl3fc521cn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North East/Common_WalkNE_03.png" id="235_ve4er"]
+[ext_resource type="Texture2D" uid="uid://b5iwnp5pkhuw2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North East/Common_WalkNE_04.png" id="236_h7egg"]
+[ext_resource type="Texture2D" uid="uid://ce5854khi4nw6" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk South/Common_WalkS_01.png" id="237_ptw2w"]
+[ext_resource type="Texture2D" uid="uid://deu77ikcy167r" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk South/Common_WalkS_02.png" id="238_nqgll"]
+[ext_resource type="Texture2D" uid="uid://dpjy71cysf10p" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk South/Common_WalkS_03.png" id="239_4h0ii"]
+[ext_resource type="Texture2D" uid="uid://ck2hd2rvpratf" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk South/Common_WalkS_04.png" id="240_jvih3"]
+[ext_resource type="Texture2D" uid="uid://cny2nekx65nfh" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk south East/Common_WalkSE_01.png" id="241_4jtpv"]
+[ext_resource type="Texture2D" uid="uid://bxct7jtucmh3o" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk south East/Common_WalkSE_02.png" id="242_7ddno"]
+[ext_resource type="Texture2D" uid="uid://mlf7ks7ek62a" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk south East/Common_WalkSE_03.png" id="243_w3fbu"]
+[ext_resource type="Texture2D" uid="uid://b1d2637oq2mn7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk south East/Common_WalkSE_04.png" id="244_oykcj"]
+[ext_resource type="Texture2D" uid="uid://cg41ti8gl0uq5" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_01.png" id="245_7n7po"]
+[ext_resource type="Texture2D" uid="uid://rbl4pjrbl1le" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_02.png" id="246_lbnbg"]
+[ext_resource type="Texture2D" uid="uid://d08der1c3nxj8" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_03.png" id="247_dc2n5"]
+[ext_resource type="Texture2D" uid="uid://rldmsr3sxk4i" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_04.png" id="248_cyrxt"]
+[ext_resource type="Texture2D" uid="uid://esfakl8j7csp" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_05.png" id="249_uthsu"]
+[ext_resource type="Texture2D" uid="uid://c483of2yhgpf6" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_06.png" id="250_rqtmy"]
+[ext_resource type="Texture2D" uid="uid://bjq61dm6glg0l" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_07.png" id="251_ugoa2"]
+[ext_resource type="Texture2D" uid="uid://cd1f8pwhmb6cc" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_08.png" id="252_o7630"]
+[ext_resource type="Texture2D" uid="uid://v5bq3rlecpsw" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_09.png" id="253_s068n"]
+[ext_resource type="Texture2D" uid="uid://cr2n2bu8hmry" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_10.png" id="254_r54de"]
+[ext_resource type="Texture2D" uid="uid://o7s6mlybwyes" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_11.png" id="255_5qho2"]
+[ext_resource type="Texture2D" uid="uid://bihoobjo3q3xy" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_12.png" id="256_1vq0i"]
+[ext_resource type="AudioStream" uid="uid://bhibdxbufxfv0" path="res://Sonidos/Hitesqueleto.wav" id="257_2wmlx"]
+[ext_resource type="AudioStream" uid="uid://tpaq4gvrmye7" path="res://Sonidos/Muerteesqueleto.wav" id="258_6gyyc"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_823s2"]
+texture = ExtResource("1_4c6rs")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3gxhq"]
+texture = ExtResource("2_48tra")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:0/0 = 0
+11:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:0/0 = 0
+12:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:0/0 = 0
+13:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:0/0 = 0
+14:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:1/0 = 0
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:1/0 = 0
+12:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:1/0 = 0
+13:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:1/0 = 0
+14:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:2/0 = 0
+9:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:2/0 = 0
+10:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:2/0 = 0
+11:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:2/0 = 0
+12:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:2/0 = 0
+13:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:2/0 = 0
+14:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:3/0 = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:3/0 = 0
+8:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:3/0 = 0
+9:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:3/0 = 0
+10:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:3/0 = 0
+11:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:3/0 = 0
+12:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:3/0 = 0
+13:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:3/0 = 0
+14:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:4/0 = 0
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:4/0 = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:4/0 = 0
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:4/0 = 0
+5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:4/0 = 0
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:4/0 = 0
+8:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:4/0 = 0
+9:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:4/0 = 0
+10:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:4/0 = 0
+11:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:4/0 = 0
+12:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:4/0 = 0
+13:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:4/0 = 0
+14:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:5/0 = 0
+0:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:5/0 = 0
+1:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:5/0 = 0
+2:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:5/0 = 0
+3:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:5/0 = 0
+4:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:5/0 = 0
+5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:5/0 = 0
+6:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:5/0 = 0
+7:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:5/0 = 0
+8:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:5/0 = 0
+9:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:5/0 = 0
+10:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:5/0 = 0
+11:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:5/0 = 0
+12:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:5/0 = 0
+13:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:5/0 = 0
+14:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:6/0 = 0
+0:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:6/0 = 0
+1:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:6/0 = 0
+2:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:6/0 = 0
+3:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:6/0 = 0
+4:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:6/0 = 0
+5:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:6/0 = 0
+6:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:6/0 = 0
+7:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:6/0 = 0
+8:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:6/0 = 0
+9:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:6/0 = 0
+10:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:6/0 = 0
+11:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:6/0 = 0
+12:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:6/0 = 0
+13:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:6/0 = 0
+14:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:7/0 = 0
+0:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:7/0 = 0
+1:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:7/0 = 0
+2:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:7/0 = 0
+3:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:7/0 = 0
+4:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:7/0 = 0
+5:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:7/0 = 0
+6:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:7/0 = 0
+7:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:7/0 = 0
+8:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:7/0 = 0
+9:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:7/0 = 0
+10:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:7/0 = 0
+11:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:7/0 = 0
+12:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:7/0 = 0
+13:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:7/0 = 0
+14:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:8/0 = 0
+0:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:8/0 = 0
+1:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:8/0 = 0
+2:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:8/0 = 0
+3:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:8/0 = 0
+4:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:8/0 = 0
+5:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:8/0 = 0
+6:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:8/0 = 0
+7:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:8/0 = 0
+8:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:8/0 = 0
+9:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:8/0 = 0
+10:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:8/0 = 0
+11:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:8/0 = 0
+12:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:8/0 = 0
+13:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:8/0 = 0
+14:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:9/0 = 0
+0:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:9/0 = 0
+1:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:9/0 = 0
+2:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:9/0 = 0
+6:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:9/0 = 0
+12:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:9/0 = 0
+13:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:9/0 = 0
+14:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:10/0 = 0
+0:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:10/0 = 0
+1:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:10/0 = 0
+2:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:10/0 = 0
+6:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:10/0 = 0
+12:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:10/0 = 0
+13:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:10/0 = 0
+14:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:11/0 = 0
+0:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:11/0 = 0
+1:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:11/0 = 0
+2:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:11/0 = 0
+6:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:11/0 = 0
+12:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:11/0 = 0
+13:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:11/0 = 0
+14:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:12/0 = 0
+0:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:12/0 = 0
+1:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:12/0 = 0
+2:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:12/0 = 0
+3:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:12/0 = 0
+4:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:12/0 = 0
+5:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:12/0 = 0
+6:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:12/0 = 0
+7:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:12/0 = 0
+8:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:12/0 = 0
+9:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:12/0 = 0
+10:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:12/0 = 0
+11:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:12/0 = 0
+12:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:12/0 = 0
+13:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:12/0 = 0
+14:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:13/0 = 0
+0:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:13/0 = 0
+1:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:13/0 = 0
+2:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:13/0 = 0
+3:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:13/0 = 0
+4:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:13/0 = 0
+5:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:13/0 = 0
+6:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:13/0 = 0
+7:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:13/0 = 0
+8:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:13/0 = 0
+9:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:13/0 = 0
+10:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:13/0 = 0
+11:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:13/0 = 0
+12:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:13/0 = 0
+13:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:13/0 = 0
+14:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:14/0 = 0
+0:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:14/0 = 0
+1:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:14/0 = 0
+2:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:14/0 = 0
+3:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:14/0 = 0
+4:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:14/0 = 0
+5:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:14/0 = 0
+6:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:14/0 = 0
+7:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:14/0 = 0
+8:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:14/0 = 0
+9:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:14/0 = 0
+10:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:14/0 = 0
+11:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:14/0 = 0
+12:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:14/0 = 0
+13:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:14/0 = 0
+14:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:15/0 = 0
+0:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:15/0 = 0
+3:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:15/0 = 0
+6:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:15/0 = 0
+7:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:15/0 = 0
+8:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:15/0 = 0
+9:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:15/0 = 0
+10:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:15/0 = 0
+11:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:15/0 = 0
+12:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:15/0 = 0
+13:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:15/0 = 0
+14:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:16/0 = 0
+0:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:16/0 = 0
+3:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:16/0 = 0
+6:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:16/0 = 0
+7:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:16/0 = 0
+8:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:16/0 = 0
+9:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:16/0 = 0
+10:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:16/0 = 0
+11:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:16/0 = 0
+12:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:16/0 = 0
+13:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:16/0 = 0
+14:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:17/0 = 0
+0:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:17/0 = 0
+3:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:17/0 = 0
+6:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:17/0 = 0
+7:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:17/0 = 0
+8:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:17/0 = 0
+9:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:17/0 = 0
+10:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:17/0 = 0
+11:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:17/0 = 0
+12:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:17/0 = 0
+13:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:17/0 = 0
+14:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vga06"]
+texture = ExtResource("3_k4evk")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mhu82"]
+texture = ExtResource("4_rh5km")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_018bq"]
+texture = ExtResource("4_n81y0")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t4pnb"]
+texture = ExtResource("5_rh5km")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sylb4"]
+texture = ExtResource("6_mhu82")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g1rfd"]
+texture = ExtResource("7_p4v7g")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qluci"]
+texture = ExtResource("8_nmt2j")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1kjgw"]
+texture = ExtResource("9_m1jbm")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2s3c3"]
+texture = ExtResource("10_qlx1q")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_6n6ak"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_823s2")
+sources/1 = SubResource("TileSetAtlasSource_3gxhq")
+sources/3 = SubResource("TileSetAtlasSource_018bq")
+sources/4 = SubResource("TileSetAtlasSource_t4pnb")
+sources/5 = SubResource("TileSetAtlasSource_sylb4")
+sources/6 = SubResource("TileSetAtlasSource_g1rfd")
+sources/7 = SubResource("TileSetAtlasSource_qluci")
+sources/8 = SubResource("TileSetAtlasSource_1kjgw")
+sources/9 = SubResource("TileSetAtlasSource_2s3c3")
+sources/10 = SubResource("TileSetAtlasSource_vga06")
+sources/2 = SubResource("TileSetAtlasSource_mhu82")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_itnx6"]
+atlas = ExtResource("3_vgelr")
+region = Rect2(0, 0, 11, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_56drq"]
+atlas = ExtResource("4_vfcb4")
+region = Rect2(0, 0, 11, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_33kfl"]
+atlas = ExtResource("5_brhbl")
+region = Rect2(0, 0, 11, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aitj2"]
+atlas = ExtResource("6_h8g3l")
+region = Rect2(0, 0, 11, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_823s2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_itnx6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_56drq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_33kfl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aitj2")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qv6cm"]
+atlas = ExtResource("7_5mnx7")
+region = Rect2(0, 0, 7, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4smax"]
+atlas = ExtResource("8_pryw5")
+region = Rect2(0, 0, 7, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3adwd"]
+atlas = ExtResource("9_yh6cn")
+region = Rect2(0, 0, 7, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1wmi3"]
+atlas = ExtResource("10_7ayw6")
+region = Rect2(0, 0, 7, 18)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6bl3u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qv6cm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4smax")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3adwd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1wmi3")
+}],
+"loop": true,
+"name": &"Animation",
+"speed": 3.5
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xth86"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_ndjra")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_ue1i5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_7e6wv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_spr1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_vgnww")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_rxktq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_bq2ko")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_hap3w")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_08vgl"]
+size = Vector2(20, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e3irg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("33_cdixs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_l4xdt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_4hv7v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_xpakq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_dbxoj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_ne2sv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_lumt6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_nvtn4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_a051p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_fagdy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_xk6ls")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_846sf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_d5j41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_ba0qx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_jgh5r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_k77p3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_0gplw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_xug17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_51km4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_2hv5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_fqryc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_3ejev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_q882d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_8tu7b")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_prmph"]
+size = Vector2(56, 25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qrkux"]
+size = Vector2(96, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wjon8"]
+atlas = ExtResource("60_78r2d")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_owp0x"]
+atlas = ExtResource("61_3rxll")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_73daw"]
+atlas = ExtResource("62_ol14n")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sifpi"]
+atlas = ExtResource("63_eoi2g")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h21ar"]
+atlas = ExtResource("64_p4q4s")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_21ae7"]
+atlas = ExtResource("65_m0wyr")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e36x8"]
+atlas = ExtResource("66_g1xnl")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a0qfh"]
+atlas = ExtResource("67_sh3qr")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cw30e"]
+atlas = ExtResource("68_hghsr")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3sypc"]
+atlas = ExtResource("69_f4vxv")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f4ehi"]
+atlas = ExtResource("70_eytfr")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5hu3o"]
+atlas = ExtResource("71_yie2d")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r5umq"]
+atlas = ExtResource("72_dvuxt")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ofihj"]
+atlas = ExtResource("73_olhy7")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rb65s"]
+atlas = ExtResource("74_f3ttf")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jhlsq"]
+atlas = ExtResource("75_srujy")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ukeod"]
+atlas = ExtResource("76_n35fi")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tm2x2"]
+atlas = ExtResource("77_lnbcy")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q72n2"]
+atlas = ExtResource("78_2bit7")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eh68q"]
+atlas = ExtResource("79_dxru1")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hfhej"]
+atlas = ExtResource("80_jrdkw")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ppgkc"]
+atlas = ExtResource("81_j7ama")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_scnry"]
+atlas = ExtResource("82_s0f61")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8xj5p"]
+atlas = ExtResource("83_s0wft")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ebxc"]
+atlas = ExtResource("84_ijn8f")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7sh05"]
+atlas = ExtResource("85_73onk")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gix3g"]
+atlas = ExtResource("86_oia5q")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vw2ct"]
+atlas = ExtResource("87_hnoxu")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a10au"]
+atlas = ExtResource("88_x3n2i")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aufir"]
+atlas = ExtResource("89_hd7fc")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o0jh6"]
+atlas = ExtResource("90_lff80")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ww4g4"]
+atlas = ExtResource("91_xnv62")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oqase"]
+atlas = ExtResource("92_bmi78")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ew66u"]
+atlas = ExtResource("93_1b5lk")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fbbmu"]
+atlas = ExtResource("94_xhnjn")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s7mn1"]
+atlas = ExtResource("95_fikvs")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d61yr"]
+atlas = ExtResource("96_0l1rq")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxua8"]
+atlas = ExtResource("97_n5np6")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qhj3u"]
+atlas = ExtResource("98_it8ks")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pvdnm"]
+atlas = ExtResource("99_noisw")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ncbvp"]
+atlas = ExtResource("100_1twfe")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fif0r"]
+atlas = ExtResource("101_nm1hi")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0r5u1"]
+atlas = ExtResource("102_hfr8o")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ia1fg"]
+atlas = ExtResource("103_ds8k6")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gdh7s"]
+atlas = ExtResource("104_ds1et")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8l2ik"]
+atlas = ExtResource("105_665em")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5n1oh"]
+atlas = ExtResource("106_ynbb8")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xjwsa"]
+atlas = ExtResource("107_14hi2")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_843ju"]
+atlas = ExtResource("108_24aty")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wdy5h"]
+atlas = ExtResource("109_j6nun")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5na03"]
+atlas = ExtResource("110_d4mm4")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2o387"]
+atlas = ExtResource("111_s3ysf")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0sbu2"]
+atlas = ExtResource("112_ceouy")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ygp07"]
+atlas = ExtResource("113_akdbm")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nrc5i"]
+atlas = ExtResource("114_4rah7")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ry5la"]
+atlas = ExtResource("115_dol7g")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0hicf"]
+atlas = ExtResource("116_vrmj1")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vfqgy"]
+atlas = ExtResource("117_3u28o")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gdueg"]
+atlas = ExtResource("118_b0341")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ysm7"]
+atlas = ExtResource("119_bil73")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3m7iy"]
+atlas = ExtResource("120_gnjrq")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c58hs"]
+atlas = ExtResource("121_73mds")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4mv83"]
+atlas = ExtResource("122_jpwgl")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0wuku"]
+atlas = ExtResource("123_c5ufy")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i2chs"]
+atlas = ExtResource("124_ac5hf")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nbo0r"]
+atlas = ExtResource("125_skj0q")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1w2y0"]
+atlas = ExtResource("126_f8yhf")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m67x2"]
+atlas = ExtResource("127_1ax3i")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s6nk5"]
+atlas = ExtResource("128_qy4ox")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_25lf3"]
+atlas = ExtResource("129_k3ei4")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pfgo1"]
+atlas = ExtResource("130_stum3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nudbs"]
+atlas = ExtResource("131_rrh8w")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2kpb"]
+atlas = ExtResource("132_xbgtr")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_duag3"]
+atlas = ExtResource("133_pwsfv")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kgbq3"]
+atlas = ExtResource("134_y7ttg")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s7e57"]
+atlas = ExtResource("135_jh726")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5e3sa"]
+atlas = ExtResource("136_mnfb5")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qg78h"]
+atlas = ExtResource("137_ja3i3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aycrj"]
+atlas = ExtResource("138_5tdj4")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0tai2"]
+atlas = ExtResource("139_tj6ge")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6jgc8"]
+atlas = ExtResource("140_tr5f3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_agni6"]
+atlas = ExtResource("141_r8tc7")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6j6hj"]
+atlas = ExtResource("142_gdasp")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fhckm"]
+atlas = ExtResource("143_6okin")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u31rh"]
+atlas = ExtResource("144_c6g7r")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q8bg5"]
+atlas = ExtResource("145_hbvrw")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m5ckt"]
+atlas = ExtResource("146_3umku")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fgoxi"]
+atlas = ExtResource("147_pn8dl")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dnqo0"]
+atlas = ExtResource("148_1qaeq")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pnlgb"]
+atlas = ExtResource("149_7frhs")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fnn8l"]
+atlas = ExtResource("150_nw5n0")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hty30"]
+atlas = ExtResource("151_7puek")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c4ari"]
+atlas = ExtResource("152_ouc22")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_li5vc"]
+atlas = ExtResource("153_804ld")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iyb20"]
+atlas = ExtResource("154_mbya3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2romt"]
+atlas = ExtResource("155_o2yah")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0syxv"]
+atlas = ExtResource("156_hdvrc")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7fa6o"]
+atlas = ExtResource("157_sxm21")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7u26k"]
+atlas = ExtResource("158_4lq5d")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c8dii"]
+atlas = ExtResource("159_0wlwh")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0m1cr"]
+atlas = ExtResource("160_syq06")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aln56"]
+atlas = ExtResource("161_01dku")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1usxu"]
+atlas = ExtResource("162_bw73j")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ryy1"]
+atlas = ExtResource("163_8w16u")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s5b07"]
+atlas = ExtResource("164_ko6w3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mc288"]
+atlas = ExtResource("165_xkyo0")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5wcux"]
+atlas = ExtResource("166_vn71r")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_172ck"]
+atlas = ExtResource("167_3ewo3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oq8j3"]
+atlas = ExtResource("168_kwyoh")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_to7ta"]
+atlas = ExtResource("169_wi8kr")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4itkm"]
+atlas = ExtResource("170_eyks0")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5w2kg"]
+atlas = ExtResource("171_gt055")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8uyv2"]
+atlas = ExtResource("172_ja4oa")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lgh18"]
+atlas = ExtResource("173_7hphq")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oyu1b"]
+atlas = ExtResource("174_w4pto")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vgr7x"]
+atlas = ExtResource("175_5dxkf")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_27vgn"]
+atlas = ExtResource("176_taf25")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2bbuy"]
+atlas = ExtResource("177_ud1o5")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kv6jm"]
+atlas = ExtResource("178_aty4i")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l4y7y"]
+atlas = ExtResource("179_uvnlr")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j8dud"]
+atlas = ExtResource("180_rmphu")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b1hxd"]
+atlas = ExtResource("181_e7eng")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_si8ph"]
+atlas = ExtResource("182_fp3ad")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1q4cn"]
+atlas = ExtResource("183_b2rh1")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u7gxr"]
+atlas = ExtResource("184_csyb7")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pkihs"]
+atlas = ExtResource("185_2dxn1")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_do2h7"]
+atlas = ExtResource("186_kdiic")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_maig7"]
+atlas = ExtResource("187_icd3y")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hctf1"]
+atlas = ExtResource("188_l45yi")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_68fgw"]
+atlas = ExtResource("189_mmbgk")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rr0re"]
+atlas = ExtResource("190_jch25")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7g7l"]
+atlas = ExtResource("191_a0ay2")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o05e8"]
+atlas = ExtResource("192_fvovx")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g4ikc"]
+atlas = ExtResource("193_chdk5")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kl0m7"]
+atlas = ExtResource("194_bcras")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ap1pk"]
+atlas = ExtResource("195_shgw3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vlbkp"]
+atlas = ExtResource("196_5bnmk")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fudnh"]
+atlas = ExtResource("197_snrf6")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_36o8u"]
+atlas = ExtResource("198_0yrp3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yuvvk"]
+atlas = ExtResource("199_rhs4r")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ktemw"]
+atlas = ExtResource("200_raa0o")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kkgp7"]
+atlas = ExtResource("201_l6pty")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ulkh3"]
+atlas = ExtResource("202_bmrfi")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ojoce"]
+atlas = ExtResource("203_4it4l")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h2dvx"]
+atlas = ExtResource("204_5ornp")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_km8fi"]
+atlas = ExtResource("205_4m2lb")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88p04"]
+atlas = ExtResource("206_nc7xw")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eh2df"]
+atlas = ExtResource("207_ngabh")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_12is6"]
+atlas = ExtResource("208_jqsft")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2kn2"]
+atlas = ExtResource("209_xhglk")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xhedy"]
+atlas = ExtResource("210_m25px")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6px6o"]
+atlas = ExtResource("211_qql43")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0pop"]
+atlas = ExtResource("212_uio20")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_00quf"]
+atlas = ExtResource("213_u0sll")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a258b"]
+atlas = ExtResource("214_ecwy8")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_egxun"]
+atlas = ExtResource("215_6yyd3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f8q1x"]
+atlas = ExtResource("216_3rrtw")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1set"]
+atlas = ExtResource("217_vuy6w")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4wrlf"]
+atlas = ExtResource("218_dles4")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gfgm5"]
+atlas = ExtResource("219_4pf3i")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iunuy"]
+atlas = ExtResource("220_epuv1")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a1v1k"]
+atlas = ExtResource("221_m6a8c")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8s2x"]
+atlas = ExtResource("222_icv03")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nyb1d"]
+atlas = ExtResource("223_28ibq")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1va0y"]
+atlas = ExtResource("224_c076g")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hcvps"]
+atlas = ExtResource("225_4vq4g")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1klju"]
+atlas = ExtResource("226_r7o05")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6xu3w"]
+atlas = ExtResource("227_h7nsp")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v2it4"]
+atlas = ExtResource("228_bldvc")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3jcqr"]
+atlas = ExtResource("229_hx6xw")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kkn4p"]
+atlas = ExtResource("230_8hgq5")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1shw5"]
+atlas = ExtResource("231_8g7l6")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_svpai"]
+atlas = ExtResource("232_vl7mi")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r2xyw"]
+atlas = ExtResource("233_rdvp7")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gkkg3"]
+atlas = ExtResource("234_rc75e")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g8pwi"]
+atlas = ExtResource("235_ve4er")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d7dfc"]
+atlas = ExtResource("236_h7egg")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0xlwf"]
+atlas = ExtResource("237_ptw2w")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wrppi"]
+atlas = ExtResource("238_nqgll")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t0f4j"]
+atlas = ExtResource("239_4h0ii")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_733ox"]
+atlas = ExtResource("240_jvih3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a55jj"]
+atlas = ExtResource("241_4jtpv")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e74d4"]
+atlas = ExtResource("242_7ddno")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uk8nt"]
+atlas = ExtResource("243_w3fbu")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2iwwm"]
+atlas = ExtResource("244_oykcj")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y4n44"]
+atlas = ExtResource("245_7n7po")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wxoy1"]
+atlas = ExtResource("246_lbnbg")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l56p1"]
+atlas = ExtResource("247_dc2n5")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6sqsi"]
+atlas = ExtResource("248_cyrxt")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_psfyk"]
+atlas = ExtResource("249_uthsu")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3s0py"]
+atlas = ExtResource("250_rqtmy")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jp55w"]
+atlas = ExtResource("251_ugoa2")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7g8r2"]
+atlas = ExtResource("252_o7630")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_npakx"]
+atlas = ExtResource("253_s068n")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k3een"]
+atlas = ExtResource("254_r54de")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qn5vj"]
+atlas = ExtResource("255_5qho2")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eydac"]
+atlas = ExtResource("256_1vq0i")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rumg5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wjon8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_owp0x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_73daw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sifpi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h21ar")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_21ae7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e36x8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a0qfh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cw30e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3sypc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f4ehi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5hu3o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r5umq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ofihj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rb65s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jhlsq")
+}],
+"loop": false,
+"name": &"edeath",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ukeod")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tm2x2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q72n2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eh68q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hfhej")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ppgkc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_scnry")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8xj5p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ebxc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7sh05")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gix3g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vw2ct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a10au")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aufir")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o0jh6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ww4g4")
+}],
+"loop": false,
+"name": &"edeath_north",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oqase")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ew66u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fbbmu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s7mn1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d61yr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pxua8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qhj3u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pvdnm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ncbvp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fif0r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0r5u1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ia1fg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gdh7s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8l2ik")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5n1oh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xjwsa")
+}],
+"loop": false,
+"name": &"edeath_northE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_843ju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wdy5h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5na03")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2o387")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0sbu2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ygp07")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nrc5i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ry5la")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0hicf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vfqgy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gdueg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6ysm7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3m7iy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c58hs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4mv83")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0wuku")
+}],
+"loop": false,
+"name": &"edeath_south",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i2chs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nbo0r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1w2y0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m67x2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s6nk5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_25lf3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pfgo1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nudbs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t2kpb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_duag3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kgbq3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s7e57")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5e3sa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qg78h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aycrj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0tai2")
+}],
+"loop": false,
+"name": &"edeath_southE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6jgc8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_agni6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6j6hj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fhckm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u31rh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q8bg5")
+}],
+"loop": false,
+"name": &"edmg",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m5ckt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fgoxi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dnqo0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pnlgb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fnn8l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hty30")
+}],
+"loop": false,
+"name": &"edmg_north",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c4ari")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_li5vc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iyb20")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2romt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0syxv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7fa6o")
+}],
+"loop": false,
+"name": &"edmg_northE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7u26k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c8dii")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0m1cr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aln56")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1usxu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ryy1")
+}],
+"loop": false,
+"name": &"edmg_south",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s5b07")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mc288")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5wcux")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_172ck")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oq8j3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_to7ta")
+}],
+"loop": false,
+"name": &"edmg_southE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4itkm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5w2kg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8uyv2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lgh18")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oyu1b")
+}],
+"loop": false,
+"name": &"eidle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vgr7x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_27vgn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2bbuy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kv6jm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l4y7y")
+}],
+"loop": false,
+"name": &"eidle_north",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j8dud")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b1hxd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_si8ph")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1q4cn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u7gxr")
+}],
+"loop": false,
+"name": &"eidle_northE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pkihs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_do2h7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_maig7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hctf1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_68fgw")
+}],
+"loop": false,
+"name": &"eidle_south",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rr0re")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7g7l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o05e8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g4ikc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kl0m7")
+}],
+"loop": false,
+"name": &"eidle_southE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ap1pk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vlbkp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fudnh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_36o8u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yuvvk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ktemw")
+}],
+"loop": false,
+"name": &"emelee",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kkgp7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ulkh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ojoce")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h2dvx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_km8fi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_88p04")
+}],
+"loop": false,
+"name": &"emelee_north",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eh2df")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_12is6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t2kn2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xhedy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6px6o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q0pop")
+}],
+"loop": false,
+"name": &"emelee_northE",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_00quf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a258b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_egxun")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f8q1x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i1set")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4wrlf")
+}],
+"loop": false,
+"name": &"emelee_south",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gfgm5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iunuy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a1v1k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8s2x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nyb1d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1va0y")
+}],
+"loop": false,
+"name": &"emelee_southE",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hcvps")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1klju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6xu3w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v2it4")
+}],
+"loop": false,
+"name": &"erun",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3jcqr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kkn4p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1shw5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_svpai")
+}],
+"loop": false,
+"name": &"erun_north",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r2xyw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gkkg3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g8pwi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d7dfc")
+}],
+"loop": false,
+"name": &"erun_northE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0xlwf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wrppi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t0f4j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_733ox")
+}],
+"loop": false,
+"name": &"erun_south",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a55jj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e74d4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uk8nt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2iwwm")
+}],
+"loop": false,
+"name": &"erun_southE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y4n44")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wxoy1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l56p1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6sqsi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_psfyk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3s0py")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jp55w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7g8r2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_npakx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k3een")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qn5vj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eydac")
+}],
+"loop": false,
+"name": &"spawn",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4upmr"]
+size = Vector2(12, 15)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wnoyr"]
+radius = 5.9990873
+height = 22.031555
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_nqxi4"]
+radius = 6.6859813
+height = 23.396301
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7x4ly"]
+radius = 5.949009
+height = 21.540365
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vdxrm"]
+radius = 132.03409
+
+[node name="Sala_5_mvp_boss" type="TileMap"]
+z_index = -1
+texture_filter = 1
+position = Vector2(-4767, 312)
+tile_set = SubResource("TileSet_6n6ak")
+format = 2
+layer_0/name = "Floor"
+layer_0/tile_data = PackedInt32Array(-1, 262144, 0, 65535, 0, 0, 0, 262144, 0, -65536, 262144, 0, -65538, 327680, 0, -2, 0, 0, 65534, 0, 0, 131070, 0, 0, 131071, 262144, 0, 65536, 262144, 0, 65537, 0, 0, 65538, 0, 0, 2, 0, 0, -65534, 0, 0, -131070, 262144, 0, -131071, 0, 0, -196607, 458752, 0, -65537, 458752, 0, -65535, 262144, 0, 1, 0, 0, 131073, 0, 0, 131072, 0, 0, 196607, 262144, 0, 196606, 262144, 0, 196605, 262144, 0, 131069, 196608, 0, 131068, 458752, 0, 196604, 262144, 0, 65532, 0, 0, -4, 262144, 0, -65540, 0, 0, -131076, 393216, 0, -131075, 0, 0, -196611, 458752, 0, -262144, 0, 0, -262143, 0, 0, -262142, 0, 0, -262141, 0, 0, -262140, 0, 0, -196604, 262144, 0, -131068, 0, 0, -65532, 196608, 0, 4, 393216, 0, 5, 65536, 0, 65541, 393216, 1610612736, 131077, 0, 0, 131076, 0, 0, 196612, 0, 0, 196611, 0, 0, 196610, 0, 0, 196609, 458752, 0, 196608, 458752, 0, 262143, 196608, 0, 262142, 0, 0, 262141, 262144, 0, 262140, 262144, 0, 262139, 262144, 0, 196603, 262144, 0, 131067, 458752, 0, 65531, 458752, 0, -5, 262144, 0, -65541, 0, 0, -131077, 0, 0, -196613, 0, 0, -196612, 131072, 0, -262139, 0, 0, -196603, 393216, 0, -131067, 262144, 0, -65531, 196608, 0, 196613, 0, 0, 131075, 0, 0, 131074, 0, 0, 3, 0, 0, 65540, 393216, 0, 65539, 0, 0, -65533, 0, 0, -131069, 0, 0, -196605, 458752, 0, -196606, 262144, 0, -131074, 327680, 0, -65539, 0, 0, -3, 262144, 0, 65533, 458752, 0, -196614, 0, 0, -131078, 0, 0, -65542, 458752, 0, -6, 458752, 0, 65530, 262144, 0, 131066, 262144, 0, 196602, 262144, 0, 262138, 196608, 0, -327675, 0, 0, -327676, 458752, 0, -327677, 458752, 0, -327678, 196608, 0, -327679, 0, 0, -327680, 0, 0, -262145, 0, 0, -262148, 0, 0, -262149, 0, 0, -262150, 0, 0, 327674, 0, 0, 393210, 0, 0, 393211, 131072, 1610612736, 393212, 0, 0, 327676, 0, 0, 327677, 0, 0, 327678, 0, 0, 327679, 327680, 0, 262144, 196608, 0, 262145, 0, 0, 262146, 0, 0, 262147, 327680, 0, 262148, 0, 0, 262149, 0, 0, 327685, 262144, 0, 327684, 0, 0, 327683, 131072, 0, 327682, 0, 0, 327681, 458752, 0, 327680, 458752, 0, 393215, 327680, 0, 393214, 0, 0, 393213, 0, 0, 327675, 0, 0, 327686, 262144, 0, 262150, 262144, 0, 196614, 0, 0, -327687, 0, 0, -262151, 0, 0, -196615, 0, 0, -131079, 0, 0, -65543, 0, 0, -7, 0, 0, 65529, 262144, 0, 131065, 0, 0, 196601, 0, 0, 262137, 0, 0, 327673, 0, 0, 393209, 0, 0, 458745, 262144, 0, -327686, 458752, 0, 458746, 0, 0, -327685, 0, 0, 458747, 0, 0, 458748, 0, 0, 458749, 0, 0, -327682, 458752, 0, 458750, 0, 0, -327681, 458752, 0, 458751, 0, 0, -393216, 458752, 0, 393216, 0, 0, -393215, 0, 0, 393217, 131072, 1610612736, -393214, 458752, 0, 393218, 131072, 0, -393213, 458752, 0, 393219, 131072, 0, -393212, 458752, 0, 393220, 262144, 0, -393211, 0, 0, 393221, 0, 0, -393210, 0, 0, -327674, 0, 0, -262138, 0, 0, -196602, 0, 0, -131066, 262144, 0, -65530, 0, 0, 6, 0, 0, 65542, 0, 0, 131078, 0, 0, 393222, 0, 0, -393209, 0, 0, -327673, 0, 0, -262137, 0, 0, -196601, 196608, 0, -131065, 0, 0, -65529, 458752, 0, 7, 0, 0, 65543, 0, 0, 131079, 0, 0, 196615, 0, 0, 262151, 0, 0, 327687, 0, 0, 393223, 327680, 0, -393224, 0, 0, -327688, 0, 0, -262152, 0, 0, -196616, 0, 0, -131080, 0, 0, -65544, 0, 0, -8, 0, 0, 65528, 0, 0, 131064, 0, 0, 196600, 0, 0, 262136, 0, 0, 327672, 0, 0, 393208, 262144, 0, 458744, 0, 0, -393223, 0, 0, -393220, 0, 0, -393218, 0, 0, -393217, 0, 0, -458752, 0, 0, -458751, 458752, 0, -458749, 0, 0, -458748, 0, 0, -458747, 0, 0, -458746, 131072, 0, -458745, 0, 0, -393222, 458752, 0, -393221, 458752, 0, -327684, 0, 0, -327683, 0, 0, -262147, 458752, 0, -262146, 458752, 0, -196610, 0, 0, -196609, 0, 0, -131073, 327680, 0, -196608, 262144, 0, -131072, 0, 0, -393219, 458752, 0, -458750, 0, 0, -655372, 0, 0, -589836, 0, 0, -524300, 0, 0, -458764, 0, 0, -393228, 0, 0, -327692, 0, 0, -262156, 0, 0, -196620, 0, 0, -131084, 0, 0, -65548, 0, 0, -12, 0, 0, 65524, 0, 0, 131060, 0, 0, 196596, 0, 0, 262132, 0, 0, 327668, 0, 0, 393204, 0, 0, 458740, 0, 0, 524276, 0, 0, 589812, 0, 0, 655348, 0, 0, 720884, 0, 0, -655371, 0, 0, -589835, 0, 0, -524299, 0, 0, -458763, 0, 0, -393227, 0, 0, -327691, 0, 0, -262155, 0, 0, -196619, 0, 0, -131083, 0, 0, -65547, 0, 0, -11, 0, 0, 65525, 0, 0, 131061, 0, 0, 196597, 0, 0, 262133, 0, 0, 327669, 0, 0, 393205, 0, 0, 458741, 0, 0, 524277, 0, 0, 589813, 0, 0, 655349, 0, 0, 720885, 0, 0, -655370, 0, 0, -589834, 0, 0, -524298, 0, 0, -458762, 0, 0, -393226, 0, 0, -327690, 0, 0, -262154, 0, 0, -196618, 0, 0, -131082, 0, 0, -65546, 0, 0, -10, 0, 0, 65526, 0, 0, 131062, 0, 0, 196598, 0, 0, 262134, 0, 0, 327670, 0, 0, 393206, 131072, 0, 458742, 0, 0, 524278, 0, 0, 589814, 0, 0, 655350, 0, 0, 720886, 0, 0, -655369, 0, 0, -589833, 0, 0, -524297, 0, 0, -458761, 0, 0, -393225, 0, 0, -327689, 0, 0, -262153, 131072, 0, -196617, 0, 0, -131081, 0, 0, -65545, 0, 0, -9, 0, 0, 65527, 0, 0, 131063, 0, 0, 196599, 0, 0, 262135, 0, 0, 327671, 0, 0, 393207, 0, 0, 458743, 0, 0, 524279, 0, 0, 589815, 0, 0, 655351, 0, 0, 720887, 0, 0, -655368, 0, 0, -589832, 0, 0, -524296, 0, 0, -458760, 0, 0, 524280, 327680, 0, 589816, 0, 0, 655352, 0, 0, 720888, 0, 0, -655367, 0, 0, -589831, 0, 0, -524295, 0, 0, -458759, 0, 0, 524281, 262144, 0, 589817, 262144, 0, 655353, 0, 0, 720889, 0, 0, -655366, 0, 0, -589830, 0, 0, -524294, 0, 0, -458758, 0, 0, 524282, 327680, 0, 589818, 0, 0, 655354, 0, 0, 720890, 0, 0, -655365, 0, 0, -589829, 0, 0, -524293, 0, 0, -458757, 0, 0, 524283, 0, 0, 589819, 0, 0, 655355, 0, 0, 720891, 0, 0, -655364, 0, 0, -589828, 0, 0, -524292, 0, 0, -458756, 0, 0, 524284, 0, 0, 589820, 0, 0, 655356, 0, 0, 720892, 0, 0, -655363, 0, 0, -589827, 0, 0, -524291, 0, 0, -458755, 0, 0, 524285, 0, 0, 589821, 0, 0, 655357, 0, 0, 720893, 0, 0, -655362, 0, 0, -589826, 0, 0, -524290, 0, 0, -458754, 0, 0, 524286, 131072, 1610612736, 589822, 0, 0, 655358, 0, 0, 720894, 0, 0, -655361, 0, 0, -589825, 0, 0, -524289, 0, 0, -458753, 0, 0, 524287, 0, 0, 589823, 0, 0, 655359, 0, 0, 720895, 0, 0, -720896, 0, 0, -655360, 0, 0, -589824, 0, 0, -524288, 0, 0, 458752, 0, 0, 524288, 0, 0, 589824, 0, 0, 655360, 0, 0, -720895, 0, 0, -655359, 0, 0, -589823, 0, 0, -524287, 0, 0, 458753, 262144, 0, 524289, 0, 0, 589825, 0, 0, 655361, 0, 0, -720894, 0, 0, -655358, 0, 0, -589822, 0, 0, -524286, 196608, 0, 458754, 0, 0, 524290, 0, 0, 589826, 0, 0, 655362, 0, 0, -720893, 0, 0, -655357, 0, 0, -589821, 0, 0, -524285, 0, 0, 458755, 0, 0, 524291, 0, 0, 589827, 0, 0, 655363, 0, 0, -720892, 0, 0, -655356, 0, 0, -589820, 0, 0, -524284, 0, 0, 458756, 0, 0, 524292, 0, 0, 589828, 0, 0, 655364, 0, 0, -720891, 0, 0, -655355, 0, 0, -589819, 0, 0, -524283, 0, 0, 458757, 131072, 0, 524293, 0, 0, 589829, 0, 0, 655365, 0, 0, -720890, 0, 0, -655354, 0, 0, -589818, 0, 0, -524282, 0, 0, 458758, 327680, 0, 524294, 0, 0, 589830, 0, 0, 655366, 0, 0, -720889, 0, 0, -655353, 0, 0, -589817, 0, 0, -524281, 0, 0, 458759, 0, 0, 524295, 0, 0, 589831, 0, 0, 655367, 0, 0, -720888, 0, 0, -655352, 0, 0, -589816, 0, 0, -524280, 0, 0, -458744, 0, 0, -393208, 0, 0, -327672, 0, 0, -262136, 0, 0, -196600, 0, 0, -131064, 0, 0, -65528, 0, 0, 8, 458752, 0, 65544, 0, 0, 131080, 0, 0, 196616, 0, 0, 262152, 327680, 0, 327688, 0, 0, 393224, 393216, 0, 458760, 327680, 0, 524296, 327680, 0, 589832, 0, 0, 655368, 0, 0, -720887, 0, 0, -655351, 0, 0, -589815, 0, 0, -524279, 0, 0, -458743, 0, 0, -393207, 0, 0, -327671, 0, 0, -262135, 0, 0, -196599, 0, 0, -131063, 0, 0, -65527, 0, 0, 9, 458752, 0, 65545, 458752, 0, 131081, 0, 0, 196617, 196608, 0, 262153, 0, 0, 327689, 0, 0, 393225, 0, 0, 458761, 0, 0, 524297, 0, 0, 589833, 0, 0, 655369, 0, 0, -720886, 0, 0, -655350, 0, 0, -589814, 0, 0, -524278, 0, 0, -458742, 0, 0, -393206, 0, 0, -327670, 0, 0, -262134, 0, 0, -196598, 0, 0, -131062, 0, 0, -65526, 0, 0, 10, 0, 0, 65546, 0, 0, 131082, 0, 0, 196618, 0, 0, 262154, 0, 0, 327690, 0, 0, 393226, 262144, 0, 458762, 131072, 0, 524298, 0, 0, 589834, 0, 0, 655370, 0, 0, -720885, 0, 0, -655349, 0, 0, -589813, 0, 0, -524277, 0, 0, -458741, 0, 0, -393205, 0, 0, -327669, 0, 0, -262133, 0, 0, -196597, 0, 0, -131061, 0, 0, -65525, 0, 0, 11, 0, 0, 65547, 0, 0, 131083, 0, 0, 196619, 0, 0, 262155, 0, 0, 327691, 0, 0, 393227, 0, 0, 458763, 0, 0, 524299, 0, 0, 589835, 0, 0, 655371, 0, 0)
+layer_1/name = "Walls2"
+layer_1/z_index = 1
+layer_1/tile_data = PackedInt32Array(-786444, 1, 0, -720908, 1, 1, -655372, 1, 2, -851957, 1, 0, -786421, 1, 1, -720885, 1, 2, 589820, 65537, 0, 655356, 65537, 1, 720892, 65537, 2, 524290, 65537, 0, 589826, 65537, 1, 655362, 65537, 2)
+layer_2/name = "Walls"
+layer_2/z_index = 1
+layer_2/tile_data = PackedInt32Array(-786444, 1, 6, -720908, 262145, 1610612736, -655372, 196609, 1610612736, -851957, 1, 6, -786421, 262145, 1610612736, -720885, 196609, 1610612736, 589812, 1, 6, 655348, 1, 7, 720884, 1, 8, 524299, 1, 6, 589835, 1, 7, 655371, 1, 8, -851961, 65537, 0, -786425, 65537, 1, -720889, 65537, 2, -851960, 131073, 0, -786424, 131073, 1, -720888, 131073, 2, -851959, 196609, 0, -786423, 196609, 1, -720887, 196609, 2, -851958, 262145, 0, -786422, 262145, 1, -720886, 262145, 2, -851965, 65537, 0, -786429, 65537, 1, -720893, 65537, 2, -851964, 131073, 0, -786428, 131073, 1, -720892, 131073, 2, -851963, 196609, 0, -786427, 196609, 1, -720891, 196609, 2, -851962, 262145, 0, -786426, 262145, 1, -720890, 262145, 2, -786433, 65537, 0, -720897, 65537, 1, -655361, 65537, 2, -851968, 131073, 0, -786432, 131073, 1, -720896, 131073, 2, -851967, 196609, 0, -786431, 196609, 1, -720895, 196609, 2, -851966, 262145, 0, -786430, 262145, 1, -720894, 262145, 2, -786437, 65537, 0, -720901, 65537, 1, -655365, 65537, 2, -786436, 131073, 0, -720900, 131073, 1, -655364, 131073, 2, -786435, 196609, 0, -720899, 196609, 1, -655363, 196609, 2, -786434, 262145, 0, -720898, 262145, 1, -655362, 262145, 2, -786441, 196609, 0, -720905, 196609, 1, -655369, 196609, 2, -786440, 262145, 0, -720904, 262145, 1, -655368, 262145, 2, -786439, 196609, 0, -720903, 196609, 1, -655367, 196609, 2, -786438, 262145, 0, -720902, 262145, 1, -655366, 262145, 2, -786443, 65537, 0, -720907, 65537, 1, -655371, 65537, 2, -786442, 131073, 0, -720906, 131073, 1, -655370, 131073, 2, 589813, 65537, 0, 655349, 65537, 1, 720885, 65537, 2, 589814, 131073, 0, 655350, 131073, 1, 720886, 131073, 2, 589815, 196609, 0, 655351, 196609, 1, 720887, 196609, 2, 589816, 262145, 0, 655352, 262145, 1, 720888, 262145, 2, 589817, 65537, 0, 655353, 65537, 1, 720889, 65537, 2, 589818, 131073, 0, 655354, 131073, 1, 720890, 131073, 2, 589819, 196609, 0, 655355, 196609, 1, 720891, 196609, 2, 524291, 196609, 0, 589827, 196609, 1, 655363, 196609, 2, 524292, 262145, 0, 589828, 262145, 1, 655364, 262145, 2, 524293, 65537, 0, 589829, 65537, 1, 655365, 65537, 2, 524294, 131073, 0, 589830, 131073, 1, 655366, 131073, 2, 524295, 65537, 0, 589831, 65537, 1, 655367, 65537, 2, 524296, 131073, 0, 589832, 131073, 1, 655368, 131073, 2, 524297, 196609, 0, 589833, 196609, 1, 655369, 196609, 2, 524298, 262145, 0, 589834, 262145, 1, 655370, 262145, 2, 524276, 65537, 1610612736, 458740, 131073, 1610612736, 393204, 196609, 1610612736, 327668, 262145, 1610612736, 262132, 65537, 1610612736, 196596, 131073, 1610612736, 131060, 196609, 1610612736, 65524, 262145, 1610612736, -12, 65537, 1610612736, -65548, 131073, 1610612736, -131084, 196609, 1610612736, -196620, 262145, 1610612736, -262156, 65537, 1610612736, -327692, 131073, 1610612736, -393228, 196609, 1610612736, -458764, 262145, 1610612736, -524300, 65537, 1610612736, -589836, 131073, 1610612736, 458763, 65537, 1610612736, 393227, 131073, 1610612736, 327691, 196609, 1610612736, 262155, 262145, 1610612736, 196619, 65537, 1610612736, 131083, 131073, 1610612736, 65547, 196609, 1610612736, 11, 262145, 1610612736, -65525, 65537, 1610612736, -131061, 131073, 1610612736, -196597, 196609, 1610612736, -262133, 262145, 1610612736, -327669, 65537, 1610612736, -393205, 131073, 1610612736, -458741, 196609, 1610612736, -524277, 262145, 1610612736, -589813, 65537, 1610612736, -655349, 131073, 1610612736)
+layer_3/name = "Decorations"
+layer_3/z_index = 5
+layer_4/name = "Fondo"
+layer_4/z_index = -999
+layer_4/tile_data = PackedInt32Array(-1114139, 851969, 1, -1048603, 851969, 2, -983067, 786433, 2, -917531, 4, 0, -851995, 4, 0, -786459, 4, 0, -720923, 4, 0, -655387, 4, 0, -589851, 4, 0, -524315, 4, 0, -458779, 4, 0, -393243, 4, 0, -327707, 4, 0, -262171, 4, 0, -196635, 3, 0, -131099, 3, 0, -65563, 4, 0, -27, 4, 0, 65509, 4, 0, 131045, 4, 0, 196581, 4, 0, 262117, 4, 0, 327653, 4, 0, 393189, 4, 0, 458725, 4, 0, 524261, 4, 0, 589797, 4, 0, 655333, 4, 0, 720869, 4, 0, 786405, 4, 0, 851941, 4, 0, 917477, 4, 0, 983013, 4, 0, 1048549, 4, 0, 1114085, 4, 0, 1179621, 4, 0, -1114138, 917505, 1, -1048602, 917505, 2, -983066, 851969, 2, -917530, 4, 0, -851994, 4, 0, -786458, 4, 0, -720922, 4, 0, -655386, 4, 0, -589850, 4, 0, -524314, 4, 0, -458778, 4, 0, -393242, 4, 0, -327706, 4, 0, -262170, 4, 0, -196634, 4, 0, -131098, 3, 0, -65562, 3, 0, -26, 3, 0, 65510, 3, 0, 131046, 3, 0, 196582, 3, 0, 262118, 3, 0, 327654, 3, 0, 393190, 4, 0, 458726, 4, 0, 524262, 4, 0, 589798, 4, 0, 655334, 4, 0, 720870, 4, 0, 786406, 4, 0, 851942, 4, 0, 917478, 4, 0, 983014, 4, 0, 1048550, 4, 0, 1114086, 4, 0, 1179622, 4, 0, -1114137, 786433, 1, -1048601, 786433, 2, -983065, 917505, 2, -917529, 4, 0, -851993, 4, 0, -786457, 3, 0, -720921, 3, 0, -655385, 4, 0, -589849, 4, 0, -524313, 4, 0, -458777, 4, 0, -393241, 4, 0, -327705, 4, 0, -262169, 4, 0, -196633, 4, 0, -131097, 4, 0, -65561, 4, 0, -25, 4, 0, 65511, 4, 0, 131047, 4, 0, 196583, 4, 0, 262119, 3, 0, 327655, 3, 0, 393191, 3, 0, 458727, 3, 0, 524263, 3, 0, 589799, 3, 0, 655335, 3, 0, 720871, 3, 0, 786407, 3, 0, 851943, 4, 0, 917479, 4, 0, 983015, 4, 0, 1048551, 4, 0, 1114087, 4, 0, 1179623, 4, 0, -1114136, 851969, 1, -1048600, 851969, 2, -983064, 786433, 2, -917528, 4, 0, -851992, 4, 0, -786456, 4, 0, -720920, 4, 0, -655384, 3, 0, -589848, 3, 0, -524312, 3, 0, -458776, 3, 0, -393240, 4, 0, -327704, 4, 0, -262168, 4, 0, -196632, 4, 0, -131096, 4, 0, -65560, 4, 0, -24, 4, 0, 65512, 4, 0, 131048, 4, 0, 196584, 4, 0, 262120, 3, 0, 327656, 3, 0, 393192, 3, 0, 458728, 3, 0, 524264, 3, 0, 589800, 3, 0, 655336, 3, 0, 720872, 3, 0, 786408, 3, 0, 851944, 3, 0, 917480, 3, 0, 983016, 3, 0, 1048552, 3, 0, 1114088, 3, 0, 1179624, 3, 0, -1114135, 917505, 1, -1048599, 917505, 2, -983063, 851969, 2, -917527, 4, 0, -851991, 4, 0, -786455, 4, 0, -720919, 3, 0, -655383, 3, 0, -589847, 3, 0, -524311, 3, 0, -458775, 3, 0, -393239, 3, 0, -327703, 3, 0, -262167, 3, 0, -196631, 3, 0, -131095, 3, 0, -65559, 3, 0, -23, 3, 0, 65513, 3, 0, 131049, 3, 0, 196585, 3, 0, 262121, 3, 0, 327657, 3, 0, 393193, 3, 0, 458729, 3, 0, 524265, 3, 0, 589801, 3, 0, 655337, 3, 0, 720873, 3, 0, 786409, 3, 0, 851945, 3, 0, 917481, 3, 0, 983017, 3, 0, 1048553, 3, 0, 1114089, 3, 0, 1179625, 3, 0, -1114134, 786433, 1, -1048598, 786433, 2, -983062, 917505, 2, -917526, 4, 0, -851990, 4, 0, -786454, 4, 0, -720918, 4, 0, -655382, 4, 0, -589846, 4, 0, -524310, 3, 0, -458774, 3, 0, -393238, 4, 0, -327702, 3, 0, -262166, 3, 0, -196630, 4, 0, -131094, 4, 0, -65558, 3, 0, -22, 4, 0, 65514, 4, 0, 131050, 10, 0, 196586, 10, 0, 262122, 10, 0, 327658, 3, 0, 393194, 3, 0, 458730, 3, 0, 524266, 3, 0, 589802, 3, 0, 655338, 3, 0, 720874, 3, 0, 786410, 3, 0, 851946, 3, 0, 917482, 4, 0, 983018, 4, 0, 1048554, 4, 0, 1114090, 4, 0, 1179626, 4, 0, -1114133, 851969, 1, -1048597, 851969, 2, -983061, 786433, 2, -917525, 4, 0, -851989, 4, 0, -786453, 4, 0, -720917, 4, 0, -655381, 4, 0, -589845, 4, 0, -524309, 4, 0, -458773, 3, 0, -393237, 3, 0, -327701, 10, 0, -262165, 10, 0, -196629, 10, 0, -131093, 10, 0, -65557, 10, 0, -21, 10, 0, 65515, 10, 0, 131051, 10, 0, 196587, 10, 0, 262123, 10, 0, 327659, 10, 0, 393195, 3, 0, 458731, 3, 0, 524267, 3, 0, 589803, 3, 0, 655339, 4, 0, 720875, 3, 0, 786411, 4, 0, 851947, 3, 0, 917483, 3, 0, 983019, 3, 0, 1048555, 4, 0, 1114091, 4, 0, 1179627, 4, 0, -1114132, 917505, 1, -1048596, 917505, 2, -983060, 851969, 2, -917524, 4, 0, -851988, 3, 0, -786452, 3, 0, -720916, 3, 0, -655380, 3, 0, -589844, 3, 0, -524308, 3, 0, -458772, 3, 0, -393236, 3, 0, -327700, 3, 0, -262164, 10, 0, -196628, 3, 0, -131092, 3, 0, -65556, 3, 0, -20, 4, 0, 65516, 10, 0, 131052, 3, 0, 196588, 3, 0, 262124, 10, 0, 327660, 3, 0, 393196, 3, 0, 458732, 3, 0, 524268, 3, 0, 589804, 3, 0, 655340, 3, 0, 720876, 4, 0, 786412, 3, 0, 851948, 3, 0, 917484, 3, 0, 983020, 4, 0, 1048556, 3, 0, 1114092, 4, 0, 1179628, 4, 0, -1114131, 786433, 1, -1048595, 786433, 2, -983059, 917505, 2, -917523, 4, 0, -851987, 4, 0, -786451, 3, 0, -720915, 4, 0, -655379, 4, 0, -589843, 4, 0, -524307, 4, 0, -458771, 4, 0, -393235, 3, 0, -327699, 3, 0, -262163, 3, 0, -196627, 10, 0, -131091, 10, 0, -65555, 10, 0, -19, 3, 0, 65517, 10, 0, 131053, 3, 0, 196589, 3, 0, 262125, 3, 0, 327661, 10, 0, 393197, 10, 0, 458733, 10, 0, 524269, 4, 0, 589805, 3, 0, 655341, 3, 0, 720877, 3, 0, 786413, 3, 0, 851949, 3, 0, 917485, 3, 0, 983021, 3, 0, 1048557, 3, 0, 1114093, 3, 0, 1179629, 3, 0, -1114130, 851969, 1, -1048594, 851969, 2, -983058, 786433, 2, -917522, 4, 0, -851986, 4, 0, -786450, 3, 0, -720914, 4, 0, -655378, 4, 0, -589842, 4, 0, -524306, 4, 0, -458770, 4, 0, -393234, 4, 0, -327698, 3, 0, -262162, 3, 0, -196626, 3, 0, -131090, 3, 0, -65554, 10, 0, -18, 10, 0, 65518, 10, 0, 131054, 4, 0, 196590, 4, 0, 262126, 4, 0, 327662, 4, 0, 393198, 4, 0, 458734, 3, 0, 524270, 10, 0, 589806, 10, 0, 655342, 10, 0, 720878, 10, 0, 786414, 10, 0, 851950, 10, 0, 917486, 3, 0, 983022, 3, 0, 1048558, 3, 0, 1114094, 3, 0, 1179630, 3, 0, -1114129, 917505, 1, -1048593, 917505, 2, -983057, 851969, 2, -917521, 4, 0, -851985, 4, 0, -786449, 4, 0, -720913, 4, 0, -655377, 4, 0, -589841, 4, 0, -524305, 4, 0, -458769, 4, 0, -393233, 4, 0, -327697, 4, 0, -262161, 4, 0, -196625, 4, 0, -131089, 4, 0, -65553, 4, 0, -17, 4, 0, 65519, 4, 0, 131055, 4, 0, 196591, 4, 0, 262127, 4, 0, 327663, 4, 0, 393199, 4, 0, 458735, 4, 0, 524271, 3, 0, 589807, 3, 0, 655343, 3, 0, 720879, 4, 0, 786415, 4, 0, 851951, 4, 0, 917487, 10, 0, 983023, 10, 0, 1048559, 10, 0, 1114095, 4, 0, 1179631, 3, 0, -1114128, 786433, 1, -1048592, 786433, 2, -983056, 917505, 2, -917520, 4, 0, -851984, 4, 0, -786448, 4, 0, -720912, 4, 0, -655376, 4, 0, -589840, 4, 0, -524304, 4, 0, -458768, 4, 0, -393232, 4, 0, -327696, 4, 0, -262160, 4, 0, -196624, 4, 0, -131088, 4, 0, -65552, 4, 0, -16, 4, 0, 65520, 4, 0, 131056, 4, 0, 196592, 4, 0, 262128, 4, 0, 327664, 4, 0, 393200, 4, 0, 458736, 4, 0, 524272, 4, 0, 589808, 4, 0, 655344, 4, 0, 720880, 4, 0, 786416, 4, 0, 851952, 4, 0, 917488, 4, 0, 983024, 3, 0, 1048560, 10, 0, 1114096, 10, 0, 1179632, 4, 0, -1114127, 851969, 1, -1048591, 851969, 2, -983055, 786433, 2, -917519, 4, 0, -851983, 4, 0, -786447, 4, 0, -720911, 4, 0, -655375, 4, 0, -589839, 4, 0, -524303, 4, 0, -458767, 4, 0, -393231, 4, 0, -327695, 4, 0, -262159, 4, 0, -196623, 4, 0, -131087, 4, 0, -65551, 4, 0, -15, 4, 0, 65521, 4, 0, 131057, 4, 0, 196593, 4, 0, 262129, 4, 0, 327665, 4, 0, 393201, 4, 0, 458737, 4, 0, 524273, 4, 0, 589809, 4, 0, 655345, 4, 0, 720881, 4, 0, 786417, 4, 0, 851953, 4, 0, 917489, 4, 0, 983025, 4, 0, 1048561, 4, 0, 1114097, 4, 0, 1179633, 10, 0, -1114126, 917505, 1, -1048590, 917505, 2, -983054, 851969, 2, -917518, 4, 0, -851982, 4, 0, -786446, 4, 0, -720910, 4, 0, -655374, 4, 0, -589838, 4, 0, -524302, 9, 0, -458766, 9, 0, -393230, 9, 0, -327694, 9, 0, -262158, 9, 0, -196622, 9, 0, -65550, 9, 0, -14, 9, 0, 65522, 9, 0, 131058, 4, 0, 196594, 9, 0, 262130, 9, 0, 327666, 9, 0, 393202, 9, 0, 458738, 4, 0, 524274, 4, 0, 589810, 4, 0, 655346, 4, 0, 720882, 4, 0, 786418, 4, 0, 851954, 4, 0, 917490, 4, 0, 983026, 4, 0, 1048562, 4, 0, 1114098, 4, 0, 1179634, 10, 0, -1114125, 786433, 1, -1048589, 786433, 2, -983053, 917505, 2, -917517, 4, 0, -851981, 9, 0, -786445, 9, 0, -720909, 9, 0, -655373, 9, 0, -589837, 9, 0, -524301, 9, 0, -458765, 9, 0, -393229, 9, 0, -327693, 9, 0, -262157, 9, 0, -196621, 9, 0, -131085, 9, 0, -65549, 9, 0, -13, 9, 0, 65523, 9, 0, 131059, 9, 0, 196595, 9, 0, 262131, 9, 0, 327667, 9, 0, 393203, 9, 0, 458739, 9, 0, 524275, 9, 0, 589811, 9, 0, 655347, 9, 0, 720883, 9, 0, 786419, 4, 0, 851955, 4, 0, 917491, 4, 0, 983027, 4, 0, 1048563, 4, 0, 1114099, 4, 0, 1179635, 10, 0, -1114124, 851969, 1, -1048588, 851969, 2, -983052, 786433, 2, -917516, 4, 0, -851980, 9, 0, -786444, 9, 0, -720908, 9, 0, -655372, 9, 0, -589836, 9, 0, -524300, 9, 0, -458764, 9, 0, -393228, 9, 0, -327692, 9, 0, -262156, 9, 0, -196620, 9, 0, -131084, 9, 0, -65548, 9, 0, -12, 9, 0, 65524, 9, 0, 131060, 9, 0, 196596, 9, 0, 262132, 9, 0, 327668, 9, 0, 393204, 9, 0, 458740, 9, 0, 524276, 9, 0, 589812, 9, 0, 655348, 9, 0, 720884, 9, 0, 786420, 4, 0, 851956, 4, 0, 917492, 4, 0, 983028, 4, 0, 1048564, 4, 0, 1114100, 4, 0, 1179636, 4, 0, -1114123, 917505, 1, -1048587, 917505, 2, -983051, 851969, 2, -917515, 4, 0, -851979, 9, 0, -786443, 9, 0, -720907, 9, 0, -655371, 9, 0, -589835, 9, 0, -524299, 9, 0, -458763, 9, 0, -393227, 9, 0, -327691, 9, 0, -262155, 9, 0, -196619, 9, 0, -131083, 9, 0, -65547, 9, 0, -11, 9, 0, 65525, 9, 0, 131061, 9, 0, 196597, 9, 0, 262133, 9, 0, 327669, 9, 0, 393205, 9, 0, 458741, 9, 0, 524277, 9, 0, 589813, 9, 0, 655349, 9, 0, 720885, 9, 0, 786421, 4, 0, 851957, 4, 0, 917493, 4, 0, 983029, 4, 0, 1048565, 4, 0, 1114101, 4, 0, 1179637, 4, 0, -1114122, 786433, 1, -1048586, 786433, 2, -983050, 917505, 2, -917514, 4, 0, -851978, 9, 0, -786442, 9, 0, -720906, 9, 0, -655370, 9, 0, -589834, 9, 0, -524298, 9, 0, -458762, 9, 0, -393226, 9, 0, -327690, 9, 0, -262154, 9, 0, -196618, 9, 0, -131082, 9, 0, -65546, 9, 0, -10, 9, 0, 65526, 9, 0, 131062, 9, 0, 196598, 9, 0, 262134, 9, 0, 327670, 9, 0, 393206, 9, 0, 458742, 9, 0, 524278, 9, 0, 589814, 9, 0, 655350, 9, 0, 720886, 9, 0, 786422, 4, 0, 851958, 4, 0, 917494, 4, 0, 983030, 4, 0, 1048566, 4, 0, 1114102, 4, 0, 1179638, 3, 0, -1114121, 851969, 1, -1048585, 851969, 2, -983049, 786433, 2, -917513, 4, 0, -851977, 4, 0, -786441, 9, 0, -720905, 9, 0, -655369, 9, 0, -589833, 9, 0, -524297, 9, 0, -458761, 9, 0, -393225, 9, 0, -327689, 9, 0, -262153, 9, 0, -196617, 9, 0, -131081, 9, 0, -65545, 9, 0, -9, 9, 0, 65527, 9, 0, 131063, 9, 0, 196599, 9, 0, 262135, 9, 0, 327671, 9, 0, 393207, 9, 0, 458743, 9, 0, 524279, 9, 0, 589815, 9, 0, 655351, 9, 0, 720887, 9, 0, 786423, 4, 0, 851959, 4, 0, 917495, 4, 0, 983031, 4, 0, 1048567, 4, 0, 1114103, 4, 0, 1179639, 4, 0, -1114120, 917505, 1, -1048584, 917505, 2, -983048, 851969, 2, -917512, 4, 0, -851976, 4, 0, -786440, 9, 0, -720904, 9, 0, -655368, 9, 0, -589832, 9, 0, -524296, 9, 0, -458760, 9, 0, -393224, 9, 0, -327688, 9, 0, -262152, 9, 0, -196616, 9, 0, -131080, 9, 0, -65544, 9, 0, -8, 9, 0, 65528, 9, 0, 131064, 9, 0, 196600, 9, 0, 262136, 9, 0, 327672, 9, 0, 393208, 9, 0, 458744, 9, 0, 524280, 9, 0, 589816, 9, 0, 655352, 9, 0, 720888, 9, 0, 786424, 4, 0, 851960, 4, 0, 917496, 4, 0, 983032, 4, 0, 1048568, 4, 0, 1114104, 4, 0, 1179640, 10, 0, -1114119, 786433, 1, -1048583, 786433, 2, -983047, 917505, 2, -917511, 4, 0, -851975, 4, 0, -786439, 9, 0, -720903, 9, 0, -655367, 9, 0, -589831, 9, 0, -524295, 9, 0, -458759, 9, 0, -393223, 9, 0, -327687, 9, 0, -262151, 9, 0, -196615, 9, 0, -131079, 9, 0, -65543, 9, 0, -7, 9, 0, 65529, 9, 0, 131065, 9, 0, 196601, 9, 0, 262137, 9, 0, 327673, 9, 0, 393209, 9, 0, 458745, 9, 0, 524281, 9, 0, 589817, 9, 0, 655353, 9, 0, 720889, 9, 0, 786425, 4, 0, 851961, 4, 0, 917497, 3, 0, 983033, 4, 0, 1048569, 4, 0, 1114105, 4, 0, 1179641, 10, 0, -1114118, 851969, 1, -1048582, 851969, 2, -983046, 786433, 2, -917510, 4, 0, -851974, 9, 0, -786438, 9, 0, -720902, 9, 0, -655366, 9, 0, -589830, 9, 0, -524294, 9, 0, -458758, 9, 0, -393222, 9, 0, -327686, 9, 0, -262150, 9, 0, -196614, 9, 0, -131078, 9, 0, -65542, 9, 0, -6, 9, 0, 65530, 9, 0, 131066, 9, 0, 196602, 9, 0, 262138, 9, 0, 327674, 9, 0, 393210, 9, 0, 458746, 9, 0, 524282, 9, 0, 589818, 9, 0, 655354, 9, 0, 720890, 9, 0, 786426, 4, 0, 851962, 4, 0, 917498, 3, 0, 983034, 4, 0, 1048570, 4, 0, 1114106, 4, 0, 1179642, 10, 0, -1114117, 917505, 1, -1048581, 917505, 2, -983045, 851969, 2, -917509, 4, 0, -851973, 9, 0, -786437, 9, 0, -720901, 9, 0, -655365, 9, 0, -589829, 9, 0, -524293, 9, 0, -458757, 9, 0, -393221, 9, 0, -327685, 9, 0, -262149, 9, 0, -196613, 9, 0, -131077, 9, 0, -65541, 9, 0, -5, 9, 0, 65531, 9, 0, 131067, 9, 0, 196603, 9, 0, 262139, 9, 0, 327675, 9, 0, 393211, 9, 0, 458747, 9, 0, 524283, 9, 0, 589819, 9, 0, 655355, 9, 0, 720891, 9, 0, 786427, 4, 0, 851963, 4, 0, 917499, 3, 0, 983035, 3, 0, 1048571, 4, 0, 1114107, 3, 0, 1179643, 10, 0, -1114116, 786433, 1, -1048580, 786433, 2, -983044, 917505, 2, -917508, 4, 0, -851972, 9, 0, -786436, 9, 0, -720900, 9, 0, -655364, 9, 0, -589828, 9, 0, -524292, 9, 0, -458756, 9, 0, -393220, 9, 0, -327684, 9, 0, -262148, 9, 0, -196612, 9, 0, -131076, 9, 0, -65540, 9, 0, -4, 9, 0, 65532, 9, 0, 131068, 9, 0, 196604, 9, 0, 262140, 9, 0, 327676, 9, 0, 393212, 9, 0, 458748, 9, 0, 524284, 9, 0, 589820, 9, 0, 655356, 9, 0, 720892, 9, 0, 786428, 4, 0, 851964, 4, 0, 917500, 3, 0, 983036, 3, 0, 1048572, 4, 0, 1114108, 4, 0, 1179644, 10, 0, -1114115, 851969, 1, -1048579, 851969, 2, -983043, 786433, 2, -917507, 4, 0, -851971, 9, 0, -786435, 9, 0, -720899, 9, 0, -655363, 9, 0, -589827, 9, 0, -524291, 9, 0, -458755, 9, 0, -393219, 9, 0, -327683, 9, 0, -262147, 9, 0, -196611, 9, 0, -131075, 9, 0, -65539, 9, 0, -3, 9, 0, 65533, 9, 0, 131069, 9, 0, 196605, 9, 0, 262141, 9, 0, 327677, 9, 0, 393213, 9, 0, 458749, 9, 0, 524285, 9, 0, 589821, 9, 0, 655357, 9, 0, 720893, 9, 0, 786429, 4, 0, 851965, 4, 0, 917501, 3, 0, 983037, 3, 0, 1048573, 4, 0, 1114109, 4, 0, 1179645, 3, 0, -1114114, 917505, 1, -1048578, 917505, 2, -983042, 851969, 2, -917506, 4, 0, -851970, 9, 0, -786434, 9, 0, -720898, 9, 0, -655362, 9, 0, -589826, 9, 0, -524290, 9, 0, -458754, 9, 0, -393218, 9, 0, -327682, 9, 0, -262146, 9, 0, -196610, 9, 0, -131074, 9, 0, -65538, 9, 0, -2, 9, 0, 65534, 9, 0, 131070, 9, 0, 196606, 9, 0, 262142, 9, 0, 327678, 9, 0, 393214, 9, 0, 458750, 9, 0, 524286, 9, 0, 589822, 9, 0, 655358, 9, 0, 720894, 9, 0, 786430, 4, 0, 851966, 4, 0, 917502, 3, 0, 983038, 3, 0, 1048574, 4, 0, 1114110, 3, 0, 1179646, 3, 0, -1114113, 786433, 1, -1048577, 786433, 2, -983041, 917505, 2, -917505, 4, 0, -851969, 9, 0, -786433, 9, 0, -720897, 9, 0, -655361, 9, 0, -589825, 9, 0, -524289, 9, 0, -458753, 9, 0, -393217, 9, 0, -327681, 9, 0, -262145, 9, 0, -196609, 9, 0, -131073, 9, 0, -65537, 9, 0, -1, 9, 0, 65535, 9, 0, 131071, 9, 0, 196607, 9, 0, 262143, 9, 0, 327679, 9, 0, 393215, 9, 0, 458751, 9, 0, 524287, 9, 0, 589823, 9, 0, 655359, 9, 0, 720895, 9, 0, 786431, 4, 0, 851967, 3, 0, 917503, 3, 0, 983039, 3, 0, 1048575, 3, 0, 1114111, 3, 0, 1179647, 3, 0, -1179648, 851969, 1, -1114112, 851969, 2, -1048576, 786433, 2, -983040, 4, 0, -917504, 9, 0, -851968, 9, 0, -786432, 9, 0, -720896, 9, 0, -655360, 9, 0, -589824, 9, 0, -524288, 9, 0, -458752, 9, 0, -393216, 9, 0, -327680, 9, 0, -262144, 9, 0, -196608, 9, 0, -131072, 9, 0, -65536, 9, 0, 0, 9, 0, 65536, 9, 0, 131072, 9, 0, 196608, 9, 0, 262144, 9, 0, 327680, 9, 0, 393216, 9, 0, 458752, 9, 0, 524288, 9, 0, 589824, 9, 0, 655360, 9, 0, 720896, 4, 0, 786432, 3, 0, 851968, 4, 0, 917504, 3, 0, 983040, 3, 0, 1048576, 3, 0, 1114112, 3, 0, -1179647, 917505, 1, -1114111, 917505, 2, -1048575, 851969, 2, -983039, 4, 0, -917503, 9, 0, -851967, 9, 0, -786431, 9, 0, -720895, 9, 0, -655359, 9, 0, -589823, 9, 0, -524287, 9, 0, -458751, 9, 0, -393215, 9, 0, -327679, 9, 0, -262143, 9, 0, -196607, 9, 0, -131071, 9, 0, -65535, 9, 0, 1, 9, 0, 65537, 9, 0, 131073, 9, 0, 196609, 9, 0, 262145, 9, 0, 327681, 9, 0, 393217, 9, 0, 458753, 9, 0, 524289, 9, 0, 589825, 9, 0, 655361, 9, 0, 720897, 4, 0, 786433, 3, 0, 851969, 4, 0, 917505, 3, 0, 983041, 3, 0, 1048577, 3, 0, 1114113, 3, 0, -1179646, 786433, 1, -1114110, 786433, 2, -1048574, 917505, 2, -983038, 4, 0, -917502, 9, 0, -851966, 9, 0, -786430, 9, 0, -720894, 9, 0, -655358, 9, 0, -589822, 9, 0, -524286, 9, 0, -458750, 9, 0, -393214, 9, 0, -327678, 9, 0, -262142, 9, 0, -196606, 9, 0, -131070, 9, 0, -65534, 9, 0, 2, 9, 0, 65538, 9, 0, 131074, 9, 0, 196610, 9, 0, 262146, 9, 0, 327682, 9, 0, 393218, 9, 0, 458754, 9, 0, 524290, 9, 0, 589826, 9, 0, 655362, 9, 0, 720898, 4, 0, 786434, 3, 0, 851970, 4, 0, 917506, 3, 0, 983042, 3, 0, 1048578, 3, 0, 1114114, 3, 0, -1179645, 851969, 1, -1114109, 851969, 2, -1048573, 786433, 2, -983037, 4, 0, -917501, 9, 0, -851965, 9, 0, -786429, 9, 0, -720893, 9, 0, -655357, 9, 0, -589821, 9, 0, -524285, 9, 0, -458749, 9, 0, -393213, 9, 0, -327677, 9, 0, -262141, 9, 0, -196605, 9, 0, -131069, 9, 0, -65533, 9, 0, 3, 9, 0, 65539, 9, 0, 131075, 9, 0, 196611, 9, 0, 262147, 9, 0, 327683, 9, 0, 393219, 9, 0, 458755, 9, 0, 524291, 9, 0, 589827, 9, 0, 655363, 9, 0, 720899, 4, 0, 786435, 3, 0, 851971, 3, 0, 917507, 3, 0, 983043, 4, 0, 1048579, 3, 0, 1114115, 3, 0, -1179644, 917505, 1, -1114108, 917505, 2, -1048572, 851969, 2, -983036, 4, 0, -917500, 9, 0, -851964, 9, 0, -786428, 9, 0, -720892, 9, 0, -655356, 9, 0, -589820, 9, 0, -524284, 9, 0, -458748, 9, 0, -393212, 9, 0, -327676, 9, 0, -262140, 9, 0, -196604, 9, 0, -131068, 9, 0, -65532, 9, 0, 4, 9, 0, 65540, 9, 0, 131076, 9, 0, 196612, 9, 0, 262148, 9, 0, 327684, 9, 0, 393220, 9, 0, 458756, 9, 0, 524292, 9, 0, 589828, 9, 0, 655364, 9, 0, 720900, 4, 0, 786436, 4, 0, 851972, 3, 0, 917508, 3, 0, 983044, 4, 0, 1048580, 3, 0, 1114116, 3, 0, -1179643, 786433, 1, -1114107, 786433, 2, -1048571, 917505, 2, -983035, 10, 0, -917499, 9, 0, -851963, 9, 0, -786427, 9, 0, -720891, 9, 0, -655355, 9, 0, -589819, 9, 0, -524283, 9, 0, -458747, 9, 0, -393211, 9, 0, -327675, 9, 0, -262139, 9, 0, -196603, 9, 0, -131067, 9, 0, -65531, 9, 0, 5, 9, 0, 65541, 9, 0, 131077, 9, 0, 196613, 9, 0, 262149, 9, 0, 327685, 9, 0, 393221, 9, 0, 458757, 9, 0, 524293, 9, 0, 589829, 9, 0, 655365, 9, 0, 720901, 4, 0, 786437, 4, 0, 851973, 4, 0, 917509, 3, 0, 983045, 3, 0, 1048581, 3, 0, 1114117, 3, 0, -1179642, 851969, 1, -1114106, 851969, 2, -1048570, 786433, 2, -983034, 10, 0, -917498, 9, 0, -851962, 9, 0, -786426, 9, 0, -720890, 9, 0, -655354, 9, 0, -589818, 9, 0, -524282, 9, 0, -458746, 9, 0, -393210, 9, 0, -327674, 9, 0, -262138, 9, 0, -196602, 9, 0, -131066, 9, 0, -65530, 9, 0, 6, 9, 0, 65542, 9, 0, 131078, 9, 0, 196614, 9, 0, 262150, 9, 0, 327686, 9, 0, 393222, 9, 0, 458758, 9, 0, 524294, 9, 0, 589830, 9, 0, 655366, 9, 0, 720902, 4, 0, 786438, 4, 0, 851974, 4, 0, 917510, 3, 0, 983046, 4, 0, 1048582, 4, 0, 1114118, 3, 0, -1179641, 917505, 1, -1114105, 917505, 2, -1048569, 851969, 2, -983033, 10, 0, -917497, 4, 0, -851961, 9, 0, -786425, 9, 0, -720889, 9, 0, -655353, 9, 0, -589817, 9, 0, -524281, 9, 0, -458745, 9, 0, -393209, 9, 0, -327673, 9, 0, -262137, 9, 0, -196601, 9, 0, -131065, 9, 0, -65529, 9, 0, 7, 9, 0, 65543, 9, 0, 131079, 9, 0, 196615, 9, 0, 262151, 9, 0, 327687, 9, 0, 393223, 9, 0, 458759, 9, 0, 524295, 9, 0, 589831, 9, 0, 655367, 9, 0, 720903, 4, 0, 786439, 4, 0, 851975, 4, 0, 917511, 3, 0, 983047, 4, 0, 1048583, 4, 0, 1114119, 3, 0, -1179640, 786433, 1, -1114104, 786433, 2, -1048568, 917505, 2, -983032, 10, 0, -917496, 4, 0, -851960, 9, 0, -786424, 9, 0, -720888, 9, 0, -655352, 9, 0, -589816, 9, 0, -524280, 9, 0, -458744, 9, 0, -393208, 9, 0, -327672, 9, 0, -262136, 9, 0, -196600, 9, 0, -131064, 9, 0, -65528, 9, 0, 8, 9, 0, 65544, 9, 0, 131080, 9, 0, 196616, 9, 0, 262152, 9, 0, 327688, 9, 0, 393224, 9, 0, 458760, 9, 0, 524296, 9, 0, 589832, 9, 0, 655368, 9, 0, 720904, 4, 0, 786440, 4, 0, 851976, 4, 0, 917512, 3, 0, 983048, 4, 0, 1048584, 4, 0, 1114120, 3, 0, -1179639, 851969, 1, -1114103, 851969, 2, -1048567, 786433, 2, -983031, 10, 0, -917495, 4, 0, -851959, 9, 0, -786423, 9, 0, -720887, 9, 0, -655351, 9, 0, -589815, 9, 0, -524279, 9, 0, -458743, 9, 0, -393207, 9, 0, -327671, 9, 0, -262135, 9, 0, -196599, 9, 0, -131063, 9, 0, -65527, 9, 0, 9, 9, 0, 65545, 9, 0, 131081, 9, 0, 196617, 9, 0, 262153, 9, 0, 327689, 9, 0, 393225, 9, 0, 458761, 9, 0, 524297, 9, 0, 589833, 9, 0, 655369, 9, 0, 720905, 4, 0, 786441, 4, 0, 851977, 4, 0, 917513, 3, 0, 983049, 4, 0, 1048585, 4, 0, 1114121, 3, 0, -1179638, 917505, 1, -1114102, 917505, 2, -1048566, 851969, 2, -983030, 10, 0, -917494, 9, 0, -851958, 9, 0, -786422, 9, 0, -720886, 9, 0, -655350, 9, 0, -589814, 9, 0, -524278, 9, 0, -458742, 9, 0, -393206, 9, 0, -327670, 9, 0, -262134, 9, 0, -196598, 9, 0, -131062, 9, 0, -65526, 9, 0, 10, 9, 0, 65546, 9, 0, 131082, 9, 0, 196618, 9, 0, 262154, 9, 0, 327690, 9, 0, 393226, 9, 0, 458762, 9, 0, 524298, 9, 0, 589834, 9, 0, 655370, 9, 0, 720906, 4, 0, 786442, 4, 0, 851978, 4, 0, 917514, 4, 0, 983050, 3, 0, 1048586, 4, 0, 1114122, 3, 0, -1179637, 786433, 1, -1114101, 786433, 2, -1048565, 917505, 2, -983029, 10, 0, -917493, 9, 0, -851957, 9, 0, -786421, 9, 0, -720885, 9, 0, -655349, 9, 0, -589813, 9, 0, -524277, 9, 0, -458741, 9, 0, -393205, 9, 0, -327669, 9, 0, -262133, 9, 0, -196597, 9, 0, -131061, 9, 0, -65525, 9, 0, 11, 9, 0, 65547, 9, 0, 131083, 9, 0, 196619, 9, 0, 262155, 9, 0, 327691, 9, 0, 393227, 9, 0, 458763, 9, 0, 524299, 9, 0, 589835, 9, 0, 655371, 9, 0, 720907, 4, 0, 786443, 4, 0, 851979, 4, 0, 917515, 4, 0, 983051, 3, 0, 1048587, 4, 0, 1114123, 4, 0, -1179636, 851969, 1, -1114100, 851969, 2, -1048564, 786433, 2, -983028, 10, 0, -917492, 4, 0, -851956, 9, 0, -786420, 9, 0, -720884, 9, 0, -655348, 9, 0, -589812, 9, 0, -524276, 9, 0, -458740, 9, 0, -393204, 9, 0, -327668, 9, 0, -262132, 9, 0, -196596, 9, 0, -131060, 9, 0, -65524, 9, 0, 12, 9, 0, 65548, 9, 0, 131084, 9, 0, 196620, 9, 0, 262156, 9, 0, 327692, 9, 0, 393228, 9, 0, 458764, 9, 0, 524300, 9, 0, 589836, 9, 0, 655372, 9, 0, 720908, 4, 0, 786444, 4, 0, 851980, 4, 0, 917516, 4, 0, 983052, 3, 0, 1048588, 4, 0, 1114124, 4, 0, -1179635, 917505, 1, -1114099, 917505, 2, -1048563, 851969, 2, -983027, 10, 0, -917491, 4, 0, -851955, 4, 0, -786419, 4, 0, -720883, 4, 0, -655347, 4, 0, -589811, 4, 0, -524275, 9, 0, -458739, 9, 0, -393203, 9, 0, -327667, 9, 0, -262131, 3, 0, -196595, 3, 0, -131059, 4, 0, -65523, 4, 0, 13, 4, 0, 65549, 3, 0, 131085, 3, 0, 196621, 4, 0, 262157, 4, 0, 327693, 4, 0, 393229, 4, 0, 458765, 4, 0, 524301, 4, 0, 589837, 4, 0, 655373, 4, 0, 720909, 4, 0, 786445, 4, 0, 851981, 4, 0, 917517, 4, 0, 983053, 3, 0, 1048589, 4, 0, 1114125, 4, 0, -1179634, 786433, 1, -1114098, 786433, 2, -1048562, 917505, 2, -983026, 10, 0, -917490, 4, 0, -851954, 4, 0, -786418, 4, 0, -720882, 4, 0, -655346, 9, 0, -589810, 9, 0, -524274, 3, 0, -458738, 3, 0, -393202, 4, 0, -327666, 4, 0, -262130, 4, 0, -196594, 4, 0, -131058, 4, 0, -65522, 4, 0, 14, 4, 0, 65550, 4, 0, 131086, 3, 0, 196622, 3, 0, 262158, 3, 0, 327694, 3, 0, 393230, 3, 0, 458766, 4, 0, 524302, 4, 0, 589838, 4, 0, 655374, 4, 0, 720910, 4, 0, 786446, 4, 0, 851982, 4, 0, 917518, 4, 0, 983054, 3, 0, 1048590, 4, 0, 1114126, 4, 0, -1179633, 851969, 1, -1114097, 851969, 2, -1048561, 786433, 2, -983025, 4, 0, -917489, 4, 0, -851953, 4, 0, -786417, 4, 0, -720881, 4, 0, -655345, 4, 0, -589809, 3, 0, -524273, 4, 0, -458737, 4, 0, -393201, 4, 0, -327665, 4, 0, -262129, 4, 0, -196593, 4, 0, -131057, 4, 0, -65521, 4, 0, 15, 4, 0, 65551, 4, 0, 131087, 4, 0, 196623, 4, 0, 262159, 4, 0, 327695, 4, 0, 393231, 3, 0, 458767, 3, 0, 524303, 3, 0, 589839, 3, 0, 655375, 3, 0, 720911, 3, 0, 786447, 3, 0, 851983, 3, 0, 917519, 3, 0, 983055, 3, 0, 1048591, 4, 0, 1114127, 4, 0, -1179632, 917505, 1, -1114096, 917505, 2, -1048560, 851969, 2, -983024, 4, 0, -917488, 3, 0, -851952, 4, 0, -786416, 4, 0, -720880, 4, 0, -655344, 4, 0, -589808, 3, 0, -524272, 4, 0, -458736, 4, 0, -393200, 4, 0, -327664, 4, 0, -262128, 4, 0, -196592, 4, 0, -131056, 4, 0, -65520, 4, 0, 16, 4, 0, 65552, 3, 0, 131088, 3, 0, 196624, 3, 0, 262160, 4, 0, 327696, 4, 0, 393232, 4, 0, 458768, 4, 0, 524304, 4, 0, 589840, 4, 0, 655376, 4, 0, 720912, 4, 0, 786448, 4, 0, 851984, 4, 0, 917520, 4, 0, 983056, 4, 0, 1048592, 4, 0, 1114128, 4, 0, -1179631, 786433, 1, -1114095, 786433, 2, -1048559, 917505, 2, -983023, 4, 0, -917487, 3, 0, -851951, 3, 0, -786415, 4, 0, -720879, 4, 0, -655343, 4, 0, -589807, 3, 0, -524271, 4, 0, -458735, 4, 0, -393199, 4, 0, -327663, 4, 0, -262127, 4, 0, -196591, 3, 0, -131055, 3, 0, -65519, 3, 0, 17, 3, 0, 65553, 3, 0, 131089, 3, 0, 196625, 3, 0, 262161, 10, 0, 327697, 10, 0, 393233, 10, 0, 458769, 10, 0, 524305, 4, 0, 589841, 4, 0, 655377, 4, 0, 720913, 4, 0, 786449, 4, 0, 851985, 4, 0, 917521, 4, 0, 983057, 4, 0, 1048593, 4, 0, 1114129, 4, 0, -1179630, 851969, 1, -1114094, 851969, 2, -1048558, 786433, 2, -983022, 3, 0, -917486, 4, 0, -851950, 3, 0, -786414, 3, 0, -720878, 4, 0, -655342, 4, 0, -589806, 3, 0, -524270, 3, 0, -458734, 4, 0, -393198, 4, 0, -327662, 3, 0, -262126, 3, 0, -196590, 4, 0, -131054, 4, 0, -65518, 4, 0, 18, 3, 0, 65554, 4, 0, 131090, 4, 0, 196626, 4, 0, 262162, 3, 0, 327698, 10, 0, 393234, 10, 0, 458770, 4, 0, 524306, 10, 0, 589842, 10, 0, 655378, 10, 0, 720914, 10, 0, 786450, 10, 0, 851986, 10, 0, 917522, 10, 0, 983058, 10, 0, 1048594, 10, 0, 1114130, 10, 0, -1179629, 917505, 1, -1114093, 917505, 2, -1048557, 851969, 2, -983021, 3, 0, -917485, 4, 0, -851949, 4, 0, -786413, 3, 0, -720877, 3, 0, -655341, 3, 0, -589805, 3, 0, -524269, 3, 0, -458733, 3, 0, -393197, 3, 0, -327661, 3, 0, -262125, 4, 0, -196589, 4, 0, -131053, 4, 0, -65517, 3, 0, 19, 3, 0, 65555, 4, 0, 131091, 4, 0, 196627, 4, 0, 262163, 3, 0, 327699, 3, 0, 393235, 10, 0, 458771, 10, 0, 524307, 10, 0, 589843, 10, 0, 655379, 4, 0, 720915, 4, 0, 786451, 4, 0, 851987, 4, 0, 917523, 4, 0, 983059, 4, 0, 1048595, 4, 0, 1114131, 4, 0, -1179628, 786433, 1, -1114092, 786433, 2, -1048556, 917505, 2, -983020, 3, 0, -917484, 4, 0, -851948, 4, 0, -786412, 3, 0, -720876, 3, 0, -655340, 3, 0, -589804, 3, 0, -524268, 3, 0, -458732, 3, 0, -393196, 3, 0, -327660, 4, 0, -262124, 3, 0, -196588, 4, 0, -131052, 3, 0, -65516, 3, 0, 20, 10, 0, 65556, 10, 0, 131092, 10, 0, 196628, 10, 0, 262164, 10, 0, 327700, 10, 0, 393236, 10, 0, 458772, 10, 0, 524308, 10, 0, 589844, 10, 0, 655380, 10, 0, 720916, 10, 0, 786452, 10, 0, 851988, 10, 0, 917524, 10, 0, 983060, 10, 0, 1048596, 10, 0, 1114132, 10, 0, -1179627, 851969, 1, -1114091, 851969, 2, -1048555, 786433, 2, -983019, 3, 0, -917483, 3, 0, -851947, 3, 0, -786411, 3, 0, -720875, 3, 0, -655339, 3, 0, -589803, 3, 0, -524267, 3, 0, -458731, 3, 0, -393195, 4, 0, -327659, 4, 0, -262123, 4, 0, -196587, 3, 0, -131051, 4, 0, -65515, 4, 0, 21, 4, 0, 65557, 10, 0, 131093, 10, 0, 196629, 10, 0, 262165, 10, 0, 327701, 10, 0, 393237, 4, 0, 458773, 3, 0, 524309, 4, 0, 589845, 4, 0, 655381, 4, 0, 720917, 4, 0, 786453, 4, 0, 851989, 4, 0, 917525, 4, 0, 983061, 4, 0, 1048597, 3, 0, 1114133, 3, 0, -1179626, 917505, 1, -1114090, 917505, 2, -1048554, 851969, 2, -983018, 10, 0, -917482, 10, 0, -851946, 4, 0, -786410, 4, 0, -720874, 4, 0, -655338, 3, 0, -589802, 4, 0, -524266, 3, 0, -458730, 3, 0, -393194, 3, 0, -327658, 3, 0, -262122, 3, 0, -196586, 3, 0, -131050, 4, 0, -65514, 4, 0, 22, 4, 0, 65558, 4, 0, 131094, 4, 0, 196630, 4, 0, 262166, 4, 0, 327702, 4, 0, 393238, 10, 0, 458774, 10, 0, 524310, 3, 0, 589846, 4, 0, 655382, 4, 0, 720918, 4, 0, 786454, 4, 0, 851990, 4, 0, 917526, 3, 0, 983062, 3, 0, 1048598, 3, 0, 1114134, 3, 0, -1179625, 786433, 1, -1114089, 786433, 2, -1048553, 917505, 2, -983017, 3, 0, -917481, 10, 0, -851945, 4, 0, -786409, 4, 0, -720873, 4, 0, -655337, 3, 0, -589801, 4, 0, -524265, 4, 0, -458729, 4, 0, -393193, 4, 0, -327657, 3, 0, -262121, 3, 0, -196585, 4, 0, -131049, 4, 0, -65513, 4, 0, 23, 4, 0, 65559, 4, 0, 131095, 4, 0, 196631, 4, 0, 262167, 4, 0, 327703, 4, 0, 393239, 4, 0, 458775, 4, 0, 524311, 10, 0, 589847, 10, 0, 655383, 3, 0, 720919, 3, 0, 786455, 3, 0, 851991, 3, 0, 917527, 3, 0, 983063, 3, 0, 1048599, 3, 0, 1114135, 4, 0, -1179624, 851969, 1, -1114088, 851969, 2, -1048552, 786433, 2, -983016, 3, 0, -917480, 4, 0, -851944, 10, 0, -786408, 10, 0, -720872, 3, 0, -655336, 4, 0, -589800, 4, 0, -524264, 4, 0, -458728, 4, 0, -393192, 4, 0, -327656, 10, 0, -262120, 10, 0, -196584, 10, 0, -131048, 10, 0, -65512, 10, 0, 24, 10, 0, 65560, 10, 0, 131096, 4, 0, 196632, 4, 0, 262168, 4, 0, 327704, 4, 0, 393240, 4, 0, 458776, 4, 0, 524312, 4, 0, 589848, 4, 0, 655384, 10, 0, 720920, 3, 0, 786456, 4, 0, 851992, 4, 0, 917528, 4, 0, 983064, 4, 0, 1048600, 4, 0, 1114136, 4, 0, -1179623, 917505, 1, -1114087, 917505, 2, -1048551, 851969, 2, -983015, 3, 0, -917479, 4, 0, -851943, 4, 0, -786407, 3, 0, -720871, 10, 0, -655335, 10, 0, -589799, 10, 0, -524263, 10, 0, -458727, 10, 0, -393191, 10, 0, -327655, 4, 0, -262119, 4, 0, -196583, 4, 0, -131047, 4, 0, -65511, 4, 0, 25, 4, 0, 65561, 4, 0, 131097, 10, 0, 196633, 10, 0, 262169, 10, 0, 327705, 10, 0, 393241, 10, 0, 458777, 10, 0, 524313, 10, 0, 589849, 10, 0, 655385, 10, 0, 720921, 10, 0, 786457, 10, 0, 851993, 10, 0, 917529, 4, 0, 983065, 4, 0, 1048601, 4, 0, 1114137, 4, 0, -1179622, 786433, 1, -1114086, 786433, 2, -1048550, 917505, 2, -983014, 3, 0, -917478, 4, 0, -851942, 3, 0, -786406, 4, 0, -720870, 4, 0, -655334, 4, 0, -589798, 4, 0, -524262, 4, 0, -458726, 4, 0, -393190, 4, 0, -327654, 4, 0, -262118, 4, 0, -196582, 4, 0, -131046, 4, 0, -65510, 4, 0, 26, 4, 0, 65562, 4, 0, 131098, 4, 0, 196634, 4, 0, 262170, 4, 0, 327706, 4, 0, 393242, 4, 0, 458778, 4, 0, 524314, 4, 0, 589850, 4, 0, 655386, 4, 0, 720922, 4, 0, 786458, 4, 0, 851994, 4, 0, 917530, 4, 0, 983066, 4, 0, 1048602, 4, 0, 1114138, 4, 0, -1179621, 851969, 1, -1114085, 851969, 2, -1048549, 786433, 2, -983013, 3, 0, -917477, 3, 0, -851941, 4, 0, -786405, 4, 0, -720869, 4, 0, -655333, 4, 0, -589797, 4, 0, -524261, 4, 0, -458725, 4, 0, -393189, 4, 0, -327653, 4, 0, -262117, 4, 0, -196581, 4, 0, -131045, 4, 0, -65509, 4, 0, 27, 4, 0, 65563, 4, 0, 131099, 4, 0, 196635, 4, 0, 262171, 4, 0, 327707, 4, 0, 393243, 4, 0, 458779, 4, 0, 524315, 4, 0, 589851, 4, 0, 655387, 4, 0, 720923, 4, 0, 786459, 4, 0, 851995, 4, 0, 917531, 4, 0, 983067, 4, 0, 1048603, 4, 0, 1114139, 4, 0, -1179620, 917505, 1, -1114084, 917505, 2, -1048548, 851969, 2, -983012, 3, 0, -917476, 4, 0, -851940, 4, 0, -786404, 4, 0, -720868, 4, 0, -655332, 4, 0, -589796, 4, 0, -524260, 4, 0, -458724, 4, 0, -393188, 4, 0, -327652, 4, 0, -262116, 4, 0, -196580, 4, 0, -131044, 4, 0, -65508, 4, 0, 28, 4, 0, 65564, 4, 0, 131100, 4, 0, 196636, 4, 0, 262172, 4, 0, 327708, 4, 0, 393244, 4, 0, 458780, 4, 0, 524316, 4, 0, 589852, 4, 0, 655388, 4, 0, 720924, 4, 0, 786460, 4, 0, 851996, 4, 0, 917532, 4, 0, 983068, 4, 0, 1048604, 4, 0, 1114140, 4, 0, 1245157, 4, 0, 1310693, 4, 0, 1376229, 4, 0, 1441765, 4, 0, 1507301, 4, 0, 1572837, 4, 0, 1638373, 4, 0, 1703909, 4, 0, 1245158, 4, 0, 1310694, 4, 0, 1376230, 4, 0, 1441766, 4, 0, 1507302, 4, 0, 1572838, 4, 0, 1638374, 4, 0, 1703910, 4, 0, 1245159, 4, 0, 1310695, 4, 0, 1376231, 4, 0, 1441767, 4, 0, 1507303, 4, 0, 1572839, 4, 0, 1638375, 4, 0, 1703911, 4, 0, 1245160, 3, 0, 1310696, 3, 0, 1376232, 3, 0, 1441768, 4, 0, 1507304, 4, 0, 1572840, 4, 0, 1638376, 4, 0, 1703912, 4, 0, 1245161, 3, 0, 1310697, 3, 0, 1376233, 3, 0, 1441769, 4, 0, 1507305, 4, 0, 1572841, 4, 0, 1638377, 4, 0, 1703913, 4, 0, 1245162, 3, 0, 1310698, 3, 0, 1376234, 3, 0, 1441770, 3, 0, 1507306, 4, 0, 1572842, 4, 0, 1638378, 4, 0, 1703914, 4, 0, 1245163, 4, 0, 1310699, 4, 0, 1376235, 3, 0, 1441771, 4, 0, 1507307, 4, 0, 1572843, 4, 0, 1638379, 4, 0, 1703915, 4, 0, 1245164, 4, 0, 1310700, 4, 0, 1376236, 3, 0, 1441772, 4, 0, 1507308, 4, 0, 1572844, 4, 0, 1638380, 4, 0, 1703916, 4, 0, 1245165, 4, 0, 1310701, 10, 0, 1376237, 3, 0, 1441773, 4, 0, 1507309, 4, 0, 1572845, 4, 0, 1638381, 4, 0, 1703917, 4, 0, 1245166, 4, 0, 1310702, 10, 0, 1376238, 3, 0, 1441774, 4, 0, 1507310, 4, 0, 1572846, 4, 0, 1638382, 4, 0, 1703918, 4, 0, 1245167, 3, 0, 1310703, 10, 0, 1376239, 3, 0, 1441775, 4, 0, 1507311, 4, 0, 1572847, 4, 0, 1638383, 4, 0, 1703919, 4, 0, 1245168, 3, 0, 1310704, 10, 0, 1376240, 3, 0, 1441776, 3, 0, 1507312, 4, 0, 1572848, 4, 0, 1638384, 4, 0, 1703920, 4, 0, 1245169, 4, 0, 1310705, 10, 0, 1376241, 3, 0, 1441777, 4, 0, 1507313, 3, 0, 1572849, 4, 0, 1638385, 4, 0, 1703921, 4, 0, 1245170, 4, 0, 1310706, 10, 0, 1376242, 3, 0, 1441778, 4, 0, 1507314, 4, 0, 1572850, 3, 0, 1638386, 4, 0, 1703922, 4, 0, 1245171, 4, 0, 1310707, 10, 0, 1376243, 3, 0, 1441779, 3, 0, 1507315, 4, 0, 1572851, 4, 0, 1638387, 3, 0, 1703923, 4, 0, 1245172, 10, 0, 1310708, 10, 0, 1376244, 3, 0, 1441780, 3, 0, 1507316, 3, 0, 1572852, 4, 0, 1638388, 3, 0, 1703924, 4, 0, 1245173, 10, 0, 1310709, 10, 0, 1376245, 3, 0, 1441781, 4, 0, 1507317, 3, 0, 1572853, 4, 0, 1638389, 3, 0, 1703925, 4, 0, 1245174, 10, 0, 1310710, 10, 0, 1376246, 3, 0, 1441782, 3, 0, 1507318, 4, 0, 1572854, 4, 0, 1638390, 4, 0, 1703926, 3, 0, 1245175, 10, 0, 1310711, 4, 0, 1376247, 10, 0, 1441783, 3, 0, 1507319, 4, 0, 1572855, 4, 0, 1638391, 4, 0, 1703927, 3, 0, 1245176, 4, 0, 1310712, 4, 0, 1376248, 10, 0, 1441784, 3, 0, 1507320, 4, 0, 1572856, 4, 0, 1638392, 3, 0, 1703928, 4, 0, 1245177, 4, 0, 1310713, 4, 0, 1376249, 10, 0, 1441785, 3, 0, 1507321, 4, 0, 1572857, 4, 0, 1638393, 3, 0, 1703929, 4, 0, 1245178, 4, 0, 1310714, 3, 0, 1376250, 10, 0, 1441786, 3, 0, 1507322, 4, 0, 1572858, 4, 0, 1638394, 3, 0, 1703930, 4, 0, 1245179, 3, 0, 1310715, 3, 0, 1376251, 10, 0, 1441787, 4, 0, 1507323, 3, 0, 1572859, 4, 0, 1638395, 3, 0, 1703931, 4, 0, 1245180, 3, 0, 1310716, 4, 0, 1376252, 10, 0, 1441788, 4, 0, 1507324, 3, 0, 1572860, 3, 0, 1638396, 4, 0, 1703932, 4, 0, 1245181, 4, 0, 1310717, 4, 0, 1376253, 10, 0, 1441789, 4, 0, 1507325, 4, 0, 1572861, 3, 0, 1638397, 4, 0, 1703933, 4, 0, 1245182, 4, 0, 1310718, 4, 0, 1376254, 4, 0, 1441790, 10, 0, 1507326, 3, 0, 1572862, 3, 0, 1638398, 4, 0, 1703934, 4, 0, 1245183, 4, 0, 1310719, 4, 0, 1376255, 4, 0, 1441791, 10, 0, 1507327, 3, 0, 1572863, 3, 0, 1638399, 4, 0, 1703935, 4, 0, 1179648, 4, 0, 1245184, 4, 0, 1310720, 3, 0, 1376256, 10, 0, 1441792, 4, 0, 1507328, 3, 0, 1572864, 4, 0, 1638400, 4, 0, 1179649, 4, 0, 1245185, 4, 0, 1310721, 3, 0, 1376257, 10, 0, 1441793, 4, 0, 1507329, 3, 0, 1572865, 4, 0, 1638401, 4, 0, 1179650, 4, 0, 1245186, 4, 0, 1310722, 3, 0, 1376258, 10, 0, 1441794, 4, 0, 1507330, 3, 0, 1572866, 4, 0, 1638402, 4, 0, 1179651, 3, 0, 1245187, 3, 0, 1310723, 3, 0, 1376259, 10, 0, 1441795, 4, 0, 1507331, 3, 0, 1572867, 4, 0, 1638403, 4, 0, 1179652, 4, 0, 1245188, 4, 0, 1310724, 3, 0, 1376260, 10, 0, 1441796, 4, 0, 1507332, 3, 0, 1572868, 4, 0, 1638404, 4, 0, 1179653, 4, 0, 1245189, 4, 0, 1310725, 3, 0, 1376261, 10, 0, 1441797, 4, 0, 1507333, 3, 0, 1572869, 4, 0, 1638405, 4, 0, 1179654, 4, 0, 1245190, 4, 0, 1310726, 4, 0, 1376262, 10, 0, 1441798, 3, 0, 1507334, 3, 0, 1572870, 4, 0, 1638406, 4, 0, 1179655, 4, 0, 1245191, 4, 0, 1310727, 4, 0, 1376263, 10, 0, 1441799, 4, 0, 1507335, 3, 0, 1572871, 4, 0, 1638407, 4, 0, 1179656, 3, 0, 1245192, 4, 0, 1310728, 4, 0, 1376264, 10, 0, 1441800, 4, 0, 1507336, 3, 0, 1572872, 3, 0, 1638408, 3, 0, 1179657, 3, 0, 1245193, 4, 0, 1310729, 4, 0, 1376265, 10, 0, 1441801, 4, 0, 1507337, 3, 0, 1572873, 4, 0, 1638409, 3, 0, 1179658, 3, 0, 1245194, 4, 0, 1310730, 4, 0, 1376266, 10, 0, 1441802, 3, 0, 1507338, 3, 0, 1572874, 3, 0, 1638410, 3, 0, 1179659, 3, 0, 1245195, 4, 0, 1310731, 3, 0, 1376267, 10, 0, 1441803, 3, 0, 1507339, 4, 0, 1572875, 3, 0, 1638411, 4, 0, 1179660, 4, 0, 1245196, 3, 0, 1310732, 3, 0, 1376268, 10, 0, 1441804, 4, 0, 1507340, 3, 0, 1572876, 4, 0, 1638412, 4, 0, 1179661, 4, 0, 1245197, 3, 0, 1310733, 4, 0, 1376269, 10, 0, 1441805, 4, 0, 1507341, 3, 0, 1572877, 4, 0, 1638413, 4, 0, 1179662, 4, 0, 1245198, 3, 0, 1310734, 3, 0, 1376270, 10, 0, 1441806, 3, 0, 1507342, 4, 0, 1572878, 4, 0, 1638414, 4, 0, 1179663, 4, 0, 1245199, 3, 0, 1310735, 3, 0, 1376271, 10, 0, 1441807, 3, 0, 1507343, 4, 0, 1572879, 4, 0, 1638415, 4, 0, 1179664, 4, 0, 1245200, 3, 0, 1310736, 3, 0, 1376272, 10, 0, 1441808, 4, 0, 1507344, 4, 0, 1572880, 4, 0, 1638416, 4, 0, 1179665, 4, 0, 1245201, 10, 0, 1310737, 10, 0, 1376273, 4, 0, 1441809, 4, 0, 1507345, 4, 0, 1572881, 4, 0, 1638417, 4, 0, 1179666, 10, 0, 1245202, 3, 0, 1310738, 3, 0, 1376274, 4, 0, 1441810, 4, 0, 1507346, 4, 0, 1572882, 4, 0, 1638418, 4, 0, 1179667, 4, 0, 1245203, 3, 0, 1310739, 3, 0, 1376275, 4, 0, 1441811, 4, 0, 1507347, 4, 0, 1572883, 4, 0, 1638419, 4, 0, 1179668, 3, 0, 1245204, 3, 0, 1310740, 3, 0, 1376276, 4, 0, 1441812, 4, 0, 1507348, 4, 0, 1572884, 4, 0, 1638420, 4, 0, 1179669, 3, 0, 1245205, 4, 0, 1310741, 4, 0, 1376277, 3, 0, 1441813, 4, 0, 1507349, 4, 0, 1572885, 4, 0, 1638421, 4, 0, 1179670, 4, 0, 1245206, 4, 0, 1310742, 4, 0, 1376278, 3, 0, 1441814, 4, 0, 1507350, 4, 0, 1572886, 4, 0, 1638422, 4, 0, 1179671, 4, 0, 1245207, 4, 0, 1310743, 4, 0, 1376279, 3, 0, 1441815, 4, 0, 1507351, 4, 0, 1572887, 4, 0, 1638423, 4, 0, 1179672, 4, 0, 1245208, 4, 0, 1310744, 4, 0, 1376280, 3, 0, 1441816, 4, 0, 1507352, 4, 0, 1572888, 4, 0, 1638424, 4, 0, 1179673, 4, 0, 1245209, 4, 0, 1310745, 4, 0, 1376281, 3, 0, 1441817, 4, 0, 1507353, 4, 0, 1572889, 4, 0, 1638425, 4, 0, 1179674, 4, 0, 1245210, 4, 0, 1310746, 4, 0, 1376282, 3, 0, 1441818, 4, 0, 1507354, 4, 0, 1572890, 4, 0, 1638426, 4, 0, 1179675, 4, 0, 1245211, 4, 0, 1310747, 3, 0, 1376283, 3, 0, 1441819, 4, 0, 1507355, 4, 0, 1572891, 4, 0, 1638427, 4, 0, 1245212, 3, 0, -131086, 9, 0, -1179619, 917505, 0, -1114083, 917505, 1, -1048547, 917505, 2, -1572891, 851969, 0, -1507355, 851969, 1, -1441819, 851969, 2, -1572890, 917505, 0, -1507354, 917505, 1, -1441818, 917505, 2, -1376283, 851969, 0, -1310747, 851969, 1, -1245211, 851969, 2, -1376282, 917505, 0, -1310746, 917505, 1, -1245210, 917505, 2, -1179675, 851969, 0, -1179674, 917505, 0, -1572889, 786433, 0, -1507353, 786433, 1, -1441817, 786433, 2, -1572888, 851969, 0, -1507352, 851969, 1, -1441816, 851969, 2, -1572887, 917505, 0, -1507351, 917505, 1, -1441815, 917505, 2, -1376281, 786433, 0, -1310745, 786433, 1, -1245209, 786433, 2, -1376280, 851969, 0, -1310744, 851969, 1, -1245208, 851969, 2, -1376279, 917505, 0, -1310743, 917505, 1, -1245207, 917505, 2, -1179673, 786433, 0, -1179672, 851969, 0, -1179671, 917505, 0, -1572886, 786433, 0, -1507350, 786433, 1, -1441814, 786433, 2, -1572885, 851969, 0, -1507349, 851969, 1, -1441813, 851969, 2, -1572884, 917505, 0, -1507348, 917505, 1, -1441812, 917505, 2, -1376278, 786433, 0, -1310742, 786433, 1, -1245206, 786433, 2, -1376277, 851969, 0, -1310741, 851969, 1, -1245205, 851969, 2, -1376276, 917505, 0, -1310740, 917505, 1, -1245204, 917505, 2, -1179670, 786433, 0, -1179669, 851969, 0, -1179668, 917505, 0, -1572883, 786433, 0, -1507347, 786433, 1, -1441811, 786433, 2, -1572882, 851969, 0, -1507346, 851969, 1, -1441810, 851969, 2, -1572881, 917505, 0, -1507345, 917505, 1, -1441809, 917505, 2, -1376275, 786433, 0, -1310739, 786433, 1, -1245203, 786433, 2, -1376274, 851969, 0, -1310738, 851969, 1, -1245202, 851969, 2, -1376273, 917505, 0, -1310737, 917505, 1, -1245201, 917505, 2, -1179667, 786433, 0, -1179666, 851969, 0, -1179665, 917505, 0, -1572880, 786433, 0, -1507344, 786433, 1, -1441808, 786433, 2, -1572879, 851969, 0, -1507343, 851969, 1, -1441807, 851969, 2, -1572878, 917505, 0, -1507342, 917505, 1, -1441806, 917505, 2, -1376272, 786433, 0, -1310736, 786433, 1, -1245200, 786433, 2, -1376271, 851969, 0, -1310735, 851969, 1, -1245199, 851969, 2, -1376270, 917505, 0, -1310734, 917505, 1, -1245198, 917505, 2, -1179664, 786433, 0, -1179663, 851969, 0, -1179662, 917505, 0, -1572877, 786433, 0, -1507341, 786433, 1, -1441805, 786433, 2, -1572876, 851969, 0, -1507340, 851969, 1, -1441804, 851969, 2, -1572875, 917505, 0, -1507339, 917505, 1, -1441803, 917505, 2, -1376269, 786433, 0, -1310733, 786433, 1, -1245197, 786433, 2, -1376268, 851969, 0, -1310732, 851969, 1, -1245196, 851969, 2, -1376267, 917505, 0, -1310731, 917505, 1, -1245195, 917505, 2, -1179661, 786433, 0, -1179660, 851969, 0, -1179659, 917505, 0, -1572874, 786433, 0, -1507338, 786433, 1, -1441802, 786433, 2, -1572873, 851969, 0, -1507337, 851969, 1, -1441801, 851969, 2, -1572872, 917505, 0, -1507336, 917505, 1, -1441800, 917505, 2, -1376266, 786433, 0, -1310730, 786433, 1, -1245194, 786433, 2, -1376265, 851969, 0, -1310729, 851969, 1, -1245193, 851969, 2, -1376264, 917505, 0, -1310728, 917505, 1, -1245192, 917505, 2, -1179658, 786433, 0, -1179657, 851969, 0, -1179656, 917505, 0, -1572871, 786433, 0, -1507335, 786433, 1, -1441799, 786433, 2, -1572870, 851969, 0, -1507334, 851969, 1, -1441798, 851969, 2, -1572869, 917505, 0, -1507333, 917505, 1, -1441797, 917505, 2, -1376263, 786433, 0, -1310727, 786433, 1, -1245191, 786433, 2, -1376262, 851969, 0, -1310726, 851969, 1, -1245190, 851969, 2, -1376261, 917505, 0, -1310725, 917505, 1, -1245189, 917505, 2, -1179655, 786433, 0, -1179654, 851969, 0, -1179653, 917505, 0, -1572868, 786433, 0, -1507332, 786433, 1, -1441796, 786433, 2, -1572867, 851969, 0, -1507331, 851969, 1, -1441795, 851969, 2, -1572866, 917505, 0, -1507330, 917505, 1, -1441794, 917505, 2, -1376260, 786433, 0, -1310724, 786433, 1, -1245188, 786433, 2, -1376259, 851969, 0, -1310723, 851969, 1, -1245187, 851969, 2, -1376258, 917505, 0, -1310722, 917505, 1, -1245186, 917505, 2, -1179652, 786433, 0, -1179651, 851969, 0, -1179650, 917505, 0, -1572865, 786433, 0, -1507329, 786433, 1, -1441793, 786433, 2, -1638400, 851969, 0, -1572864, 851969, 1, -1507328, 851969, 2, -1638399, 917505, 0, -1572863, 917505, 1, -1507327, 917505, 2, -1376257, 786433, 0, -1310721, 786433, 1, -1245185, 786433, 2, -1441792, 851969, 0, -1376256, 851969, 1, -1310720, 851969, 2, -1441791, 917505, 0, -1376255, 917505, 1, -1310719, 917505, 2, -1179649, 786433, 0, -1245184, 851969, 0, -1245183, 917505, 0, -1638398, 786433, 0, -1572862, 786433, 1, -1507326, 786433, 2, -1638397, 851969, 0, -1572861, 851969, 1, -1507325, 851969, 2, -1638396, 917505, 0, -1572860, 917505, 1, -1507324, 917505, 2, -1441790, 786433, 0, -1376254, 786433, 1, -1310718, 786433, 2, -1441789, 851969, 0, -1376253, 851969, 1, -1310717, 851969, 2, -1441788, 917505, 0, -1376252, 917505, 1, -1310716, 917505, 2, -1245182, 786433, 0, -1245181, 851969, 0, -1245180, 917505, 0, -1638395, 786433, 0, -1572859, 786433, 1, -1507323, 786433, 2, -1638394, 851969, 0, -1572858, 851969, 1, -1507322, 851969, 2, -1638393, 917505, 0, -1572857, 917505, 1, -1507321, 917505, 2, -1441787, 786433, 0, -1376251, 786433, 1, -1310715, 786433, 2, -1441786, 851969, 0, -1376250, 851969, 1, -1310714, 851969, 2, -1441785, 917505, 0, -1376249, 917505, 1, -1310713, 917505, 2, -1245179, 786433, 0, -1245178, 851969, 0, -1245177, 917505, 0, -1638392, 786433, 0, -1572856, 786433, 1, -1507320, 786433, 2, -1638391, 851969, 0, -1572855, 851969, 1, -1507319, 851969, 2, -1638390, 917505, 0, -1572854, 917505, 1, -1507318, 917505, 2, -1441784, 786433, 0, -1376248, 786433, 1, -1310712, 786433, 2, -1441783, 851969, 0, -1376247, 851969, 1, -1310711, 851969, 2, -1441782, 917505, 0, -1376246, 917505, 1, -1310710, 917505, 2, -1245176, 786433, 0, -1245175, 851969, 0, -1245174, 917505, 0, -1638389, 786433, 0, -1572853, 786433, 1, -1507317, 786433, 2, -1638388, 851969, 0, -1572852, 851969, 1, -1507316, 851969, 2, -1638387, 917505, 0, -1572851, 917505, 1, -1507315, 917505, 2, -1441781, 786433, 0, -1376245, 786433, 1, -1310709, 786433, 2, -1441780, 851969, 0, -1376244, 851969, 1, -1310708, 851969, 2, -1441779, 917505, 0, -1376243, 917505, 1, -1310707, 917505, 2, -1245173, 786433, 0, -1245172, 851969, 0, -1245171, 917505, 0, -1638386, 786433, 0, -1572850, 786433, 1, -1507314, 786433, 2, -1638385, 851969, 0, -1572849, 851969, 1, -1507313, 851969, 2, -1638384, 917505, 0, -1572848, 917505, 1, -1507312, 917505, 2, -1441778, 786433, 0, -1376242, 786433, 1, -1310706, 786433, 2, -1441777, 851969, 0, -1376241, 851969, 1, -1310705, 851969, 2, -1441776, 917505, 0, -1376240, 917505, 1, -1310704, 917505, 2, -1245170, 786433, 0, -1245169, 851969, 0, -1245168, 917505, 0, -1638383, 786433, 0, -1572847, 786433, 1, -1507311, 786433, 2, -1638382, 851969, 0, -1572846, 851969, 1, -1507310, 851969, 2, -1638381, 917505, 0, -1572845, 917505, 1, -1507309, 917505, 2, -1441775, 786433, 0, -1376239, 786433, 1, -1310703, 786433, 2, -1441774, 851969, 0, -1376238, 851969, 1, -1310702, 851969, 2, -1441773, 917505, 0, -1376237, 917505, 1, -1310701, 917505, 2, -1245167, 786433, 0, -1245166, 851969, 0, -1245165, 917505, 0, -1638380, 786433, 0, -1572844, 786433, 1, -1507308, 786433, 2, -1638379, 851969, 0, -1572843, 851969, 1, -1507307, 851969, 2, -1638378, 917505, 0, -1572842, 917505, 1, -1507306, 917505, 2, -1441772, 786433, 0, -1376236, 786433, 1, -1310700, 786433, 2, -1441771, 851969, 0, -1376235, 851969, 1, -1310699, 851969, 2, -1441770, 917505, 0, -1376234, 917505, 1, -1310698, 917505, 2, -1245164, 786433, 0, -1245163, 851969, 0, -1245162, 917505, 0, -1638377, 786433, 0, -1572841, 786433, 1, -1507305, 786433, 2, -1638376, 851969, 0, -1572840, 851969, 1, -1507304, 851969, 2, -1638375, 917505, 0, -1572839, 917505, 1, -1507303, 917505, 2, -1441769, 786433, 0, -1376233, 786433, 1, -1310697, 786433, 2, -1441768, 851969, 0, -1376232, 851969, 1, -1310696, 851969, 2, -1441767, 917505, 0, -1376231, 917505, 1, -1310695, 917505, 2, -1245161, 786433, 0, -1245160, 851969, 0, -1245159, 917505, 0, -1638374, 786433, 0, -1572838, 786433, 1, -1507302, 786433, 2, -1638373, 851969, 0, -1572837, 851969, 1, -1507301, 851969, 2, -1638372, 917505, 0, -1572836, 917505, 1, -1507300, 917505, 2, -1441766, 786433, 0, -1376230, 786433, 1, -1310694, 786433, 2, -1441765, 851969, 0, -1376229, 851969, 1, -1310693, 851969, 2, -1441764, 917505, 0, -1376228, 917505, 1, -1310692, 917505, 2, -1245158, 786433, 0, -1245157, 851969, 0, -1245156, 917505, 0)
+
+[node name="Contenedor de decoraciones" type="Control" parent="."]
+z_index = 99
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Torch_Right2" type="AnimatedSprite2D" parent="Contenedor de decoraciones"]
+texture_filter = 1
+position = Vector2(175, 10)
+sprite_frames = SubResource("SpriteFrames_823s2")
+autoplay = "default"
+frame_progress = 0.48120907
+flip_h = true
+
+[node name="Torch_Right" type="AnimatedSprite2D" parent="Contenedor de decoraciones"]
+texture_filter = 1
+position = Vector2(177, -66)
+sprite_frames = SubResource("SpriteFrames_823s2")
+autoplay = "default"
+frame_progress = 0.5921879
+flip_h = true
+
+[node name="Torch_Left2" type="AnimatedSprite2D" parent="Contenedor de decoraciones"]
+texture_filter = 1
+position = Vector2(-173, 11)
+sprite_frames = SubResource("SpriteFrames_823s2")
+autoplay = "default"
+frame_progress = 0.7542135
+
+[node name="Torch_Left" type="AnimatedSprite2D" parent="Contenedor de decoraciones"]
+texture_filter = 1
+position = Vector2(-173, -66)
+sprite_frames = SubResource("SpriteFrames_823s2")
+autoplay = "default"
+frame_progress = 0.18060213
+
+[node name="Torch_top2" type="AnimatedSprite2D" parent="Contenedor de decoraciones"]
+z_index = 9
+texture_filter = 1
+position = Vector2(-58, -170)
+scale = Vector2(1.0714285, 1.1944441)
+sprite_frames = SubResource("SpriteFrames_6bl3u")
+animation = &"Animation"
+autoplay = "Animation"
+
+[node name="Torch_top" type="AnimatedSprite2D" parent="Contenedor de decoraciones"]
+z_index = 9
+texture_filter = 1
+position = Vector2(74, -169)
+scale = Vector2(1.0714285, 1.1944441)
+sprite_frames = SubResource("SpriteFrames_6bl3u")
+animation = &"Animation"
+autoplay = "Animation"
+frame_progress = 0.60387594
+
+[node name="Vegetation1" type="Sprite2D" parent="."]
+position = Vector2(-63, -184)
+texture = ExtResource("24_g3tmu")
+
+[node name="Vegetation2" type="Sprite2D" parent="."]
+position = Vector2(59, -182)
+texture = ExtResource("24_g3tmu")
+flip_h = true
+flip_v = true
+
+[node name="LavaFall2" type="AnimatedSprite2D" parent="."]
+z_index = 4
+position = Vector2(141, -248)
+scale = Vector2(2.7727273, 2.5384614)
+sprite_frames = SubResource("SpriteFrames_xth86")
+autoplay = "default"
+frame_progress = 0.78439254
+
+[node name="LavaFall" type="AnimatedSprite2D" parent="."]
+z_index = 4
+position = Vector2(-123, -246)
+scale = Vector2(2.7727273, 2.5384614)
+sprite_frames = SubResource("SpriteFrames_xth86")
+autoplay = "default"
+frame_progress = 0.25031856
+
+[node name="Estatua" type="Sprite2D" parent="."]
+z_index = 3
+position = Vector2(166, -161)
+texture = ExtResource("11_adwym")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Estatua"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Estatua/StaticBody2D"]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_08vgl")
+
+[node name="Estatua2" type="Sprite2D" parent="."]
+z_index = 3
+position = Vector2(-159, -163)
+texture = ExtResource("11_adwym")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Estatua2"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Estatua2/StaticBody2D"]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_08vgl")
+
+[node name="Estandarte" type="Sprite2D" parent="."]
+z_index = 4
+position = Vector2(-105, -178)
+scale = Vector2(1, 0.8235294)
+texture = ExtResource("20_erhrs")
+
+[node name="Estandarte2" type="Sprite2D" parent="."]
+z_index = 4
+position = Vector2(119, -178)
+scale = Vector2(1, 0.8235294)
+texture = ExtResource("20_erhrs")
+
+[node name="BossDoor2" type="AnimatedSprite2D" parent="."]
+z_index = 39
+texture_filter = 1
+position = Vector2(-7, 133)
+sprite_frames = SubResource("SpriteFrames_e3irg")
+frame = 23
+frame_progress = 1.0
+script = ExtResource("57_n81y0")
+
+[node name="Area2D" type="Area2D" parent="BossDoor2"]
+position = Vector2(-1, 30)
+collision_mask = 255
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BossDoor2/Area2D"]
+position = Vector2(0, -2.5)
+shape = SubResource("RectangleShape2D_prmph")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="BossDoor2"]
+position = Vector2(-2, 34)
+collision_mask = 255
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BossDoor2/StaticBody2D"]
+light_mask = 1023
+visibility_layer = 1023
+position = Vector2(2, 0)
+shape = SubResource("RectangleShape2D_qrkux")
+debug_color = Color(0.9154114, 0.23147029, 0.44930995, 0.41960785)
+
+[node name="Bones" type="Sprite2D" parent="."]
+position = Vector2(-36, 79)
+scale = Vector2(0.7647059, 0.7777778)
+texture = ExtResource("21_nsfk6")
+
+[node name="bone" type="Sprite2D" parent="."]
+texture = ExtResource("23_nqyij")
+
+[node name="Ribs2" type="Sprite2D" parent="."]
+position = Vector2(-128, -20)
+texture = ExtResource("22_x7vp4")
+
+[node name="Ribs" type="Sprite2D" parent="."]
+position = Vector2(88, 45)
+texture = ExtResource("22_x7vp4")
+flip_h = true
+
+[node name="bone2" type="Sprite2D" parent="."]
+position = Vector2(-61, -118)
+texture = ExtResource("23_nqyij")
+flip_v = true
+
+[node name="bone3" type="Sprite2D" parent="."]
+position = Vector2(66, -68)
+texture = ExtResource("23_nqyij")
+
+[node name="Enemigo" type="CharacterBody2D" parent="."]
+position = Vector2(-91, 44)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("59_kiy6w")
+debe_respawnear = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Enemigo"]
+texture_filter = 1
+position = Vector2(0, 19)
+scale = Vector2(1, 0.64)
+sprite_frames = SubResource("SpriteFrames_rumg5")
+animation = &"spawn"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo"]
+position = Vector2(1, 19)
+shape = SubResource("RectangleShape2D_4upmr")
+
+[node name="Attack" type="Area2D" parent="Enemigo"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo/Attack"]
+position = Vector2(13, 19)
+rotation = 0.017453292
+shape = SubResource("CapsuleShape2D_wnoyr")
+disabled = true
+
+[node name="Attack_north-attack_northE" type="Area2D" parent="Enemigo"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo/Attack_north-attack_northE"]
+position = Vector2(3.0000005, 9)
+rotation = 1.9530234
+shape = SubResource("CapsuleShape2D_nqxi4")
+disabled = true
+
+[node name="Attack_south-attack_southE" type="Area2D" parent="Enemigo"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo/Attack_south-attack_southE"]
+position = Vector2(4, 30)
+rotation = 1.1955506
+shape = SubResource("CapsuleShape2D_7x4ly")
+disabled = true
+
+[node name="Hitbox" type="Area2D" parent="Enemigo"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo/Hitbox"]
+position = Vector2(1, 19)
+shape = SubResource("RectangleShape2D_4upmr")
+
+[node name="AreaDetection" type="Area2D" parent="Enemigo"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo/AreaDetection"]
+position = Vector2(1, 19)
+shape = SubResource("CircleShape2D_vdxrm")
+
+[node name="HitAudio" type="AudioStreamPlayer2D" parent="Enemigo"]
+stream = ExtResource("257_2wmlx")
+volume_db = 6.0
+
+[node name="DeathAudio" type="AudioStreamPlayer2D" parent="Enemigo"]
+stream = ExtResource("258_6gyyc")
+volume_db = 6.0
+
+[node name="Enemigo2" type="CharacterBody2D" parent="."]
+position = Vector2(-92, -38)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("59_kiy6w")
+debe_respawnear = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Enemigo2"]
+texture_filter = 1
+position = Vector2(0, 19)
+scale = Vector2(1, 0.64)
+sprite_frames = SubResource("SpriteFrames_rumg5")
+animation = &"spawn"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo2"]
+position = Vector2(1, 19)
+shape = SubResource("RectangleShape2D_4upmr")
+
+[node name="Attack" type="Area2D" parent="Enemigo2"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo2/Attack"]
+position = Vector2(13, 19)
+rotation = 0.017453292
+shape = SubResource("CapsuleShape2D_wnoyr")
+disabled = true
+
+[node name="Attack_north-attack_northE" type="Area2D" parent="Enemigo2"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo2/Attack_north-attack_northE"]
+position = Vector2(3.0000005, 9)
+rotation = 1.9530234
+shape = SubResource("CapsuleShape2D_nqxi4")
+disabled = true
+
+[node name="Attack_south-attack_southE" type="Area2D" parent="Enemigo2"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo2/Attack_south-attack_southE"]
+position = Vector2(4, 30)
+rotation = 1.1955506
+shape = SubResource("CapsuleShape2D_7x4ly")
+disabled = true
+
+[node name="Hitbox" type="Area2D" parent="Enemigo2"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo2/Hitbox"]
+position = Vector2(1, 19)
+shape = SubResource("RectangleShape2D_4upmr")
+
+[node name="AreaDetection" type="Area2D" parent="Enemigo2"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo2/AreaDetection"]
+position = Vector2(1, 19)
+shape = SubResource("CircleShape2D_vdxrm")
+
+[node name="HitAudio" type="AudioStreamPlayer2D" parent="Enemigo2"]
+stream = ExtResource("257_2wmlx")
+volume_db = 6.0
+
+[node name="DeathAudio" type="AudioStreamPlayer2D" parent="Enemigo2"]
+stream = ExtResource("258_6gyyc")
+volume_db = 6.0
+
+[node name="Enemigo3" type="CharacterBody2D" parent="."]
+position = Vector2(66, -37)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("59_kiy6w")
+debe_respawnear = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Enemigo3"]
+texture_filter = 1
+position = Vector2(0, 19)
+scale = Vector2(1, 0.64)
+sprite_frames = SubResource("SpriteFrames_rumg5")
+animation = &"spawn"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo3"]
+position = Vector2(1, 19)
+shape = SubResource("RectangleShape2D_4upmr")
+
+[node name="Attack" type="Area2D" parent="Enemigo3"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo3/Attack"]
+position = Vector2(13, 19)
+rotation = 0.017453292
+shape = SubResource("CapsuleShape2D_wnoyr")
+disabled = true
+
+[node name="Attack_north-attack_northE" type="Area2D" parent="Enemigo3"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo3/Attack_north-attack_northE"]
+position = Vector2(3.0000005, 9)
+rotation = 1.9530234
+shape = SubResource("CapsuleShape2D_nqxi4")
+disabled = true
+
+[node name="Attack_south-attack_southE" type="Area2D" parent="Enemigo3"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo3/Attack_south-attack_southE"]
+position = Vector2(4, 30)
+rotation = 1.1955506
+shape = SubResource("CapsuleShape2D_7x4ly")
+disabled = true
+
+[node name="Hitbox" type="Area2D" parent="Enemigo3"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo3/Hitbox"]
+position = Vector2(1, 19)
+shape = SubResource("RectangleShape2D_4upmr")
+
+[node name="AreaDetection" type="Area2D" parent="Enemigo3"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo3/AreaDetection"]
+position = Vector2(1, 19)
+shape = SubResource("CircleShape2D_vdxrm")
+
+[node name="HitAudio" type="AudioStreamPlayer2D" parent="Enemigo3"]
+stream = ExtResource("257_2wmlx")
+volume_db = 6.0
+
+[node name="DeathAudio" type="AudioStreamPlayer2D" parent="Enemigo3"]
+stream = ExtResource("258_6gyyc")
+volume_db = 6.0
+
+[node name="Enemigo4" type="CharacterBody2D" parent="."]
+position = Vector2(67, 48)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("59_kiy6w")
+debe_respawnear = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Enemigo4"]
+texture_filter = 1
+position = Vector2(0, 19)
+scale = Vector2(1, 0.64)
+sprite_frames = SubResource("SpriteFrames_rumg5")
+animation = &"spawn"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo4"]
+position = Vector2(1, 19)
+shape = SubResource("RectangleShape2D_4upmr")
+
+[node name="Attack" type="Area2D" parent="Enemigo4"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo4/Attack"]
+position = Vector2(13, 19)
+rotation = 0.017453292
+shape = SubResource("CapsuleShape2D_wnoyr")
+disabled = true
+
+[node name="Attack_north-attack_northE" type="Area2D" parent="Enemigo4"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo4/Attack_north-attack_northE"]
+position = Vector2(3.0000005, 9)
+rotation = 1.9530234
+shape = SubResource("CapsuleShape2D_nqxi4")
+disabled = true
+
+[node name="Attack_south-attack_southE" type="Area2D" parent="Enemigo4"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo4/Attack_south-attack_southE"]
+position = Vector2(4, 30)
+rotation = 1.1955506
+shape = SubResource("CapsuleShape2D_7x4ly")
+disabled = true
+
+[node name="Hitbox" type="Area2D" parent="Enemigo4"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo4/Hitbox"]
+position = Vector2(1, 19)
+shape = SubResource("RectangleShape2D_4upmr")
+
+[node name="AreaDetection" type="Area2D" parent="Enemigo4"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo4/AreaDetection"]
+position = Vector2(1, 19)
+shape = SubResource("CircleShape2D_vdxrm")
+
+[node name="HitAudio" type="AudioStreamPlayer2D" parent="Enemigo4"]
+stream = ExtResource("257_2wmlx")
+volume_db = 6.0
+
+[node name="DeathAudio" type="AudioStreamPlayer2D" parent="Enemigo4"]
+stream = ExtResource("258_6gyyc")
+volume_db = 6.0

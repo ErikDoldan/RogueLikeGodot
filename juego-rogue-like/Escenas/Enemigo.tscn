@@ -1,0 +1,1799 @@
+[gd_scene load_steps=404 format=3 uid="uid://cxsqxworvqf3n"]
+
+[ext_resource type="Script" uid="uid://b320t0mv3uk5w" path="res://Scripts/Enemigo.gd" id="2_7gbv6"]
+[ext_resource type="Texture2D" uid="uid://bf57moj2yh4q" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_01.png" id="3_dtwaa"]
+[ext_resource type="Texture2D" uid="uid://crcl4127lv0kg" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_02.png" id="4_ymp12"]
+[ext_resource type="Texture2D" uid="uid://bg1ev6jo61mpg" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_03.png" id="5_u23ki"]
+[ext_resource type="Texture2D" uid="uid://cn88422k8wehi" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_04.png" id="6_6hrj1"]
+[ext_resource type="Texture2D" uid="uid://bk1it1cf277sl" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_05.png" id="7_cwods"]
+[ext_resource type="Texture2D" uid="uid://bo2pi73r5p11w" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_06.png" id="8_5qp3w"]
+[ext_resource type="Texture2D" uid="uid://jc4fym4qedng" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_07.png" id="9_8mhbu"]
+[ext_resource type="Texture2D" uid="uid://mklo3pgj5xn8" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_08.png" id="10_4n0r5"]
+[ext_resource type="Texture2D" uid="uid://bjd2dsgo2j2st" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_09.png" id="11_qmpfw"]
+[ext_resource type="Texture2D" uid="uid://0yavw3oex4jg" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_10.png" id="12_2vi3h"]
+[ext_resource type="Texture2D" uid="uid://dsshr7lrbmjm4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_11.png" id="13_4n18c"]
+[ext_resource type="Texture2D" uid="uid://c2j55hbo7fl05" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_12.png" id="14_njbeq"]
+[ext_resource type="Texture2D" uid="uid://dl4olpt755nhd" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_13.png" id="15_7515e"]
+[ext_resource type="Texture2D" uid="uid://bmtruoo0y5be7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_14.png" id="16_hp71i"]
+[ext_resource type="Texture2D" uid="uid://o25mbnm5p2q0" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_15.png" id="17_a0gyc"]
+[ext_resource type="Texture2D" uid="uid://b8p6ow5d7u152" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death East/Common_DeathE_16.png" id="18_4r6kn"]
+[ext_resource type="Texture2D" uid="uid://cd3lici0cjbul" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_01.png" id="19_gx63p"]
+[ext_resource type="Texture2D" uid="uid://c2xcxx3w8x8hc" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_02.png" id="20_cxj2y"]
+[ext_resource type="Texture2D" uid="uid://hyrvdjwfeqf6" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_03.png" id="21_cmdtx"]
+[ext_resource type="Texture2D" uid="uid://brwcfic6ocq76" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_04.png" id="22_s3lga"]
+[ext_resource type="Texture2D" uid="uid://qkwfkq2ssaaa" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_05.png" id="23_5aff3"]
+[ext_resource type="Texture2D" uid="uid://dd0vxmffvsuwh" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_06.png" id="24_0vsyn"]
+[ext_resource type="Texture2D" uid="uid://d21kjsvvfvbw6" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_07.png" id="25_uopsm"]
+[ext_resource type="Texture2D" uid="uid://cnew65dh3jwi4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_08.png" id="26_y4n44"]
+[ext_resource type="Texture2D" uid="uid://duydk7c20vtvg" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_09.png" id="27_wxoy1"]
+[ext_resource type="Texture2D" uid="uid://djdleiqp5sq2y" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_10.png" id="28_l56p1"]
+[ext_resource type="Texture2D" uid="uid://3as66pelevsk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_11.png" id="29_6sqsi"]
+[ext_resource type="Texture2D" uid="uid://bokhff37nyave" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_12.png" id="30_psfyk"]
+[ext_resource type="Texture2D" uid="uid://cag0hr8r0timk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_13.png" id="31_3s0py"]
+[ext_resource type="Texture2D" uid="uid://cdokebook8v0p" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_14.png" id="32_jp55w"]
+[ext_resource type="Texture2D" uid="uid://c0n1e6xqxo43w" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_15.png" id="33_7g8r2"]
+[ext_resource type="Texture2D" uid="uid://qd6jls0lr64s" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North/Common_DeathN_16.png" id="34_npakx"]
+[ext_resource type="Texture2D" uid="uid://yt6n6dtmhwqm" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_01.png" id="35_k3een"]
+[ext_resource type="Texture2D" uid="uid://cy78x1fltu1nn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_02.png" id="36_qn5vj"]
+[ext_resource type="Texture2D" uid="uid://brgfvncvg2lc1" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_03.png" id="37_eydac"]
+[ext_resource type="Texture2D" uid="uid://hjh2fsyf3mxd" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_04.png" id="38_irqt1"]
+[ext_resource type="Texture2D" uid="uid://cwn5ds8lnll10" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_05.png" id="39_37rb1"]
+[ext_resource type="Texture2D" uid="uid://d1tw3gwnsftjb" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_06.png" id="40_gyo63"]
+[ext_resource type="Texture2D" uid="uid://7shs1ui0bsox" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_07.png" id="41_bxqn4"]
+[ext_resource type="Texture2D" uid="uid://ce2a7duwytbej" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_08.png" id="42_3ybys"]
+[ext_resource type="Texture2D" uid="uid://htpgon2qits7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_09.png" id="43_8aadq"]
+[ext_resource type="Texture2D" uid="uid://dajxkbb44i20b" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_10.png" id="44_3ic4w"]
+[ext_resource type="Texture2D" uid="uid://4nkrkp21rk6p" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_11.png" id="45_wn3rp"]
+[ext_resource type="Texture2D" uid="uid://c2hm01r7brmsp" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_12.png" id="46_pyktd"]
+[ext_resource type="Texture2D" uid="uid://ctiul4ragntbh" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_13.png" id="47_tq8gk"]
+[ext_resource type="Texture2D" uid="uid://b3se664v350ub" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_14.png" id="48_l4vdp"]
+[ext_resource type="Texture2D" uid="uid://bxak3hcervlc2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_15.png" id="49_gbxwb"]
+[ext_resource type="Texture2D" uid="uid://bvervl4psxhrc" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death North East/Common_DeathNE_16.png" id="50_b1jyw"]
+[ext_resource type="Texture2D" uid="uid://2dddmpifo04x" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_01.png" id="51_bgysa"]
+[ext_resource type="Texture2D" uid="uid://bx8ipdngtdyco" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_02.png" id="52_ffk4t"]
+[ext_resource type="Texture2D" uid="uid://cbxgh866nt485" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_03.png" id="53_6fvcp"]
+[ext_resource type="Texture2D" uid="uid://bapol21uehitb" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_04.png" id="54_4sw5h"]
+[ext_resource type="Texture2D" uid="uid://di21d51mvemfl" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_05.png" id="55_4o06r"]
+[ext_resource type="Texture2D" uid="uid://vvw76y71isd4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_06.png" id="56_fr2ps"]
+[ext_resource type="Texture2D" uid="uid://cs622au5nl4pb" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_07.png" id="57_2ooma"]
+[ext_resource type="Texture2D" uid="uid://dnndvk7n8up1n" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_08.png" id="58_f1x4j"]
+[ext_resource type="Texture2D" uid="uid://c1w2dk42ctl8u" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_09.png" id="59_7hm8e"]
+[ext_resource type="Texture2D" uid="uid://dnnykli5k25tk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_10.png" id="60_yx1bs"]
+[ext_resource type="Texture2D" uid="uid://dn28jc2m4h3j0" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_11.png" id="61_dwlf2"]
+[ext_resource type="Texture2D" uid="uid://lts1c2c63fp5" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_12.png" id="62_vov7v"]
+[ext_resource type="Texture2D" uid="uid://cjc74000lrtga" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_13.png" id="63_ra2gi"]
+[ext_resource type="Texture2D" uid="uid://cqmadct5nf36j" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_14.png" id="64_iooej"]
+[ext_resource type="Texture2D" uid="uid://c5k7ynu6ouomt" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_15.png" id="65_gsb5t"]
+[ext_resource type="Texture2D" uid="uid://dxbrtqp806yjq" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South/Common_DeathS_16.png" id="66_t88f5"]
+[ext_resource type="Texture2D" uid="uid://c0y35crqmeid8" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_01.png" id="67_474rk"]
+[ext_resource type="Texture2D" uid="uid://bq74qr07sl22r" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_02.png" id="68_6yrrr"]
+[ext_resource type="Texture2D" uid="uid://yy65ru533fqe" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_03.png" id="69_3s3q6"]
+[ext_resource type="Texture2D" uid="uid://cr4upavwx5f53" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_04.png" id="70_p72am"]
+[ext_resource type="Texture2D" uid="uid://jo453vjrduah" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_05.png" id="71_dxl7c"]
+[ext_resource type="Texture2D" uid="uid://dji21ihhfospw" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_06.png" id="72_aamjh"]
+[ext_resource type="Texture2D" uid="uid://bmofvqs1xrqmy" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_07.png" id="73_sa3bq"]
+[ext_resource type="Texture2D" uid="uid://mxnuvf1fcf65" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_08.png" id="74_qph0a"]
+[ext_resource type="Texture2D" uid="uid://dlcdbhe7gcqgk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_09.png" id="75_sqln3"]
+[ext_resource type="Texture2D" uid="uid://biuf62d8eamv5" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_10.png" id="76_q0tsr"]
+[ext_resource type="Texture2D" uid="uid://q56wtidd0qym" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_11.png" id="77_tplaf"]
+[ext_resource type="Texture2D" uid="uid://bamyayj0fbn3n" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_12.png" id="78_iliaa"]
+[ext_resource type="Texture2D" uid="uid://ci7r7kdjtgvr" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_13.png" id="79_r57x5"]
+[ext_resource type="Texture2D" uid="uid://b1a63mcigan06" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_14.png" id="80_xtcf6"]
+[ext_resource type="Texture2D" uid="uid://c3ertvwx72su0" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_15.png" id="81_yapcd"]
+[ext_resource type="Texture2D" uid="uid://de6m3hjamf04a" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Death/Death South East/Common_DeathSE_16.png" id="82_iqunv"]
+[ext_resource type="Texture2D" uid="uid://yavhaw21k4x3" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged East/Common_DamagedE_01.png" id="83_ibk6f"]
+[ext_resource type="Texture2D" uid="uid://dou5el5o2akh4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged East/Common_DamagedE_02.png" id="84_10wdy"]
+[ext_resource type="Texture2D" uid="uid://cedrcfa1ey5ud" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged East/Common_DamagedE_03.png" id="85_8wk1c"]
+[ext_resource type="Texture2D" uid="uid://bfbttsl5hiwrn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged East/Common_DamagedE_04.png" id="86_016o0"]
+[ext_resource type="Texture2D" uid="uid://bhkshjdor01mj" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged East/Common_DamagedE_05.png" id="87_6ueu3"]
+[ext_resource type="Texture2D" uid="uid://dfijbt8wmhity" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged East/Common_DamagedE_06.png" id="88_m5mhn"]
+[ext_resource type="Texture2D" uid="uid://de0ihjl8innf5" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North/Common_DamagedN_01.png" id="89_7dyiu"]
+[ext_resource type="Texture2D" uid="uid://css8ro1a70g58" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North/Common_DamagedN_02.png" id="90_sdmpn"]
+[ext_resource type="Texture2D" uid="uid://dm3xgnwfof41k" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North/Common_DamagedN_03.png" id="91_4wkjr"]
+[ext_resource type="Texture2D" uid="uid://c3gkd78xpqxxw" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North/Common_DamagedN_04.png" id="92_ytyt4"]
+[ext_resource type="Texture2D" uid="uid://8hhek3a7ru2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North/Common_DamagedN_05.png" id="93_3dg02"]
+[ext_resource type="Texture2D" uid="uid://dy1ib3t8x2e2p" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North/Common_DamagedN_06.png" id="94_uwwgt"]
+[ext_resource type="Texture2D" uid="uid://b01jqenhqfo2v" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North East/Common_DamagedNE_01.png" id="95_05xw5"]
+[ext_resource type="Texture2D" uid="uid://bhu060ndduf2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North East/Common_DamagedNE_02.png" id="96_2lwq1"]
+[ext_resource type="Texture2D" uid="uid://cejqbn50rn62u" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North East/Common_DamagedNE_03.png" id="97_mt1ag"]
+[ext_resource type="Texture2D" uid="uid://bynsws765kleq" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North East/Common_DamagedNE_04.png" id="98_0vy48"]
+[ext_resource type="Texture2D" uid="uid://blqm50mnw7wo7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North East/Common_DamagedNE_05.png" id="99_cjsdr"]
+[ext_resource type="Texture2D" uid="uid://byglsg2dcbece" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged North East/Common_DamagedNE_06.png" id="100_arycm"]
+[ext_resource type="Texture2D" uid="uid://c3gdpu3d4sl8u" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South/Common_DamagedS_01.png" id="101_v6uwr"]
+[ext_resource type="Texture2D" uid="uid://k5pj0ykr48ia" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South/Common_DamagedS_02.png" id="102_owkqp"]
+[ext_resource type="Texture2D" uid="uid://rb78rq6dntuh" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South/Common_DamagedS_03.png" id="103_pjcpb"]
+[ext_resource type="Texture2D" uid="uid://ieo34plwhg8b" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South/Common_DamagedS_04.png" id="104_3c1sm"]
+[ext_resource type="Texture2D" uid="uid://db7sdqabvwsa6" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South/Common_DamagedS_05.png" id="105_mif1a"]
+[ext_resource type="Texture2D" uid="uid://kvuh00jhp0cn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South/Common_DamagedS_06.png" id="106_56r3n"]
+[ext_resource type="Texture2D" uid="uid://bx1u3nase4d3a" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South East/Common_DamagedSE_01.png" id="107_80w7a"]
+[ext_resource type="Texture2D" uid="uid://dlxflqwbe2420" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South East/Common_DamagedSE_02.png" id="108_b6e38"]
+[ext_resource type="Texture2D" uid="uid://dmq85didglkks" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South East/Common_DamagedSE_03.png" id="109_gprhe"]
+[ext_resource type="Texture2D" uid="uid://c6xmh8tts62iq" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South East/Common_DamagedSE_04.png" id="110_iwq2c"]
+[ext_resource type="Texture2D" uid="uid://cl8hifoofko2w" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South East/Common_DamagedSE_05.png" id="111_o6qsq"]
+[ext_resource type="Texture2D" uid="uid://dre2lgwmtm0eu" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Damaged/Damaged South East/Common_DamagedSE_06.png" id="112_gejbs"]
+[ext_resource type="Texture2D" uid="uid://ln6pnkyw3pxw" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle East/Common_IdleE_01.png" id="113_h7or0"]
+[ext_resource type="Texture2D" uid="uid://ctv6kyiubd2h1" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle East/Common_IdleE_02.png" id="114_hlmoi"]
+[ext_resource type="Texture2D" uid="uid://b0vch0qa2rv4w" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle East/Common_IdleE_03.png" id="115_ymwaa"]
+[ext_resource type="Texture2D" uid="uid://mipivipc57sk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle East/Common_IdleE_04.png" id="116_8umgm"]
+[ext_resource type="Texture2D" uid="uid://cjephfy2wwald" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle East/Common_IdleE_05.png" id="117_exv6g"]
+[ext_resource type="Texture2D" uid="uid://bowll7k605v75" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North/Common_IdleN_01.png" id="118_iyqdn"]
+[ext_resource type="Texture2D" uid="uid://ctgwkmhu7lv2q" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North/Common_IdleN_02.png" id="119_8p3hc"]
+[ext_resource type="Texture2D" uid="uid://wrd4kt13f15c" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North/Common_IdleN_03.png" id="120_pc6lw"]
+[ext_resource type="Texture2D" uid="uid://doc7l4d8ae7rg" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North/Common_IdleN_04.png" id="121_sk3w4"]
+[ext_resource type="Texture2D" uid="uid://ctjdtkcl57qwb" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North/Common_IdleN_05.png" id="122_syhuk"]
+[ext_resource type="Texture2D" uid="uid://b4q5scsbxgngc" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North East/Common_IdleNE_01.png" id="123_flpdp"]
+[ext_resource type="Texture2D" uid="uid://dymsh56n2o3y2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North East/Common_IdleNE_02.png" id="124_7yder"]
+[ext_resource type="Texture2D" uid="uid://cwgp2qfe7eibc" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North East/Common_IdleNE_03.png" id="125_iwdfu"]
+[ext_resource type="Texture2D" uid="uid://dt2dfwhnra1fk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North East/Common_IdleNE_04.png" id="126_r5ab4"]
+[ext_resource type="Texture2D" uid="uid://dcq6326ut7s18" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle North East/Common_IdleNE_05.png" id="127_d2gjg"]
+[ext_resource type="Texture2D" uid="uid://dv0xct0kxixy8" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South/Common_IdleS_01.png" id="128_tw736"]
+[ext_resource type="Texture2D" uid="uid://60bulwodssdn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South/Common_IdleS_02.png" id="129_rcplt"]
+[ext_resource type="Texture2D" uid="uid://b5auwkm8mw6q2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South/Common_IdleS_03.png" id="130_85aaf"]
+[ext_resource type="Texture2D" uid="uid://dys4yuc7r3mog" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South/Common_IdleS_04.png" id="131_oq3ws"]
+[ext_resource type="Texture2D" uid="uid://cgxqj4p7orx44" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South/Common_IdleS_05.png" id="132_5v5oc"]
+[ext_resource type="Texture2D" uid="uid://dba154igqqjys" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South East/Common_IdleSE_01.png" id="133_hnhuj"]
+[ext_resource type="Texture2D" uid="uid://bg3htaugjl00o" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South East/Common_IdleSE_02.png" id="134_c7lp7"]
+[ext_resource type="Texture2D" uid="uid://bgvb1l2ytldx5" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South East/Common_IdleSE_03.png" id="135_jk4xx"]
+[ext_resource type="Texture2D" uid="uid://b4hxpxbjbh1x3" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South East/Common_IdleSE_04.png" id="136_fckd0"]
+[ext_resource type="Texture2D" uid="uid://dhpprvaexxje7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Idle/Idle South East/Common_IdleSE_05.png" id="137_cvv8n"]
+[ext_resource type="Texture2D" uid="uid://c7p8q8hop5bkj" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack East/Common_AttackE_01.png" id="138_vs6ku"]
+[ext_resource type="Texture2D" uid="uid://cvmocymb8outj" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack East/Common_AttackE_02.png" id="139_vdh3v"]
+[ext_resource type="Texture2D" uid="uid://c5iw2ta5odco" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack East/Common_AttackE_03.png" id="140_bt383"]
+[ext_resource type="Texture2D" uid="uid://d1ovd1ngfv222" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack East/Common_AttackE_04.png" id="141_8er66"]
+[ext_resource type="Texture2D" uid="uid://23a2bq72nukt" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack East/Common_AttackE_05.png" id="142_bw0y4"]
+[ext_resource type="Texture2D" uid="uid://hcws6h0lufcm" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack East/Common_AttackE_06.png" id="143_4f5s3"]
+[ext_resource type="Texture2D" uid="uid://d2kto42lgb57f" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North/Common_AttackN_01.png" id="144_ou8qi"]
+[ext_resource type="Texture2D" uid="uid://dyae7adnffowg" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North/Common_AttackN_02.png" id="145_n8rvs"]
+[ext_resource type="Texture2D" uid="uid://1terkmnw5ty7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North/Common_AttackN_03.png" id="146_urno0"]
+[ext_resource type="Texture2D" uid="uid://ijjfdyhhka45" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North/Common_AttackN_04.png" id="147_y0u27"]
+[ext_resource type="Texture2D" uid="uid://bbus8qckaheid" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North/Common_AttackN_05.png" id="148_i0snl"]
+[ext_resource type="Texture2D" uid="uid://bbsss8kbqc5d1" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North/Common_AttackN_06.png" id="149_1efmi"]
+[ext_resource type="Texture2D" uid="uid://1517b0q6ho0f" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North East/Common_AttackNE_01.png" id="150_yvxj1"]
+[ext_resource type="Texture2D" uid="uid://dbmpsvu48s6va" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North East/Common_AttackNE_02.png" id="151_nraaq"]
+[ext_resource type="Texture2D" uid="uid://dyqqt5ufabwem" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North East/Common_AttackNE_03.png" id="152_u5fpq"]
+[ext_resource type="Texture2D" uid="uid://cndlx0qpkyqsi" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North East/Common_AttackNE_04.png" id="153_07kvg"]
+[ext_resource type="Texture2D" uid="uid://b46hqvbfeg5bq" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North East/Common_AttackNE_05.png" id="154_h1day"]
+[ext_resource type="Texture2D" uid="uid://ben5vmyu1nel2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack North East/Common_AttackNE_06.png" id="155_cka50"]
+[ext_resource type="Texture2D" uid="uid://kbcjtxj8uau3" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South/Common_AttackS_01.png" id="156_vsqad"]
+[ext_resource type="Texture2D" uid="uid://dgnbiq6nkgons" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South/Common_AttackS_02.png" id="157_gyiy8"]
+[ext_resource type="Texture2D" uid="uid://bbbtcp7hkjlit" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South/Common_AttackS_03.png" id="158_ywbkm"]
+[ext_resource type="Texture2D" uid="uid://barmrtbn01a2b" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South/Common_AttackS_04.png" id="159_n3tc7"]
+[ext_resource type="Texture2D" uid="uid://t0nrc2dscpcm" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South/Common_AttackS_05.png" id="160_7ut4x"]
+[ext_resource type="Texture2D" uid="uid://dcor41h2k6uoo" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South/Common_AttackS_06.png" id="161_642ji"]
+[ext_resource type="Texture2D" uid="uid://bno3uxfkork1f" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South East/Common_AttackSE_01.png" id="162_0u8at"]
+[ext_resource type="Texture2D" uid="uid://bhhsvrfje5j4u" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South East/Common_AttackSE_02.png" id="163_3djqg"]
+[ext_resource type="Texture2D" uid="uid://p1x7o7vgch5" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South East/Common_AttackSE_03.png" id="164_tpxny"]
+[ext_resource type="Texture2D" uid="uid://42n8lbve0bp4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South East/Common_AttackSE_04.png" id="165_1cmmi"]
+[ext_resource type="Texture2D" uid="uid://ddf6g66ipps50" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South East/Common_AttackSE_05.png" id="166_qabjl"]
+[ext_resource type="Texture2D" uid="uid://d2p3n7w4au4o4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Attack/Attack South East/Common_AttackSE_06.png" id="167_bcp2g"]
+[ext_resource type="Texture2D" uid="uid://cn31h8o6q6bwp" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk East/Common_WalkE_01.png" id="168_l3tvd"]
+[ext_resource type="Texture2D" uid="uid://boehyhev628b3" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk East/Common_WalkE_02.png" id="169_fbll8"]
+[ext_resource type="Texture2D" uid="uid://d12hq3rj1dahn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk East/Common_WalkE_03.png" id="170_vdke4"]
+[ext_resource type="Texture2D" uid="uid://bm761iiur32tk" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk East/Common_WalkE_04.png" id="171_dn6by"]
+[ext_resource type="Texture2D" uid="uid://cvths8omvcavc" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North/Common_WalkN_01.png" id="172_hq5j7"]
+[ext_resource type="Texture2D" uid="uid://d4cc5pbwqcnmh" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North/Common_WalkN_02.png" id="173_1vni4"]
+[ext_resource type="Texture2D" uid="uid://ubl14di8j2rn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North/Common_WalkN_03.png" id="174_i5lj2"]
+[ext_resource type="Texture2D" uid="uid://bsqwr42uggey1" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North/Common_WalkN_04.png" id="175_3yt6l"]
+[ext_resource type="Texture2D" uid="uid://c4wner80t3t54" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North East/Common_WalkNE_01.png" id="176_0ar0w"]
+[ext_resource type="Texture2D" uid="uid://crm75pjhe2ens" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North East/Common_WalkNE_02.png" id="177_yxi7c"]
+[ext_resource type="Texture2D" uid="uid://djpgl3fc521cn" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North East/Common_WalkNE_03.png" id="178_002bo"]
+[ext_resource type="Texture2D" uid="uid://b5iwnp5pkhuw2" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk North East/Common_WalkNE_04.png" id="179_cj5tt"]
+[ext_resource type="Texture2D" uid="uid://ce5854khi4nw6" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk South/Common_WalkS_01.png" id="180_ssv2j"]
+[ext_resource type="Texture2D" uid="uid://deu77ikcy167r" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk South/Common_WalkS_02.png" id="181_xr8qy"]
+[ext_resource type="Texture2D" uid="uid://dpjy71cysf10p" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk South/Common_WalkS_03.png" id="182_6xyri"]
+[ext_resource type="Texture2D" uid="uid://ck2hd2rvpratf" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk South/Common_WalkS_04.png" id="183_l8v1f"]
+[ext_resource type="Texture2D" uid="uid://cny2nekx65nfh" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk south East/Common_WalkSE_01.png" id="184_7jh0f"]
+[ext_resource type="Texture2D" uid="uid://bxct7jtucmh3o" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk south East/Common_WalkSE_02.png" id="185_0g2sf"]
+[ext_resource type="Texture2D" uid="uid://mlf7ks7ek62a" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk south East/Common_WalkSE_03.png" id="186_sorao"]
+[ext_resource type="Texture2D" uid="uid://b1d2637oq2mn7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Walk/Walk south East/Common_WalkSE_04.png" id="187_5q07d"]
+[ext_resource type="Texture2D" uid="uid://cg41ti8gl0uq5" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_01.png" id="188_njbeq"]
+[ext_resource type="Texture2D" uid="uid://rbl4pjrbl1le" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_02.png" id="189_7515e"]
+[ext_resource type="Texture2D" uid="uid://d08der1c3nxj8" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_03.png" id="190_hp71i"]
+[ext_resource type="Texture2D" uid="uid://rldmsr3sxk4i" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_04.png" id="191_a0gyc"]
+[ext_resource type="Texture2D" uid="uid://esfakl8j7csp" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_05.png" id="192_4r6kn"]
+[ext_resource type="Texture2D" uid="uid://c483of2yhgpf6" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_06.png" id="193_gx63p"]
+[ext_resource type="Texture2D" uid="uid://bjq61dm6glg0l" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_07.png" id="194_cxj2y"]
+[ext_resource type="Texture2D" uid="uid://cd1f8pwhmb6cc" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_08.png" id="195_cmdtx"]
+[ext_resource type="Texture2D" uid="uid://v5bq3rlecpsw" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_09.png" id="196_s3lga"]
+[ext_resource type="Texture2D" uid="uid://cr2n2bu8hmry" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_10.png" id="197_5aff3"]
+[ext_resource type="Texture2D" uid="uid://o7s6mlybwyes" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_11.png" id="198_0vsyn"]
+[ext_resource type="Texture2D" uid="uid://bihoobjo3q3xy" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Undead Servant/Spawn/Spawn/Common_Spawn_12.png" id="199_uopsm"]
+[ext_resource type="AudioStream" uid="uid://bhibdxbufxfv0" path="res://Sonidos/Hitesqueleto.wav" id="200_hp71i"]
+[ext_resource type="AudioStream" uid="uid://tpaq4gvrmye7" path="res://Sonidos/Muerteesqueleto.wav" id="201_a0gyc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wjon8"]
+atlas = ExtResource("3_dtwaa")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_owp0x"]
+atlas = ExtResource("4_ymp12")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_73daw"]
+atlas = ExtResource("5_u23ki")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sifpi"]
+atlas = ExtResource("6_6hrj1")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h21ar"]
+atlas = ExtResource("7_cwods")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_21ae7"]
+atlas = ExtResource("8_5qp3w")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e36x8"]
+atlas = ExtResource("9_8mhbu")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a0qfh"]
+atlas = ExtResource("10_4n0r5")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cw30e"]
+atlas = ExtResource("11_qmpfw")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3sypc"]
+atlas = ExtResource("12_2vi3h")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f4ehi"]
+atlas = ExtResource("13_4n18c")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5hu3o"]
+atlas = ExtResource("14_njbeq")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r5umq"]
+atlas = ExtResource("15_7515e")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ofihj"]
+atlas = ExtResource("16_hp71i")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rb65s"]
+atlas = ExtResource("17_a0gyc")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jhlsq"]
+atlas = ExtResource("18_4r6kn")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ukeod"]
+atlas = ExtResource("19_gx63p")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tm2x2"]
+atlas = ExtResource("20_cxj2y")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q72n2"]
+atlas = ExtResource("21_cmdtx")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eh68q"]
+atlas = ExtResource("22_s3lga")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hfhej"]
+atlas = ExtResource("23_5aff3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ppgkc"]
+atlas = ExtResource("24_0vsyn")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_scnry"]
+atlas = ExtResource("25_uopsm")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8xj5p"]
+atlas = ExtResource("26_y4n44")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ebxc"]
+atlas = ExtResource("27_wxoy1")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7sh05"]
+atlas = ExtResource("28_l56p1")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gix3g"]
+atlas = ExtResource("29_6sqsi")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vw2ct"]
+atlas = ExtResource("30_psfyk")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a10au"]
+atlas = ExtResource("31_3s0py")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aufir"]
+atlas = ExtResource("32_jp55w")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o0jh6"]
+atlas = ExtResource("33_7g8r2")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ww4g4"]
+atlas = ExtResource("34_npakx")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oqase"]
+atlas = ExtResource("35_k3een")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ew66u"]
+atlas = ExtResource("36_qn5vj")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fbbmu"]
+atlas = ExtResource("37_eydac")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s7mn1"]
+atlas = ExtResource("38_irqt1")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d61yr"]
+atlas = ExtResource("39_37rb1")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxua8"]
+atlas = ExtResource("40_gyo63")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qhj3u"]
+atlas = ExtResource("41_bxqn4")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pvdnm"]
+atlas = ExtResource("42_3ybys")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ncbvp"]
+atlas = ExtResource("43_8aadq")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fif0r"]
+atlas = ExtResource("44_3ic4w")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0r5u1"]
+atlas = ExtResource("45_wn3rp")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ia1fg"]
+atlas = ExtResource("46_pyktd")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gdh7s"]
+atlas = ExtResource("47_tq8gk")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8l2ik"]
+atlas = ExtResource("48_l4vdp")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5n1oh"]
+atlas = ExtResource("49_gbxwb")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xjwsa"]
+atlas = ExtResource("50_b1jyw")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_843ju"]
+atlas = ExtResource("51_bgysa")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wdy5h"]
+atlas = ExtResource("52_ffk4t")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5na03"]
+atlas = ExtResource("53_6fvcp")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2o387"]
+atlas = ExtResource("54_4sw5h")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0sbu2"]
+atlas = ExtResource("55_4o06r")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ygp07"]
+atlas = ExtResource("56_fr2ps")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nrc5i"]
+atlas = ExtResource("57_2ooma")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ry5la"]
+atlas = ExtResource("58_f1x4j")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0hicf"]
+atlas = ExtResource("59_7hm8e")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vfqgy"]
+atlas = ExtResource("60_yx1bs")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gdueg"]
+atlas = ExtResource("61_dwlf2")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ysm7"]
+atlas = ExtResource("62_vov7v")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3m7iy"]
+atlas = ExtResource("63_ra2gi")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c58hs"]
+atlas = ExtResource("64_iooej")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4mv83"]
+atlas = ExtResource("65_gsb5t")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0wuku"]
+atlas = ExtResource("66_t88f5")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i2chs"]
+atlas = ExtResource("67_474rk")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nbo0r"]
+atlas = ExtResource("68_6yrrr")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1w2y0"]
+atlas = ExtResource("69_3s3q6")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m67x2"]
+atlas = ExtResource("70_p72am")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s6nk5"]
+atlas = ExtResource("71_dxl7c")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_25lf3"]
+atlas = ExtResource("72_aamjh")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pfgo1"]
+atlas = ExtResource("73_sa3bq")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nudbs"]
+atlas = ExtResource("74_qph0a")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2kpb"]
+atlas = ExtResource("75_sqln3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_duag3"]
+atlas = ExtResource("76_q0tsr")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kgbq3"]
+atlas = ExtResource("77_tplaf")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s7e57"]
+atlas = ExtResource("78_iliaa")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5e3sa"]
+atlas = ExtResource("79_r57x5")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qg78h"]
+atlas = ExtResource("80_xtcf6")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aycrj"]
+atlas = ExtResource("81_yapcd")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0tai2"]
+atlas = ExtResource("82_iqunv")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6jgc8"]
+atlas = ExtResource("83_ibk6f")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_agni6"]
+atlas = ExtResource("84_10wdy")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6j6hj"]
+atlas = ExtResource("85_8wk1c")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fhckm"]
+atlas = ExtResource("86_016o0")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u31rh"]
+atlas = ExtResource("87_6ueu3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q8bg5"]
+atlas = ExtResource("88_m5mhn")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m5ckt"]
+atlas = ExtResource("89_7dyiu")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fgoxi"]
+atlas = ExtResource("90_sdmpn")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dnqo0"]
+atlas = ExtResource("91_4wkjr")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pnlgb"]
+atlas = ExtResource("92_ytyt4")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fnn8l"]
+atlas = ExtResource("93_3dg02")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hty30"]
+atlas = ExtResource("94_uwwgt")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c4ari"]
+atlas = ExtResource("95_05xw5")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_li5vc"]
+atlas = ExtResource("96_2lwq1")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iyb20"]
+atlas = ExtResource("97_mt1ag")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2romt"]
+atlas = ExtResource("98_0vy48")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0syxv"]
+atlas = ExtResource("99_cjsdr")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7fa6o"]
+atlas = ExtResource("100_arycm")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7u26k"]
+atlas = ExtResource("101_v6uwr")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c8dii"]
+atlas = ExtResource("102_owkqp")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0m1cr"]
+atlas = ExtResource("103_pjcpb")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aln56"]
+atlas = ExtResource("104_3c1sm")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1usxu"]
+atlas = ExtResource("105_mif1a")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ryy1"]
+atlas = ExtResource("106_56r3n")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s5b07"]
+atlas = ExtResource("107_80w7a")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mc288"]
+atlas = ExtResource("108_b6e38")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5wcux"]
+atlas = ExtResource("109_gprhe")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_172ck"]
+atlas = ExtResource("110_iwq2c")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oq8j3"]
+atlas = ExtResource("111_o6qsq")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_to7ta"]
+atlas = ExtResource("112_gejbs")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4itkm"]
+atlas = ExtResource("113_h7or0")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5w2kg"]
+atlas = ExtResource("114_hlmoi")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8uyv2"]
+atlas = ExtResource("115_ymwaa")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lgh18"]
+atlas = ExtResource("116_8umgm")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oyu1b"]
+atlas = ExtResource("117_exv6g")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vgr7x"]
+atlas = ExtResource("118_iyqdn")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_27vgn"]
+atlas = ExtResource("119_8p3hc")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2bbuy"]
+atlas = ExtResource("120_pc6lw")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kv6jm"]
+atlas = ExtResource("121_sk3w4")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l4y7y"]
+atlas = ExtResource("122_syhuk")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j8dud"]
+atlas = ExtResource("123_flpdp")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b1hxd"]
+atlas = ExtResource("124_7yder")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_si8ph"]
+atlas = ExtResource("125_iwdfu")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1q4cn"]
+atlas = ExtResource("126_r5ab4")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u7gxr"]
+atlas = ExtResource("127_d2gjg")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pkihs"]
+atlas = ExtResource("128_tw736")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_do2h7"]
+atlas = ExtResource("129_rcplt")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_maig7"]
+atlas = ExtResource("130_85aaf")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hctf1"]
+atlas = ExtResource("131_oq3ws")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_68fgw"]
+atlas = ExtResource("132_5v5oc")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rr0re"]
+atlas = ExtResource("133_hnhuj")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7g7l"]
+atlas = ExtResource("134_c7lp7")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o05e8"]
+atlas = ExtResource("135_jk4xx")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g4ikc"]
+atlas = ExtResource("136_fckd0")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kl0m7"]
+atlas = ExtResource("137_cvv8n")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ap1pk"]
+atlas = ExtResource("138_vs6ku")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vlbkp"]
+atlas = ExtResource("139_vdh3v")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fudnh"]
+atlas = ExtResource("140_bt383")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_36o8u"]
+atlas = ExtResource("141_8er66")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yuvvk"]
+atlas = ExtResource("142_bw0y4")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ktemw"]
+atlas = ExtResource("143_4f5s3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kkgp7"]
+atlas = ExtResource("144_ou8qi")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ulkh3"]
+atlas = ExtResource("145_n8rvs")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ojoce"]
+atlas = ExtResource("146_urno0")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h2dvx"]
+atlas = ExtResource("147_y0u27")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_km8fi"]
+atlas = ExtResource("148_i0snl")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88p04"]
+atlas = ExtResource("149_1efmi")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eh2df"]
+atlas = ExtResource("150_yvxj1")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_12is6"]
+atlas = ExtResource("151_nraaq")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2kn2"]
+atlas = ExtResource("152_u5fpq")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xhedy"]
+atlas = ExtResource("153_07kvg")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6px6o"]
+atlas = ExtResource("154_h1day")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0pop"]
+atlas = ExtResource("155_cka50")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_00quf"]
+atlas = ExtResource("156_vsqad")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a258b"]
+atlas = ExtResource("157_gyiy8")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_egxun"]
+atlas = ExtResource("158_ywbkm")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f8q1x"]
+atlas = ExtResource("159_n3tc7")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1set"]
+atlas = ExtResource("160_7ut4x")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4wrlf"]
+atlas = ExtResource("161_642ji")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gfgm5"]
+atlas = ExtResource("162_0u8at")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iunuy"]
+atlas = ExtResource("163_3djqg")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a1v1k"]
+atlas = ExtResource("164_tpxny")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8s2x"]
+atlas = ExtResource("165_1cmmi")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nyb1d"]
+atlas = ExtResource("166_qabjl")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1va0y"]
+atlas = ExtResource("167_bcp2g")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hcvps"]
+atlas = ExtResource("168_l3tvd")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1klju"]
+atlas = ExtResource("169_fbll8")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6xu3w"]
+atlas = ExtResource("170_vdke4")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v2it4"]
+atlas = ExtResource("171_dn6by")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3jcqr"]
+atlas = ExtResource("172_hq5j7")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kkn4p"]
+atlas = ExtResource("173_1vni4")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1shw5"]
+atlas = ExtResource("174_i5lj2")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_svpai"]
+atlas = ExtResource("175_3yt6l")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r2xyw"]
+atlas = ExtResource("176_0ar0w")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gkkg3"]
+atlas = ExtResource("177_yxi7c")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g8pwi"]
+atlas = ExtResource("178_002bo")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d7dfc"]
+atlas = ExtResource("179_cj5tt")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0xlwf"]
+atlas = ExtResource("180_ssv2j")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wrppi"]
+atlas = ExtResource("181_xr8qy")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t0f4j"]
+atlas = ExtResource("182_6xyri")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_733ox"]
+atlas = ExtResource("183_l8v1f")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a55jj"]
+atlas = ExtResource("184_7jh0f")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e74d4"]
+atlas = ExtResource("185_0g2sf")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uk8nt"]
+atlas = ExtResource("186_sorao")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2iwwm"]
+atlas = ExtResource("187_5q07d")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y4n44"]
+atlas = ExtResource("188_njbeq")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wxoy1"]
+atlas = ExtResource("189_7515e")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l56p1"]
+atlas = ExtResource("190_hp71i")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6sqsi"]
+atlas = ExtResource("191_a0gyc")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_psfyk"]
+atlas = ExtResource("192_4r6kn")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3s0py"]
+atlas = ExtResource("193_gx63p")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jp55w"]
+atlas = ExtResource("194_cxj2y")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7g8r2"]
+atlas = ExtResource("195_cmdtx")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_npakx"]
+atlas = ExtResource("196_s3lga")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k3een"]
+atlas = ExtResource("197_5aff3")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qn5vj"]
+atlas = ExtResource("198_0vsyn")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eydac"]
+atlas = ExtResource("199_uopsm")
+region = Rect2(0, 0, 60, 57)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_72rsm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wjon8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_owp0x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_73daw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sifpi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h21ar")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_21ae7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e36x8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a0qfh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cw30e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3sypc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f4ehi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5hu3o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r5umq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ofihj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rb65s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jhlsq")
+}],
+"loop": false,
+"name": &"edeath",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ukeod")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tm2x2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q72n2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eh68q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hfhej")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ppgkc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_scnry")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8xj5p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ebxc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7sh05")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gix3g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vw2ct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a10au")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aufir")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o0jh6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ww4g4")
+}],
+"loop": false,
+"name": &"edeath_north",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oqase")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ew66u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fbbmu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s7mn1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d61yr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pxua8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qhj3u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pvdnm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ncbvp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fif0r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0r5u1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ia1fg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gdh7s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8l2ik")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5n1oh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xjwsa")
+}],
+"loop": false,
+"name": &"edeath_northE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_843ju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wdy5h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5na03")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2o387")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0sbu2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ygp07")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nrc5i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ry5la")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0hicf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vfqgy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gdueg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6ysm7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3m7iy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c58hs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4mv83")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0wuku")
+}],
+"loop": false,
+"name": &"edeath_south",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i2chs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nbo0r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1w2y0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m67x2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s6nk5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_25lf3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pfgo1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nudbs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t2kpb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_duag3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kgbq3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s7e57")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5e3sa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qg78h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aycrj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0tai2")
+}],
+"loop": false,
+"name": &"edeath_southE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6jgc8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_agni6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6j6hj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fhckm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u31rh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q8bg5")
+}],
+"loop": false,
+"name": &"edmg",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m5ckt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fgoxi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dnqo0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pnlgb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fnn8l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hty30")
+}],
+"loop": false,
+"name": &"edmg_north",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c4ari")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_li5vc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iyb20")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2romt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0syxv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7fa6o")
+}],
+"loop": false,
+"name": &"edmg_northE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7u26k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c8dii")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0m1cr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aln56")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1usxu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ryy1")
+}],
+"loop": false,
+"name": &"edmg_south",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s5b07")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mc288")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5wcux")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_172ck")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oq8j3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_to7ta")
+}],
+"loop": false,
+"name": &"edmg_southE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4itkm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5w2kg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8uyv2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lgh18")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oyu1b")
+}],
+"loop": false,
+"name": &"eidle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vgr7x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_27vgn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2bbuy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kv6jm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l4y7y")
+}],
+"loop": false,
+"name": &"eidle_north",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j8dud")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b1hxd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_si8ph")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1q4cn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u7gxr")
+}],
+"loop": false,
+"name": &"eidle_northE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pkihs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_do2h7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_maig7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hctf1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_68fgw")
+}],
+"loop": false,
+"name": &"eidle_south",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rr0re")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7g7l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o05e8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g4ikc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kl0m7")
+}],
+"loop": false,
+"name": &"eidle_southE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ap1pk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vlbkp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fudnh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_36o8u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yuvvk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ktemw")
+}],
+"loop": false,
+"name": &"emelee",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kkgp7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ulkh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ojoce")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h2dvx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_km8fi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_88p04")
+}],
+"loop": false,
+"name": &"emelee_north",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eh2df")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_12is6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t2kn2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xhedy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6px6o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q0pop")
+}],
+"loop": false,
+"name": &"emelee_northE",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_00quf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a258b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_egxun")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f8q1x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i1set")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4wrlf")
+}],
+"loop": false,
+"name": &"emelee_south",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gfgm5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iunuy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a1v1k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8s2x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nyb1d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1va0y")
+}],
+"loop": false,
+"name": &"emelee_southE",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hcvps")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1klju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6xu3w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v2it4")
+}],
+"loop": false,
+"name": &"erun",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3jcqr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kkn4p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1shw5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_svpai")
+}],
+"loop": false,
+"name": &"erun_north",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r2xyw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gkkg3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g8pwi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d7dfc")
+}],
+"loop": false,
+"name": &"erun_northE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0xlwf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wrppi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t0f4j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_733ox")
+}],
+"loop": false,
+"name": &"erun_south",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a55jj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e74d4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uk8nt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2iwwm")
+}],
+"loop": false,
+"name": &"erun_southE",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y4n44")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wxoy1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l56p1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6sqsi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_psfyk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3s0py")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jp55w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7g8r2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_npakx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k3een")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qn5vj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eydac")
+}],
+"loop": false,
+"name": &"spawn",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ndubs"]
+size = Vector2(12, 15)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tk545"]
+radius = 5.9990873
+height = 22.031555
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pqsqr"]
+radius = 6.6859813
+height = 23.396301
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_85pma"]
+radius = 5.949009
+height = 21.540365
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7gbv6"]
+radius = 132.03409
+
+[node name="Enemigo" type="Node2D"]
+z_index = 5
+
+[node name="Enemigo" type="CharacterBody2D" parent="."]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("2_7gbv6")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Enemigo"]
+texture_filter = 1
+position = Vector2(0, 19)
+scale = Vector2(1, 0.64)
+sprite_frames = SubResource("SpriteFrames_72rsm")
+animation = &"spawn"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo"]
+position = Vector2(1, 19)
+shape = SubResource("RectangleShape2D_ndubs")
+
+[node name="Attack" type="Area2D" parent="Enemigo"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo/Attack"]
+position = Vector2(13, 19)
+rotation = 0.017453292
+shape = SubResource("CapsuleShape2D_tk545")
+disabled = true
+
+[node name="Attack_north-attack_northE" type="Area2D" parent="Enemigo"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo/Attack_north-attack_northE"]
+position = Vector2(3.0000005, 9)
+rotation = 1.9530234
+shape = SubResource("CapsuleShape2D_pqsqr")
+disabled = true
+
+[node name="Attack_south-attack_southE" type="Area2D" parent="Enemigo"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo/Attack_south-attack_southE"]
+position = Vector2(4, 30)
+rotation = 1.1955506
+shape = SubResource("CapsuleShape2D_85pma")
+disabled = true
+
+[node name="Hitbox" type="Area2D" parent="Enemigo"]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo/Hitbox"]
+position = Vector2(1, 19)
+shape = SubResource("RectangleShape2D_ndubs")
+
+[node name="AreaDetection" type="Area2D" parent="Enemigo"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemigo/AreaDetection"]
+position = Vector2(1, 19)
+shape = SubResource("CircleShape2D_7gbv6")
+
+[node name="HitAudio" type="AudioStreamPlayer2D" parent="Enemigo"]
+stream = ExtResource("200_hp71i")
+volume_db = 6.0
+
+[node name="DeathAudio" type="AudioStreamPlayer2D" parent="Enemigo"]
+stream = ExtResource("201_a0gyc")
+volume_db = 6.0

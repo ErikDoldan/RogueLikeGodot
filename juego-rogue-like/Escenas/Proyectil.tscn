@@ -1,0 +1,82 @@
+[gd_scene load_steps=16 format=3 uid="uid://d23yf076uio4m"]
+
+[ext_resource type="Script" uid="uid://dj0fx68mdk7rx" path="res://Scripts/pinchos_range.gd" id="1_uqelc"]
+[ext_resource type="Texture2D" uid="uid://bkorigqipxrua" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Ice Spikes/2/FX-IceSpikes2_01.png" id="2_jilf4"]
+[ext_resource type="Texture2D" uid="uid://wjlbl384a3o7" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Ice Spikes/2/FX-IceSpikes2_02.png" id="3_norat"]
+[ext_resource type="Texture2D" uid="uid://deaoxqxn8rye" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Ice Spikes/2/FX-IceSpikes2_03.png" id="4_wxotv"]
+[ext_resource type="Texture2D" uid="uid://c3llj5nbn8k0m" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Ice Spikes/2/FX-IceSpikes2_04.png" id="5_kv2l8"]
+[ext_resource type="Texture2D" uid="uid://u3kiflrco888" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Ice Spikes/2/FX-IceSpikes2_05.png" id="6_sqojk"]
+[ext_resource type="Texture2D" uid="uid://c4esqckpt1s1h" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Ice Spikes/2/FX-IceSpikes2_06.png" id="7_qj5lq"]
+[ext_resource type="Texture2D" uid="uid://d0lqk662dn4h1" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Ice Spikes/2/FX-IceSpikes2_07.png" id="8_fupkl"]
+[ext_resource type="Texture2D" uid="uid://dpil0rdts8xno" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Ice Spikes/2/FX-IceSpikes2_08.png" id="9_jkpca"]
+[ext_resource type="Texture2D" uid="uid://bgcxbphyfpmsv" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Ice Spikes/2/FX-IceSpikes2_09.png" id="10_6cfi3"]
+[ext_resource type="Texture2D" uid="uid://5gvd57iaew0v" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Ice Spikes/2/FX-IceSpikes2_10.png" id="11_puikb"]
+[ext_resource type="Texture2D" uid="uid://dqoueivcyqhos" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Ice Spikes/2/FX-IceSpikes2_11.png" id="12_0ja5a"]
+[ext_resource type="Texture2D" uid="uid://djtom8c2wy2xj" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/Spells-Evocations-Summoning/Ice Spikes/2/FX-IceSpikes2_12.png" id="13_706cx"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_706cx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_jilf4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_norat")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_wxotv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_kv2l8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_sqojk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_qj5lq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_fupkl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jkpca")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_6cfi3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_puikb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_0ja5a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_706cx")
+}],
+"loop": false,
+"name": &"pinchos",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d6hec"]
+size = Vector2(18.5, 16)
+
+[node name="Proyectil" type="Area2D"]
+collision_layer = 0
+collision_mask = 5
+script = ExtResource("1_uqelc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(1.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_706cx")
+animation = &"pinchos"
+frame_progress = 0.88628924
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(3.25, 3.5)
+shape = SubResource("RectangleShape2D_d6hec")
+
+[node name="Proyectil" type="Node2D" parent="."]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

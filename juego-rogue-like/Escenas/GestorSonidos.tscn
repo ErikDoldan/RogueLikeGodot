@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://cvucp3u576do0"]
+
+[ext_resource type="Script" uid="uid://do3qxwr465by4" path="res://Scripts/gestor_sonidos.gd" id="1_fni72"]
+[ext_resource type="AudioStream" uid="uid://dvua86b38kih1" path="res://Sonidos/570530__fmaudio__clunking-large-stones-together-3.wav" id="2_biboo"]
+
+[node name="GestorSonidos" type="Node2D"]
+process_mode = 3
+script = ExtResource("1_fni72")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_biboo")

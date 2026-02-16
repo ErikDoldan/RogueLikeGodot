@@ -1,0 +1,198 @@
+[gd_scene load_steps=18 format=3 uid="uid://ba07gxbeen8sw"]
+
+[ext_resource type="Script" uid="uid://cor3hr4hlkgd7" path="res://Scripts/hud.gd" id="1_2in0g"]
+[ext_resource type="FontFile" uid="uid://dhi0q6p2ixhqb" path="res://Sprites/Fonts/PixelOperator8.ttf" id="1_5x6hg"]
+[ext_resource type="Texture2D" uid="uid://st1ds657i2vc" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0000.png" id="2_2in0g"]
+[ext_resource type="Texture2D" uid="uid://h06u2821v40" path="res://Sprites/Objetos/moneda.png" id="4_2in0g"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qd6er"]
+atlas = ExtResource("4_2in0g")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hqa34"]
+atlas = ExtResource("4_2in0g")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pwpan"]
+atlas = ExtResource("4_2in0g")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y7i4r"]
+atlas = ExtResource("4_2in0g")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_77dy6"]
+atlas = ExtResource("4_2in0g")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_osmvk"]
+atlas = ExtResource("4_2in0g")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ovr2b"]
+atlas = ExtResource("4_2in0g")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eo1ok"]
+atlas = ExtResource("4_2in0g")
+region = Rect2(112, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wttlh"]
+atlas = ExtResource("4_2in0g")
+region = Rect2(128, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1iyui"]
+atlas = ExtResource("4_2in0g")
+region = Rect2(144, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_he5oc"]
+atlas = ExtResource("4_2in0g")
+region = Rect2(160, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0p20x"]
+atlas = ExtResource("4_2in0g")
+region = Rect2(176, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tbrkm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qd6er")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hqa34")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pwpan")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y7i4r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_77dy6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_osmvk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ovr2b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eo1ok")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wttlh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1iyui")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_he5oc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0p20x")
+}],
+"loop": true,
+"name": &"default",
+"speed": 7.0
+}]
+
+[node name="HUD" type="CanvasLayer" groups=["HUD"]]
+script = ExtResource("1_2in0g")
+
+[node name="ControlTotal" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ContenedorVida" type="GridContainer" parent="ControlTotal"]
+texture_filter = 1
+layout_mode = 1
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 657.0
+offset_bottom = 111.0
+columns = 8
+
+[node name="LabelTiempo" type="Label" parent="ControlTotal"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -479.0
+offset_top = 30.0
+offset_right = 479.0
+offset_bottom = 91.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_5x6hg")
+theme_override_font_sizes/font_size = 40
+text = "00:00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PanelDerecha" type="HBoxContainer" parent="ControlTotal"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -553.0
+offset_top = 10.0
+offset_bottom = 111.0
+grow_horizontal = 0
+theme_override_constants/separation = 30
+alignment = 2
+
+[node name="BoxLlaves" type="HBoxContainer" parent="ControlTotal/PanelDerecha"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect" type="TextureRect" parent="ControlTotal/PanelDerecha/BoxLlaves"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("2_2in0g")
+expand_mode = 3
+
+[node name="label_llaves" type="Label" parent="ControlTotal/PanelDerecha/BoxLlaves"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_5x6hg")
+theme_override_font_sizes/font_size = 70
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BoxMonedas" type="HBoxContainer" parent="ControlTotal/PanelDerecha"]
+layout_mode = 2
+
+[node name="label_monedas" type="Label" parent="ControlTotal/PanelDerecha/BoxMonedas"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_5x6hg")
+theme_override_font_sizes/font_size = 70
+text = "1000"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ControlTotal/PanelDerecha/BoxMonedas"]
+process_mode = 3
+texture_filter = 1
+position = Vector2(-40.999996, 46)
+scale = Vector2(10, 10)
+sprite_frames = SubResource("SpriteFrames_tbrkm")
+autoplay = "default"
+frame_progress = 0.3176168
+
+[node name="ListaObjetos" type="VBoxContainer" parent="ControlTotal"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 10.0
+offset_top = -20.0
+offset_right = 50.0
+offset_bottom = 20.0
+grow_vertical = 2
+scale = Vector2(2, 2)

@@ -1,0 +1,402 @@
+[gd_scene load_steps=6 format=3 uid="uid://33wmr5vfofrm"]
+
+[ext_resource type="Script" uid="uid://bss2q48nfvyt0" path="res://Scripts/settings_menu.gd" id="1_67jsp"]
+[ext_resource type="Texture2D" uid="uid://dowigeird7ew5" path="res://Sprites/Tilemaps/Game Library.jpg" id="2_67jsp"]
+[ext_resource type="FontFile" uid="uid://cmbo37b4ijg4s" path="res://Sprites/Fonts/PixelOperator8-Bold.ttf" id="2_kjyb2"]
+[ext_resource type="FontFile" uid="uid://dhi0q6p2ixhqb" path="res://Sprites/Fonts/PixelOperator8.ttf" id="3_67jsp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_67jsp"]
+bg_color = Color(0, 0, 0, 1)
+
+[node name="Settings_menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_67jsp")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(958.161, 541)
+scale = Vector2(1.30685, 1.53977)
+texture = ExtResource("2_67jsp")
+
+[node name="Title" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 314.0
+offset_top = 31.0
+offset_right = 438.0
+offset_bottom = 54.0
+scale = Vector2(10.2648, 9.71815)
+theme_override_fonts/font = ExtResource("2_kjyb2")
+text = "SETTINGS"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+texture_filter = 1
+texture_repeat = 1
+layout_mode = 0
+offset_left = 50.0
+offset_top = 216.0
+offset_right = 484.0
+offset_bottom = 256.0
+scale = Vector2(4.54393, 3.32164)
+theme_override_constants/separation = 27
+
+[node name="Volume" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_67jsp")
+text = "Volumen"
+
+[node name="Graphics" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_67jsp")
+text = "Gráficos"
+
+[node name="Controls" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_disabled_color = Color(0.952636, 0.193916, 0.245171, 1)
+theme_override_fonts/font = ExtResource("3_67jsp")
+text = "Controles"
+
+[node name="Return" type="Button" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 1393.0
+offset_top = 891.0
+offset_right = 1481.0
+offset_bottom = 922.0
+scale = Vector2(5.41077, 4.03478)
+theme_override_fonts/font = ExtResource("3_67jsp")
+text = "Volver"
+
+[node name="SaveChanges" type="Button" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 19.0
+offset_top = 892.0
+offset_right = 231.0
+offset_bottom = 923.0
+scale = Vector2(4.34356, 4.2134)
+theme_override_fonts/font = ExtResource("3_67jsp")
+text = "Guardar Cambios"
+
+[node name="ContentContainer" type="Control" parent="."]
+anchors_preset = 0
+scale = Vector2(1.63945, 1.59997)
+
+[node name="ControlOfVolume" type="Control" parent="ContentContainer"]
+visible = false
+anchors_preset = 0
+offset_left = 13.0
+offset_top = 150.0
+offset_right = 13.0
+offset_bottom = 150.0
+
+[node name="Master Volume" type="Label" parent="ContentContainer/ControlOfVolume"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 330.0
+offset_top = 97.0
+offset_right = 508.0
+offset_bottom = 120.0
+scale = Vector2(2.40576, 2.39824)
+theme_override_fonts/font = ExtResource("2_kjyb2")
+text = "Master Volume"
+
+[node name="HSlider" type="HSlider" parent="ContentContainer/ControlOfVolume"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 272.0
+offset_top = 183.0
+offset_right = 440.0
+offset_bottom = 199.0
+scale = Vector2(3.40325, 2.95218)
+max_value = 1.0
+step = 0.001
+
+[node name="ControlOfGraphics" type="Control" parent="ContentContainer"]
+anchors_preset = 0
+offset_left = 387.425
+offset_top = 150.0
+offset_right = 387.425
+offset_bottom = 150.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ContentContainer/ControlOfGraphics"]
+layout_mode = 0
+offset_left = -148.425
+offset_top = 98.0
+offset_right = 79.5747
+offset_bottom = 202.0
+scale = Vector2(2.69158, 2.24837)
+theme_override_constants/separation = 20
+
+[node name="TitleOfResolution" type="Label" parent="ContentContainer/ControlOfGraphics/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_kjyb2")
+text = "      Resolución"
+
+[node name="Fullscreen" type="Button" parent="ContentContainer/ControlOfGraphics/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_67jsp")
+text = "Pantalla Completa"
+
+[node name="Pestaña" type="Button" parent="ContentContainer/ControlOfGraphics/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_67jsp")
+text = "Pestaña"
+
+[node name="ControlOfControls" type="Control" parent="ContentContainer"]
+visible = false
+anchors_preset = 0
+offset_left = 783.876
+offset_top = 150.0
+offset_right = 783.876
+offset_bottom = 150.0
+
+[node name="TitleControls" type="Label" parent="ContentContainer/ControlOfControls"]
+texture_filter = 1
+layout_mode = 0
+offset_left = -513.053
+offset_top = 93.1288
+offset_right = -227.053
+offset_bottom = 116.129
+scale = Vector2(2.37543, 2.48805)
+theme_override_fonts/font = ExtResource("2_kjyb2")
+text = "Sets de controles"
+
+[node name="Set1Box" type="VBoxContainer" parent="ContentContainer/ControlOfControls"]
+layout_mode = 0
+offset_left = -768.876
+offset_top = 161.0
+offset_right = -533.876
+offset_bottom = 254.0
+scale = Vector2(2.38895, 2.30286)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set1Box"]
+layout_mode = 2
+
+[node name="Select1" type="CheckButton" parent="ContentContainer/ControlOfControls/Set1Box/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+
+[node name="Set1" type="Label" parent="ContentContainer/ControlOfControls/Set1Box/HBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_67jsp")
+text = "               Set 1"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ContentContainer/ControlOfControls/Set1Box"]
+custom_minimum_size = Vector2(235, 65)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="WalkUp" type="Label" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Caminar Arriba            W"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="WalkRight" type="Label" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "Caminar Derecha        D"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="WalkDown" type="Label" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+text = "Caminar Abajo             S"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="WalkLeft" type="Label" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+text = "Caminar Izquierda      A"
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="AtackMeele" type="Label" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer/HBoxContainer5"]
+layout_mode = 2
+text = "Ataq. Meele                   J"
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="AtackRanged" type="Label" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer/HBoxContainer6"]
+layout_mode = 2
+text = "Ataq. Distancia            K"
+
+[node name="HBoxContainer7" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Interact" type="Label" parent="ContentContainer/ControlOfControls/Set1Box/ScrollContainer/VBoxContainer/HBoxContainer7"]
+layout_mode = 2
+text = "Interactuar                   L"
+
+[node name="Set2Box" type="VBoxContainer" parent="ContentContainer/ControlOfControls"]
+layout_mode = 0
+offset_left = -200.876
+offset_top = 165.0
+offset_right = 34.1239
+offset_bottom = 258.0
+scale = Vector2(2.38895, 2.30286)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set2Box"]
+layout_mode = 2
+
+[node name="Select2" type="CheckButton" parent="ContentContainer/ControlOfControls/Set2Box/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+
+[node name="Set2" type="Label" parent="ContentContainer/ControlOfControls/Set2Box/HBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_67jsp")
+text = "               Set 2"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ContentContainer/ControlOfControls/Set2Box"]
+custom_minimum_size = Vector2(235, 65)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="WalkUp" type="Label" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Caminar Arriba            ↑"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="WalkRight" type="Label" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "Caminar Derecha        →"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="WalkDown" type="Label" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+text = "Caminar Abajo             ↓"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="WalkLeft" type="Label" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+text = "Caminar Izquierda      ←"
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="AtackMeele" type="Label" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer/HBoxContainer5"]
+layout_mode = 2
+text = "Ataq. Meele                  C"
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="AtackRanged" type="Label" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer/HBoxContainer6"]
+layout_mode = 2
+text = "Ataq. Distancia            X"
+
+[node name="HBoxContainer7" type="HBoxContainer" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Interact" type="Label" parent="ContentContainer/ControlOfControls/Set2Box/ScrollContainer/VBoxContainer/HBoxContainer7"]
+layout_mode = 2
+text = "Interactuar                   Z"
+
+[node name="HTTP_SaveSettings" type="HTTPRequest" parent="."]
+
+[node name="PanelConfirmacion" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -945.5
+offset_top = -361.0
+offset_right = 945.5
+offset_bottom = 481.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_67jsp")
+
+[node name="Label" type="Label" parent="PanelConfirmacion"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -563.5
+offset_top = -315.5
+offset_right = 563.5
+offset_bottom = -152.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_67jsp")
+theme_override_font_sizes/font_size = 60
+text = "Hay cambios sin guardar
+ ¿Salir?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelConfirmacion"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -177.25
+offset_top = -46.0
+offset_right = 177.25
+offset_bottom = 112.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 40
+
+[node name="BtnDescartar" type="Button" parent="PanelConfirmacion/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_67jsp")
+theme_override_font_sizes/font_size = 50
+text = "Salir"
+
+[node name="BtnCancelar" type="Button" parent="PanelConfirmacion/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_67jsp")
+theme_override_font_sizes/font_size = 50
+text = "Cancelar"
+
+[connection signal="pressed" from="HBoxContainer/Volume" to="." method="_on_volume_pressed"]
+[connection signal="pressed" from="HBoxContainer/Graphics" to="." method="_on_graphics_pressed"]
+[connection signal="pressed" from="HBoxContainer/Controls" to="." method="_on_controls_pressed"]
+[connection signal="pressed" from="Return" to="." method="_on_return_pressed"]
+[connection signal="pressed" from="SaveChanges" to="." method="_on_save_changes_pressed"]
+[connection signal="value_changed" from="ContentContainer/ControlOfVolume/HSlider" to="." method="_on_h_slider_value_changed"]
+[connection signal="pressed" from="ContentContainer/ControlOfGraphics/VBoxContainer/Fullscreen" to="." method="_on_fullscreen_pressed"]
+[connection signal="pressed" from="ContentContainer/ControlOfGraphics/VBoxContainer/Pestaña" to="." method="_on_pestaña_pressed"]
+[connection signal="toggled" from="ContentContainer/ControlOfControls/Set1Box/HBoxContainer/Select1" to="." method="_on_select_1_toggled"]
+[connection signal="toggled" from="ContentContainer/ControlOfControls/Set2Box/HBoxContainer/Select2" to="." method="_on_select_2_toggled"]
+[connection signal="request_completed" from="HTTP_SaveSettings" to="." method="_on_http_save_settings_request_completed"]
+[connection signal="pressed" from="PanelConfirmacion/VBoxContainer/BtnDescartar" to="." method="_on_btn_descartar_pressed"]
+[connection signal="pressed" from="PanelConfirmacion/VBoxContainer/BtnCancelar" to="." method="_on_btn_cancelar_pressed"]

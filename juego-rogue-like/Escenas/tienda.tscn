@@ -1,0 +1,377 @@
+[gd_scene load_steps=39 format=3 uid="uid://bf2gxabg4eygc"]
+
+[ext_resource type="Script" uid="uid://dvqu70830oyex" path="res://Scripts/tienda.gd" id="1_lmasu"]
+[ext_resource type="FontFile" uid="uid://dhi0q6p2ixhqb" path="res://Sprites/Fonts/PixelOperator8.ttf" id="2_4xubq"]
+[ext_resource type="Texture2D" uid="uid://d21g52pgxs36y" path="res://Sprites/Tilemaps/fondo_tienda.png" id="2_5vjgl"]
+[ext_resource type="FontFile" uid="uid://cmbo37b4ijg4s" path="res://Sprites/Fonts/PixelOperator8-Bold.ttf" id="3_50q1o"]
+[ext_resource type="Texture2D" uid="uid://25aygu6pdpqf" path="res://Sprites/Objetos/16x16 Health Heart Blue.png" id="4_50q1o"]
+[ext_resource type="Texture2D" uid="uid://st1ds657i2vc" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0000.png" id="5_ijasl"]
+[ext_resource type="Texture2D" uid="uid://dml570xvlwwgu" path="res://Sprites/Objetos/Bows_Unbacked.png" id="5_ulxdy"]
+[ext_resource type="Texture2D" uid="uid://mhirmy2iu074" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0001.png" id="6_nfmmy"]
+[ext_resource type="Texture2D" uid="uid://dn5mwoulo0ji6" path="res://Sprites/Objetos/textura_corazon_lleno.png" id="6_xc7hx"]
+[ext_resource type="Texture2D" uid="uid://use55khgad1d" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0002.png" id="7_5vjgl"]
+[ext_resource type="Texture2D" uid="uid://ba68fohkfscj6" path="res://Sprites/Objetos/Swords_Unbacked.png" id="7_wwilj"]
+[ext_resource type="Texture2D" uid="uid://bqs1w5ikneje2" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0003.png" id="8_nhklm"]
+[ext_resource type="Texture2D" uid="uid://b5b5kvqeptgj0" path="res://Sprites/Objetos/part.png" id="8_xc7hx"]
+[ext_resource type="Texture2D" uid="uid://bxqg6lib3s277" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0004.png" id="9_mwkxj"]
+[ext_resource type="Texture2D" uid="uid://bjsr568vdkhgw" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0005.png" id="10_ulxdy"]
+[ext_resource type="Texture2D" uid="uid://im27wi7gwsbv" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0006.png" id="11_wwilj"]
+[ext_resource type="Texture2D" uid="uid://bp7qiqo2hya16" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0007.png" id="12_xc7hx"]
+[ext_resource type="Texture2D" uid="uid://b1c3h1nu8mfir" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0008.png" id="13_wmly7"]
+[ext_resource type="Texture2D" uid="uid://ridpgdse28b8" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0009.png" id="14_gydjh"]
+[ext_resource type="Texture2D" uid="uid://cq57otcxsxvgm" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0010.png" id="15_adc13"]
+[ext_resource type="Texture2D" uid="uid://b2cjnnucaoukd" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0011.png" id="16_2lq1n"]
+[ext_resource type="Texture2D" uid="uid://brmmhoo0ubmiw" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0012.png" id="17_vyhav"]
+[ext_resource type="Texture2D" uid="uid://bx71kpe4fvon5" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0013.png" id="18_u74nf"]
+[ext_resource type="Texture2D" uid="uid://br3iqc0vdwtnf" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0014.png" id="19_xid1f"]
+[ext_resource type="Texture2D" uid="uid://cixaulro3qguj" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0015.png" id="20_77fgi"]
+[ext_resource type="Texture2D" uid="uid://hk0opk7m2p55" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0016.png" id="21_yxt2f"]
+[ext_resource type="Texture2D" uid="uid://kekfmodd1gbo" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0017.png" id="22_ahhuo"]
+[ext_resource type="Texture2D" uid="uid://b1a8xq4bsmgli" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0018.png" id="23_fjqgh"]
+[ext_resource type="Texture2D" uid="uid://w682rcx7kp3m" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0019.png" id="24_3smic"]
+[ext_resource type="Texture2D" uid="uid://b0pxqgyop458d" path="res://Sprites/Objetos/SILVER-key/Key 12 - SILVER - frame0020.png" id="25_bpqc3"]
+[ext_resource type="AudioStream" uid="uid://1wqrhro6cor5" path="res://Sonidos/clinking-coins-2-468431.mp3" id="30_wwilj"]
+[ext_resource type="AudioStream" uid="uid://ph3sl3dk425w" path="res://Sonidos/error-010-206498.mp3" id="31_wwilj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5vjgl"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 12
+border_width_top = 12
+border_width_right = 12
+border_width_bottom = 12
+border_color = Color(0.006787148, 0.09163902, 0, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="Animation" id="Animation_26p6e"]
+resource_name = "TransicionIn"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -1000), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_lmasu"]
+resource_name = "TransicionOut"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 1000)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4xubq"]
+_data = {
+&"TransicionIn": SubResource("Animation_26p6e"),
+&"TransicionOut": SubResource("Animation_lmasu")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wmly7"]
+atlas = ExtResource("6_xc7hx")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0o0p5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_ulxdy")
+}],
+"loop": true,
+"name": &"Arco de fuego",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wmly7")
+}],
+"loop": true,
+"name": &"Corazon2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_50q1o")
+}],
+"loop": true,
+"name": &"Corazón de cristal",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_wwilj")
+}],
+"loop": true,
+"name": &"Espada de fuego",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_xc7hx")
+}],
+"loop": true,
+"name": &"Espejo de cristal",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_ijasl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_nfmmy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5vjgl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_nhklm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_mwkxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ulxdy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wwilj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_xc7hx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_wmly7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_gydjh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_adc13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2lq1n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_vyhav")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_u74nf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_xid1f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_77fgi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_yxt2f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ahhuo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_fjqgh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_3smic")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_bpqc3")
+}],
+"loop": true,
+"name": &"Llave",
+"speed": 5.0
+}]
+
+[node name="Tienda" type="CanvasLayer"]
+process_mode = 3
+offset = Vector2(0, -1000)
+transform = Transform2D(1, 0, 0, 1, 0, -1000)
+script = ExtResource("1_lmasu")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -768.0
+offset_top = -416.0
+offset_right = 768.0
+offset_bottom = 416.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_5vjgl")
+
+[node name="Panel2" type="Panel" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -772.0
+offset_top = -420.0
+offset_right = 772.0
+offset_bottom = 420.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_5vjgl")
+
+[node name="Anim" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_4xubq")
+}
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -771.5
+offset_top = -420.0
+offset_right = 771.5
+offset_bottom = 420.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Name" type="Label" parent="Control"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -336.0
+offset_top = 40.0
+offset_right = 336.0
+offset_bottom = 160.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_50q1o")
+theme_override_font_sizes/font_size = 40
+text = "Corazón de cristal"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Desc" type="Label" parent="Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -312.0
+offset_top = 123.0
+offset_right = 312.0
+offset_bottom = 315.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_4xubq")
+theme_override_font_sizes/font_size = 35
+text = "+1 Corazón extra"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Prev" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -261.5
+offset_top = -148.0
+offset_right = -197.5
+offset_bottom = -52.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_override_fonts/font = ExtResource("2_4xubq")
+theme_override_font_sizes/font_size = 70
+text = "<"
+
+[node name="Next" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 197.5
+offset_top = -148.0
+offset_right = 261.5
+offset_bottom = -52.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+theme_override_fonts/font = ExtResource("2_4xubq")
+theme_override_font_sizes/font_size = 70
+text = ">"
+icon_alignment = 1
+
+[node name="Buy" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -234.0
+offset_top = -99.0
+offset_right = -18.0
+offset_bottom = -27.0
+grow_horizontal = 2
+grow_vertical = 0
+focus_mode = 0
+theme_override_fonts/font = ExtResource("2_4xubq")
+theme_override_font_sizes/font_size = 30
+text = "Comprar"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Control"]
+texture_filter = 1
+position = Vector2(777.5, 319.00006)
+scale = Vector2(6, 6)
+sprite_frames = SubResource("SpriteFrames_0o0p5")
+animation = &"Corazon2"
+
+[node name="salir" type="Button" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 17.0
+offset_top = -218.0
+offset_right = 233.0
+offset_bottom = -146.0
+grow_horizontal = 2
+grow_vertical = 0
+focus_mode = 0
+theme_override_fonts/font = ExtResource("2_4xubq")
+theme_override_font_sizes/font_size = 30
+text = "Salir"
+
+[node name="SfxCompra" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("30_wwilj")
+
+[node name="SfxError" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("31_wwilj")
+
+[connection signal="pressed" from="Control/Prev" to="." method="_on_prev_pressed"]
+[connection signal="pressed" from="Control/Next" to="." method="_on_next_pressed"]
+[connection signal="pressed" from="Control/Buy" to="." method="_on_buy_pressed"]
+[connection signal="pressed" from="salir" to="." method="_on_salir_pressed"]

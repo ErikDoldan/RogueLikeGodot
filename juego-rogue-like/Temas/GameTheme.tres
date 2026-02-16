@@ -1,0 +1,7 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://yh33swlom8ol"]
+
+[ext_resource type="FontFile" uid="uid://cmbo37b4ijg4s" path="res://Sprites/Fonts/PixelOperator8-Bold.ttf" id="1_qk5xk"]
+
+[resource]
+default_font = ExtResource("1_qk5xk")
+default_font_size = 40

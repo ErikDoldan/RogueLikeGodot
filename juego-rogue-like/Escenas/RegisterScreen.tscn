@@ -1,0 +1,116 @@
+[gd_scene load_steps=6 format=3 uid="uid://cmsfwp41tpqm6"]
+
+[ext_resource type="FontFile" uid="uid://cmbo37b4ijg4s" path="res://Sprites/Fonts/PixelOperator8-Bold.ttf" id="1_uxqt5"]
+[ext_resource type="Theme" uid="uid://yh33swlom8ol" path="res://Temas/GameTheme.tres" id="1_xgslf"]
+[ext_resource type="Texture2D" uid="uid://lc7rdtrwf7fy" path="res://Sprites/Tilemaps/Gemini_Generated_Image_n4dmmnn4dmmnn4dm.png" id="2_883xk"]
+[ext_resource type="Script" uid="uid://ccfrbhkgilxbn" path="res://Scripts/register_screen.gd" id="2_e6j2j"]
+[ext_resource type="VideoStream" uid="uid://d018altigldto" path="res://Videos/AnimacionFuego.ogv" id="3_xk71v"]
+
+[node name="RegisterScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_xgslf")
+script = ExtResource("2_e6j2j")
+metadata/_edit_use_anchors_ = true
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.06574074
+anchor_right = 1.0702916
+anchor_bottom = 1.0424445
+offset_right = 0.040039063
+offset_bottom = 0.16003418
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("3_xk71v")
+volume_db = -80.0
+autoplay = true
+expand = true
+loop = true
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_right = 2013.0
+offset_bottom = 1191.0
+texture = ExtResource("2_883xk")
+expand_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.2109375
+anchor_top = -0.047222223
+anchor_right = 1.1375
+anchor_bottom = 0.9527778
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer"]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_uxqt5")
+theme_override_font_sizes/font_size = 80
+text = "        Registro       
+"
+
+[node name="LineEdit" type="LineEdit" parent="CenterContainer/PanelContainer/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_uxqt5")
+placeholder_text = "Nombre de usuario"
+
+[node name="LineEdit2" type="LineEdit" parent="CenterContainer/PanelContainer/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_uxqt5")
+placeholder_text = "Contraseña"
+secret = true
+
+[node name="LineEdit3" type="LineEdit" parent="CenterContainer/PanelContainer/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_uxqt5")
+placeholder_text = "Confirmar contraseña"
+secret = true
+
+[node name="Button" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_uxqt5")
+text = "Registrar
+"
+
+[node name="LinkButton" type="LinkButton" parent="CenterContainer/PanelContainer/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_fonts/font = ExtResource("1_uxqt5")
+theme_override_font_sizes/font_size = 20
+text = "Ya tienes cuenta, inicia sesion"
+
+[node name="Label_error" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_uxqt5")
+theme_override_font_sizes/font_size = 20
+text = "    
+"
+
+[node name="HTTPRequest" type="HTTPRequest" parent="."]
+
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/LinkButton" to="." method="_on_link_login_pressed"]

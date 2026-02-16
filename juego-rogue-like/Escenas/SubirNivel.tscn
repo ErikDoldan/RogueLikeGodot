@@ -1,0 +1,238 @@
+[gd_scene load_steps=18 format=3 uid="uid://bkkvww4n6xb5c"]
+
+[ext_resource type="Script" uid="uid://bqsctwey27h77" path="res://Scripts/subir_nivel.gd" id="1_fcb8o"]
+[ext_resource type="Texture2D" uid="uid://ct8ixhk2n16wk" path="res://Sprites/Tilemaps/Gemini_Generated_Image_h80rjuh80rjuh80r.png" id="2_oxtrr"]
+[ext_resource type="Texture2D" uid="uid://cq5seqyjg8neb" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_01.png" id="3_mgpcm"]
+[ext_resource type="Texture2D" uid="uid://4avqy4411ftp" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_02.png" id="4_xxwoo"]
+[ext_resource type="Texture2D" uid="uid://cf5hrvhvuep4t" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_03.png" id="5_01e74"]
+[ext_resource type="Texture2D" uid="uid://cslac4r2hkjrl" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_04.png" id="6_m0psb"]
+[ext_resource type="Texture2D" uid="uid://wal2urn5gp80" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_05.png" id="7_rryku"]
+[ext_resource type="Texture2D" uid="uid://t28vs2o2al8m" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_06.png" id="8_yx17s"]
+[ext_resource type="Texture2D" uid="uid://d4d1uj2gw0l7v" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_07.png" id="9_c8ttt"]
+[ext_resource type="Texture2D" uid="uid://dtdfn2sstr7o4" path="res://Sprites/Personajes/Vol 7 - The Wizard/Vol 7 - The Wizard/The Wizard/Blue livery/Idle/South/Wizard-IdleS_08.png" id="10_lgey5"]
+[ext_resource type="FontFile" uid="uid://cmbo37b4ijg4s" path="res://Sprites/Fonts/PixelOperator8-Bold.ttf" id="11_01e74"]
+[ext_resource type="Texture2D" uid="uid://cg8imtvy160ik" path="res://Sprites/Tilemaps/image.jpg" id="12_m0psb"]
+[ext_resource type="Texture2D" uid="uid://c2cybbgd14jig" path="res://Sprites/Tilemaps/flechas.png" id="13_m0psb"]
+[ext_resource type="Texture2D" uid="uid://07c8aonax76n" path="res://Sprites/Tilemaps/statsbar.png" id="14_rryku"]
+[ext_resource type="AudioStream" uid="uid://dhj6axpr1kdt4" path="res://Sonidos/29994__thanvannispen__stone_on_stone_impact11-_1_.wav" id="15_yx17s"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l6p3p"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_mgpcm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xxwoo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_01e74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_m0psb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_rryku")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_yx17s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_c8ttt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_lgey5")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_rryku"]
+
+[node name="SubirNivel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fcb8o")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = -7
+texture_filter = 1
+position = Vector2(1045, 544)
+scale = Vector2(1.65, 1.65)
+texture = ExtResource("2_oxtrr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(360, 483.12497)
+scale = Vector2(11.749998, 11.020453)
+sprite_frames = SubResource("SpriteFrames_l6p3p")
+autoplay = "default"
+
+[node name="Vida" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 935.0
+offset_top = 288.0
+offset_right = 1804.0
+offset_bottom = 569.0
+
+[node name="Label" type="Label" parent="Vida"]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("11_01e74")
+theme_override_font_sizes/font_size = 31
+text = "Vida     "
+
+[node name="ColorRect" type="ColorRect" parent="."]
+z_index = -1
+texture_filter = 1
+layout_mode = 0
+offset_left = 899.0
+offset_top = 219.0
+offset_right = 1944.0
+offset_bottom = 977.0
+color = Color(0.03137255, 0.03137255, 0.03137255, 0.5803922)
+
+[node name="Fuerza" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 932.0
+offset_top = 644.0
+offset_right = 1707.0
+offset_bottom = 884.0
+
+[node name="Label" type="Label" parent="Fuerza"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("11_01e74")
+theme_override_font_sizes/font_size = 31
+text = "Fuerza"
+
+[node name="BtnMenosFuerza" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1168.0
+offset_top = 691.0
+offset_right = 1561.3331
+offset_bottom = 1275.0
+rotation = -1.5707964
+scale = Vector2(0.2, 0.2)
+icon = ExtResource("13_m0psb")
+
+[node name="BtnMasFuerza" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1684.0
+offset_top = 619.0
+offset_right = 2059.0
+offset_bottom = 1203.0
+rotation = 1.5707964
+scale = Vector2(0.2, 0.2)
+icon = ExtResource("13_m0psb")
+
+[node name="BtnMenosVida" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1163.0
+offset_top = 328.99997
+offset_right = 1538.0
+offset_bottom = 913.0
+rotation = -1.5707964
+scale = Vector2(0.2, 0.2)
+icon = ExtResource("13_m0psb")
+
+[node name="BtnMasVida" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1681.0
+offset_top = 255.0
+offset_right = 2056.0
+offset_bottom = 839.0
+rotation = 1.5707964
+scale = Vector2(0.2, 0.2)
+icon = ExtResource("13_m0psb")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(1420, 1304)
+scale = Vector2(0.26391125, 0.349772)
+texture = ExtResource("14_rryku")
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(1416, 938)
+scale = Vector2(0.26391125, 0.349772)
+texture = ExtResource("14_rryku")
+
+[node name="ProgressBarVida" type="TextureProgressBar" parent="."]
+layout_mode = 0
+offset_left = 1135.0
+offset_top = 387.0
+offset_right = 1694.0
+offset_bottom = 469.0
+size_flags_horizontal = 0
+size_flags_vertical = 4
+max_value = 16.0
+step = 2.0
+value = 6.0
+texture_under = SubResource("PlaceholderTexture2D_rryku")
+texture_progress = ExtResource("12_m0psb")
+
+[node name="ProgessBarFuerza" type="TextureProgressBar" parent="."]
+layout_mode = 0
+offset_left = 1139.0
+offset_top = 754.0
+offset_right = 1698.0
+offset_bottom = 836.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+max_value = 16.0
+step = 2.0
+value = 2.0
+texture_under = SubResource("PlaceholderTexture2D_rryku")
+texture_progress = ExtResource("12_m0psb")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 170.0
+offset_top = 305.0
+offset_right = 516.0
+offset_bottom = 482.0
+theme_override_fonts/font = ExtResource("11_01e74")
+theme_override_font_sizes/font_size = 40
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+z_index = -1
+texture_filter = 1
+layout_mode = 0
+offset_left = 130.0
+offset_top = 237.0
+offset_right = 567.0
+offset_bottom = 407.0
+color = Color(0.03137255, 0.03137255, 0.03137255, 0.5803922)
+
+[node name="BtnNext" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1917.0
+offset_top = 145.0
+offset_right = 2211.2998
+offset_bottom = 289.2
+rotation = 3.1415927
+theme_override_fonts/font = ExtResource("11_01e74")
+theme_override_font_sizes/font_size = 100
+text = "←"
+
+[node name="HTTPRequest" type="HTTPRequest" parent="."]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("15_yx17s")
+volume_db = -15.146
+
+[connection signal="pressed" from="BtnMenosFuerza" to="." method="_on_btn_menos_fuerza_pressed"]
+[connection signal="pressed" from="BtnMasFuerza" to="." method="_on_btn_mas_fuerza_pressed"]
+[connection signal="pressed" from="BtnMenosVida" to="." method="_on_btn_menos_vida_pressed"]
+[connection signal="pressed" from="BtnMasVida" to="." method="_on_btn_mas_vida_pressed"]
+[connection signal="pressed" from="BtnNext" to="." method="_on_btn_next_pressed"]
+[connection signal="request_completed" from="HTTPRequest" to="." method="_on_http_request_request_completed"]
